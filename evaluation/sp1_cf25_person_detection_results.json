@@ -1,0 +1,886 @@
+{
+  "experiment": "Person Detection Evaluation",
+  "sample_interval_seconds": 4.0,
+  "summary": {
+    "total_samples": 87,
+    "correct_samples": 39,
+    "incorrect_samples": 48,
+    "exact_accuracy_percent": 44.83,
+    "mean_absolute_error_mae": 0.77,
+    "mean_relative_error_percent": 31.3,
+    "under_counting_instances": 14,
+    "over_counting_instances": 34
+  },
+  "samples": [
+    {
+      "sample_number": 1,
+      "timestamp": "2026-08-20T18:58:18.496953",
+      "ai_person_count": 5,
+      "ground_truth_count": 2,
+      "difference": 3,
+      "absolute_error": 3,
+      "relative_error_pct": 150.0,
+      "correct": false
+    },
+    {
+      "sample_number": 2,
+      "timestamp": "2026-08-20T18:58:24.681521",
+      "ai_person_count": 4,
+      "ground_truth_count": 2,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 100.0,
+      "correct": false
+    },
+    {
+      "sample_number": 3,
+      "timestamp": "2026-08-20T18:58:29.165628",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 4,
+      "timestamp": "2026-08-20T18:58:34.480417",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 5,
+      "timestamp": "2026-08-20T18:58:38.957044",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 6,
+      "timestamp": "2026-08-20T18:58:45.641350",
+      "ai_person_count": 5,
+      "ground_truth_count": 4,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 25.0,
+      "correct": false
+    },
+    {
+      "sample_number": 7,
+      "timestamp": "2026-08-20T18:59:01.416740",
+      "ai_person_count": 4,
+      "ground_truth_count": 4,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 8,
+      "timestamp": "2026-08-20T19:00:19.780313",
+      "ai_person_count": 5,
+      "ground_truth_count": 3,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 66.67,
+      "correct": false
+    },
+    {
+      "sample_number": 9,
+      "timestamp": "2026-08-20T19:00:24.116253",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 10,
+      "timestamp": "2026-08-20T19:00:29.218949",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 11,
+      "timestamp": "2026-08-20T19:00:34.157141",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 12,
+      "timestamp": "2026-08-20T19:00:38.246678",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 13,
+      "timestamp": "2026-08-20T19:00:42.430874",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 14,
+      "timestamp": "2026-08-20T19:00:47.953852",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 15,
+      "timestamp": "2026-08-20T19:00:54.567292",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 16,
+      "timestamp": "2026-08-20T19:01:00.112713",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 17,
+      "timestamp": "2026-08-20T19:01:07.605217",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 18,
+      "timestamp": "2026-08-20T19:01:12.740730",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 19,
+      "timestamp": "2026-08-20T19:01:18.852242",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 20,
+      "timestamp": "2026-08-20T19:01:23.570307",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 21,
+      "timestamp": "2026-08-20T19:01:30.227792",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 22,
+      "timestamp": "2026-08-20T19:01:37.746163",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 23,
+      "timestamp": "2026-08-20T19:01:42.458092",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 24,
+      "timestamp": "2026-08-20T19:01:46.788587",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 25,
+      "timestamp": "2026-08-20T19:01:50.997595",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 26,
+      "timestamp": "2026-08-20T19:01:55.687543",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 27,
+      "timestamp": "2026-08-20T19:02:00.236698",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 28,
+      "timestamp": "2026-08-20T19:02:06.046471",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 29,
+      "timestamp": "2026-08-20T19:02:10.672623",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 30,
+      "timestamp": "2026-08-20T19:02:16.869854",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 31,
+      "timestamp": "2026-08-20T19:02:22.115700",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 32,
+      "timestamp": "2026-08-20T19:02:27.901600",
+      "ai_person_count": 4,
+      "ground_truth_count": 3,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 33.33,
+      "correct": false
+    },
+    {
+      "sample_number": 33,
+      "timestamp": "2026-08-20T19:02:32.864836",
+      "ai_person_count": 4,
+      "ground_truth_count": 3,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 33.33,
+      "correct": false
+    },
+    {
+      "sample_number": 34,
+      "timestamp": "2026-08-20T19:02:37.543587",
+      "ai_person_count": 4,
+      "ground_truth_count": 2,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 100.0,
+      "correct": false
+    },
+    {
+      "sample_number": 35,
+      "timestamp": "2026-08-20T19:02:49.125494",
+      "ai_person_count": 3,
+      "ground_truth_count": 3,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 36,
+      "timestamp": "2026-08-20T19:02:55.807810",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 37,
+      "timestamp": "2026-08-20T19:03:00.649403",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 38,
+      "timestamp": "2026-08-20T19:03:19.129497",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 39,
+      "timestamp": "2026-08-20T19:03:33.484064",
+      "ai_person_count": 6,
+      "ground_truth_count": 4,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 40,
+      "timestamp": "2026-08-20T19:03:37.934001",
+      "ai_person_count": 7,
+      "ground_truth_count": 4,
+      "difference": 3,
+      "absolute_error": 3,
+      "relative_error_pct": 75.0,
+      "correct": false
+    },
+    {
+      "sample_number": 41,
+      "timestamp": "2026-08-20T19:03:42.730196",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 42,
+      "timestamp": "2026-08-20T19:03:53.603242",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 43,
+      "timestamp": "2026-08-20T19:03:57.648721",
+      "ai_person_count": 3,
+      "ground_truth_count": 4,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 25.0,
+      "correct": false
+    },
+    {
+      "sample_number": 44,
+      "timestamp": "2026-08-20T19:04:02.569899",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 45,
+      "timestamp": "2026-08-20T19:04:08.439860",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 46,
+      "timestamp": "2026-08-20T19:04:18.879234",
+      "ai_person_count": 2,
+      "ground_truth_count": 1,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 100.0,
+      "correct": false
+    },
+    {
+      "sample_number": 47,
+      "timestamp": "2026-08-20T19:04:23.567122",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 48,
+      "timestamp": "2026-08-20T19:04:35.987559",
+      "ai_person_count": 2,
+      "ground_truth_count": 1,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 100.0,
+      "correct": false
+    },
+    {
+      "sample_number": 49,
+      "timestamp": "2026-08-20T19:04:40.706310",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 50,
+      "timestamp": "2026-08-20T19:04:50.715557",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 51,
+      "timestamp": "2026-08-20T19:04:56.549649",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 52,
+      "timestamp": "2026-08-20T19:05:02.255277",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 53,
+      "timestamp": "2026-08-20T19:05:07.118548",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 54,
+      "timestamp": "2026-08-20T19:05:11.652334",
+      "ai_person_count": 4,
+      "ground_truth_count": 3,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 33.33,
+      "correct": false
+    },
+    {
+      "sample_number": 55,
+      "timestamp": "2026-08-20T19:05:20.145451",
+      "ai_person_count": 4,
+      "ground_truth_count": 2,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 100.0,
+      "correct": false
+    },
+    {
+      "sample_number": 56,
+      "timestamp": "2026-08-20T19:05:25.701914",
+      "ai_person_count": 4,
+      "ground_truth_count": 4,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 57,
+      "timestamp": "2026-08-20T19:05:34.359442",
+      "ai_person_count": 6,
+      "ground_truth_count": 3,
+      "difference": 3,
+      "absolute_error": 3,
+      "relative_error_pct": 100.0,
+      "correct": false
+    },
+    {
+      "sample_number": 58,
+      "timestamp": "2026-08-20T19:05:43.267690",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 59,
+      "timestamp": "2026-08-20T19:05:47.784891",
+      "ai_person_count": 3,
+      "ground_truth_count": 3,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 60,
+      "timestamp": "2026-08-20T19:05:53.280087",
+      "ai_person_count": 3,
+      "ground_truth_count": 4,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 25.0,
+      "correct": false
+    },
+    {
+      "sample_number": 61,
+      "timestamp": "2026-08-20T19:06:00.130346",
+      "ai_person_count": 5,
+      "ground_truth_count": 4,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 25.0,
+      "correct": false
+    },
+    {
+      "sample_number": 62,
+      "timestamp": "2026-08-20T19:06:08.535796",
+      "ai_person_count": 5,
+      "ground_truth_count": 5,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 63,
+      "timestamp": "2026-08-20T19:06:17.543893",
+      "ai_person_count": 7,
+      "ground_truth_count": 5,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 40.0,
+      "correct": false
+    },
+    {
+      "sample_number": 64,
+      "timestamp": "2026-08-20T19:06:25.126389",
+      "ai_person_count": 5,
+      "ground_truth_count": 3,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 66.67,
+      "correct": false
+    },
+    {
+      "sample_number": 65,
+      "timestamp": "2026-08-20T19:06:29.775846",
+      "ai_person_count": 5,
+      "ground_truth_count": 3,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 66.67,
+      "correct": false
+    },
+    {
+      "sample_number": 66,
+      "timestamp": "2026-08-20T19:06:35.599537",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 67,
+      "timestamp": "2026-08-20T19:06:41.391545",
+      "ai_person_count": 4,
+      "ground_truth_count": 2,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 100.0,
+      "correct": false
+    },
+    {
+      "sample_number": 68,
+      "timestamp": "2026-08-20T19:06:48.616191",
+      "ai_person_count": 3,
+      "ground_truth_count": 4,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 25.0,
+      "correct": false
+    },
+    {
+      "sample_number": 69,
+      "timestamp": "2026-08-20T19:06:54.098316",
+      "ai_person_count": 3,
+      "ground_truth_count": 3,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 70,
+      "timestamp": "2026-08-20T19:06:58.863724",
+      "ai_person_count": 3,
+      "ground_truth_count": 3,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 71,
+      "timestamp": "2026-08-20T19:07:04.011270",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 72,
+      "timestamp": "2026-08-20T19:07:09.211361",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 73,
+      "timestamp": "2026-08-20T19:07:14.501865",
+      "ai_person_count": 4,
+      "ground_truth_count": 3,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 33.33,
+      "correct": false
+    },
+    {
+      "sample_number": 74,
+      "timestamp": "2026-08-20T19:07:19.067391",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 75,
+      "timestamp": "2026-08-20T19:07:23.631832",
+      "ai_person_count": 3,
+      "ground_truth_count": 2,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 76,
+      "timestamp": "2026-08-20T19:07:32.077332",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 77,
+      "timestamp": "2026-08-20T19:07:36.734526",
+      "ai_person_count": 2,
+      "ground_truth_count": 2,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 78,
+      "timestamp": "2026-08-20T19:07:43.993234",
+      "ai_person_count": 1,
+      "ground_truth_count": 2,
+      "difference": -1,
+      "absolute_error": 1,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 79,
+      "timestamp": "2026-08-20T19:07:51.005933",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 80,
+      "timestamp": "2026-08-20T19:08:04.448309",
+      "ai_person_count": 0,
+      "ground_truth_count": 0,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 81,
+      "timestamp": "2026-08-20T19:08:11.842043",
+      "ai_person_count": 4,
+      "ground_truth_count": 3,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 33.33,
+      "correct": false
+    },
+    {
+      "sample_number": 82,
+      "timestamp": "2026-08-20T19:08:17.069507",
+      "ai_person_count": 5,
+      "ground_truth_count": 3,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 66.67,
+      "correct": false
+    },
+    {
+      "sample_number": 83,
+      "timestamp": "2026-08-20T19:08:24.501546",
+      "ai_person_count": 5,
+      "ground_truth_count": 3,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 66.67,
+      "correct": false
+    },
+    {
+      "sample_number": 84,
+      "timestamp": "2026-08-20T19:08:33.757481",
+      "ai_person_count": 1,
+      "ground_truth_count": 1,
+      "difference": 0,
+      "absolute_error": 0,
+      "relative_error_pct": 0.0,
+      "correct": true
+    },
+    {
+      "sample_number": 85,
+      "timestamp": "2026-08-20T19:08:40.070055",
+      "ai_person_count": 4,
+      "ground_truth_count": 3,
+      "difference": 1,
+      "absolute_error": 1,
+      "relative_error_pct": 33.33,
+      "correct": false
+    },
+    {
+      "sample_number": 86,
+      "timestamp": "2026-08-20T19:08:45.819805",
+      "ai_person_count": 6,
+      "ground_truth_count": 4,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 50.0,
+      "correct": false
+    },
+    {
+      "sample_number": 87,
+      "timestamp": "2026-08-20T19:08:51.137449",
+      "ai_person_count": 6,
+      "ground_truth_count": 4,
+      "difference": 2,
+      "absolute_error": 2,
+      "relative_error_pct": 50.0,
+      "correct": false
+    }
+  ]
+}

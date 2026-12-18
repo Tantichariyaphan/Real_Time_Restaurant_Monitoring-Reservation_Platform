@@ -1,0 +1,5 @@
+{"info": {"device_id": "MOCK-SAFIE-001", "name": "Restaurant Test Camera", "provider": "mock_safie", "model": "Mock Safie Camera (local simulation)", "source_type": "local_video", "video_file": "gfrestaurant2.MP4", "resolution": {"width": 1920, "height": 1080}, "fps": 20.0111769308148, "frame_count": 26856, "duration_s": 1342.05, "playback_speed": 4.0, "loop": false, "camera_source": "mock-safie://MOCK-SAFIE-001", "is_mock": true, "notice": "Simulated camera for local development. Not an official Safie API response.", "connection_status": "connected", "stream_status": "stopped"}, "event": "info", "at": "2026-11-19T14:01:41.868455", "video_s": 0.0}
+{"event": "disconnect", "at": "2026-11-19T14:03:01.295280", "video_s": 300.124}
+{"event": "reconnect", "at": "2026-11-19T14:03:08.924991", "video_s": 330.624}
+{"event": "stream_interruption", "at": "2026-11-19T14:04:16.277026", "video_s": 600.0}
+{"event": "frame_read_failure", "at": "2026-11-19T14:05:31.294642", "video_s": 900.124}

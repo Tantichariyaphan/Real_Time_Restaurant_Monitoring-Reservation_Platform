@@ -1,0 +1,2271 @@
+{
+  "generated_at": "2026-11-26T18:18:39",
+  "evaluation_type": "table-level occupancy (not person count)",
+  "positive_class": "occupied",
+  "valid_rows": 525,
+  "excluded_rows": 0,
+  "exclusion_reasons": {},
+  "duplicate_predictions": 0,
+  "unmatched_predictions": 2310,
+  "threshold_comparability": {
+    "thresholds": [
+      "0.25",
+      "0.30",
+      "0.35"
+    ],
+    "comparable": true,
+    "reason": "same frames, tables and Ground Truth for all thresholds"
+  },
+  "by_threshold": {
+    "0.25": {
+      "final_status": {
+        "overall": {
+          "n": 175,
+          "TP": 67,
+          "TN": 86,
+          "FP": 7,
+          "FN": 15,
+          "accuracy": 0.8742857142857143,
+          "precision": 0.9054054054054054,
+          "recall": 0.8170731707317073,
+          "f1": 0.8589743589743589,
+          "notes": []
+        },
+        "by_scenario": {
+          "empty_table": {
+            "n": 56,
+            "TP": 0,
+            "TN": 53,
+            "FP": 3,
+            "FN": 0,
+            "accuracy": 0.9464285714285714,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_sitting": {
+            "n": 62,
+            "TP": 58,
+            "TN": 0,
+            "FP": 0,
+            "FN": 4,
+            "accuracy": 0.9354838709677419,
+            "precision": 1.0,
+            "recall": 0.9354838709677419,
+            "f1": 0.9666666666666666,
+            "notes": []
+          },
+          "staff_walking_past": {
+            "n": 10,
+            "TP": 0,
+            "TN": 8,
+            "FP": 2,
+            "FN": 0,
+            "accuracy": 0.8,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_walking_past": {
+            "n": 24,
+            "TP": 0,
+            "TN": 24,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_temporarily_leaving": {
+            "n": 16,
+            "TP": 5,
+            "TN": 0,
+            "FP": 0,
+            "FN": 11,
+            "accuracy": 0.3125,
+            "precision": 1.0,
+            "recall": 0.3125,
+            "f1": 0.47619047619047616,
+            "notes": []
+          },
+          "customer_going_to_restroom": {
+            "n": 0,
+            "TP": 0,
+            "TN": 0,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": null,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "no valid samples",
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples"
+            ]
+          },
+          "multiple_customers": {
+            "n": 0,
+            "TP": 0,
+            "TN": 0,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": null,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "no valid samples",
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples"
+            ]
+          },
+          "customer_leaving_restaurant": {
+            "n": 7,
+            "TP": 4,
+            "TN": 1,
+            "FP": 2,
+            "FN": 0,
+            "accuracy": 0.7142857142857143,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "notes": []
+          }
+        },
+        "by_table": {
+          "1": {
+            "n": 7,
+            "TP": 0,
+            "TN": 4,
+            "FP": 3,
+            "FN": 0,
+            "accuracy": 0.5714285714285714,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "2": {
+            "n": 72,
+            "TP": 51,
+            "TN": 12,
+            "FP": 2,
+            "FN": 7,
+            "accuracy": 0.875,
+            "precision": 0.9622641509433962,
+            "recall": 0.8793103448275862,
+            "f1": 0.9189189189189189,
+            "notes": []
+          },
+          "3": {
+            "n": 22,
+            "TP": 0,
+            "TN": 22,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "4": {
+            "n": 8,
+            "TP": 0,
+            "TN": 8,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "5": {
+            "n": 14,
+            "TP": 0,
+            "TN": 14,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "6": {
+            "n": 39,
+            "TP": 16,
+            "TN": 16,
+            "FP": 2,
+            "FN": 5,
+            "accuracy": 0.8205128205128205,
+            "precision": 0.8888888888888888,
+            "recall": 0.7619047619047619,
+            "f1": 0.8205128205128205,
+            "notes": []
+          },
+          "7": {
+            "n": 13,
+            "TP": 0,
+            "TN": 10,
+            "FP": 0,
+            "FN": 3,
+            "accuracy": 0.7692307692307693,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          }
+        },
+        "rows_without_value": 0
+      },
+      "status_changes": {
+        "ground_truth": {
+          "total": 5,
+          "per_table": {
+            "1": 0,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 2,
+            "7": 2
+          }
+        },
+        "final_status": {
+          "total": 9,
+          "per_table": {
+            "1": 2,
+            "2": 5,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 2,
+            "7": 0
+          }
+        },
+        "bbox_overlap_status": {
+          "total": 39,
+          "per_table": {
+            "1": 2,
+            "2": 15,
+            "3": 4,
+            "4": 2,
+            "5": 4,
+            "6": 10,
+            "7": 2
+          }
+        },
+        "point_in_zone_status": {
+          "total": 19,
+          "per_table": {
+            "1": 2,
+            "2": 11,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 4,
+            "7": 2
+          }
+        }
+      },
+      "stages": {
+        "bbox_overlap_status": {
+          "overall": {
+            "n": 175,
+            "TP": 65,
+            "TN": 69,
+            "FP": 24,
+            "FN": 17,
+            "accuracy": 0.7657142857142857,
+            "precision": 0.7303370786516854,
+            "recall": 0.7926829268292683,
+            "f1": 0.760233918128655,
+            "notes": []
+          },
+          "by_scenario": {
+            "empty_table": {
+              "n": 56,
+              "TP": 0,
+              "TN": 49,
+              "FP": 7,
+              "FN": 0,
+              "accuracy": 0.875,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_sitting": {
+              "n": 62,
+              "TP": 59,
+              "TN": 0,
+              "FP": 0,
+              "FN": 3,
+              "accuracy": 0.9516129032258065,
+              "precision": 1.0,
+              "recall": 0.9516129032258065,
+              "f1": 0.9752066115702479,
+              "notes": []
+            },
+            "staff_walking_past": {
+              "n": 10,
+              "TP": 0,
+              "TN": 2,
+              "FP": 8,
+              "FN": 0,
+              "accuracy": 0.2,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_walking_past": {
+              "n": 24,
+              "TP": 0,
+              "TN": 16,
+              "FP": 8,
+              "FN": 0,
+              "accuracy": 0.6666666666666666,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_temporarily_leaving": {
+              "n": 16,
+              "TP": 3,
+              "TN": 0,
+              "FP": 0,
+              "FN": 13,
+              "accuracy": 0.1875,
+              "precision": 1.0,
+              "recall": 0.1875,
+              "f1": 0.3157894736842105,
+              "notes": []
+            },
+            "customer_going_to_restroom": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "multiple_customers": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "customer_leaving_restaurant": {
+              "n": 7,
+              "TP": 3,
+              "TN": 2,
+              "FP": 1,
+              "FN": 1,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.75,
+              "recall": 0.75,
+              "f1": 0.75,
+              "notes": []
+            }
+          },
+          "by_table": {
+            "1": {
+              "n": 7,
+              "TP": 0,
+              "TN": 5,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "2": {
+              "n": 72,
+              "TP": 47,
+              "TN": 8,
+              "FP": 6,
+              "FN": 11,
+              "accuracy": 0.7638888888888888,
+              "precision": 0.8867924528301887,
+              "recall": 0.8103448275862069,
+              "f1": 0.8468468468468469,
+              "notes": []
+            },
+            "3": {
+              "n": 22,
+              "TP": 0,
+              "TN": 20,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.9090909090909091,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "4": {
+              "n": 8,
+              "TP": 0,
+              "TN": 4,
+              "FP": 4,
+              "FN": 0,
+              "accuracy": 0.5,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "5": {
+              "n": 14,
+              "TP": 0,
+              "TN": 10,
+              "FP": 4,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "6": {
+              "n": 39,
+              "TP": 17,
+              "TN": 12,
+              "FP": 6,
+              "FN": 4,
+              "accuracy": 0.7435897435897436,
+              "precision": 0.7391304347826086,
+              "recall": 0.8095238095238095,
+              "f1": 0.7727272727272727,
+              "notes": []
+            },
+            "7": {
+              "n": 13,
+              "TP": 1,
+              "TN": 10,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.8461538461538461,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "notes": []
+            }
+          },
+          "rows_without_value": 0
+        },
+        "point_in_zone_status": {
+          "overall": {
+            "n": 175,
+            "TP": 63,
+            "TN": 88,
+            "FP": 5,
+            "FN": 19,
+            "accuracy": 0.8628571428571429,
+            "precision": 0.9264705882352942,
+            "recall": 0.7682926829268293,
+            "f1": 0.84,
+            "notes": []
+          },
+          "by_scenario": {
+            "empty_table": {
+              "n": 56,
+              "TP": 0,
+              "TN": 56,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_sitting": {
+              "n": 62,
+              "TP": 58,
+              "TN": 0,
+              "FP": 0,
+              "FN": 4,
+              "accuracy": 0.9354838709677419,
+              "precision": 1.0,
+              "recall": 0.9354838709677419,
+              "f1": 0.9666666666666666,
+              "notes": []
+            },
+            "staff_walking_past": {
+              "n": 10,
+              "TP": 0,
+              "TN": 5,
+              "FP": 5,
+              "FN": 0,
+              "accuracy": 0.5,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_walking_past": {
+              "n": 24,
+              "TP": 0,
+              "TN": 24,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_temporarily_leaving": {
+              "n": 16,
+              "TP": 3,
+              "TN": 0,
+              "FP": 0,
+              "FN": 13,
+              "accuracy": 0.1875,
+              "precision": 1.0,
+              "recall": 0.1875,
+              "f1": 0.3157894736842105,
+              "notes": []
+            },
+            "customer_going_to_restroom": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "multiple_customers": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "customer_leaving_restaurant": {
+              "n": 7,
+              "TP": 2,
+              "TN": 3,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.7142857142857143,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6666666666666666,
+              "notes": []
+            }
+          },
+          "by_table": {
+            "1": {
+              "n": 7,
+              "TP": 0,
+              "TN": 5,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "2": {
+              "n": 72,
+              "TP": 45,
+              "TN": 12,
+              "FP": 2,
+              "FN": 13,
+              "accuracy": 0.7916666666666666,
+              "precision": 0.9574468085106383,
+              "recall": 0.7758620689655172,
+              "f1": 0.8571428571428572,
+              "notes": []
+            },
+            "3": {
+              "n": 22,
+              "TP": 0,
+              "TN": 22,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "4": {
+              "n": 8,
+              "TP": 0,
+              "TN": 8,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "5": {
+              "n": 14,
+              "TP": 0,
+              "TN": 14,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "6": {
+              "n": 39,
+              "TP": 17,
+              "TN": 17,
+              "FP": 1,
+              "FN": 4,
+              "accuracy": 0.8717948717948718,
+              "precision": 0.9444444444444444,
+              "recall": 0.8095238095238095,
+              "f1": 0.8717948717948718,
+              "notes": []
+            },
+            "7": {
+              "n": 13,
+              "TP": 1,
+              "TN": 10,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.8461538461538461,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "notes": []
+            }
+          },
+          "rows_without_value": 0
+        }
+      }
+    },
+    "0.30": {
+      "final_status": {
+        "overall": {
+          "n": 175,
+          "TP": 67,
+          "TN": 86,
+          "FP": 7,
+          "FN": 15,
+          "accuracy": 0.8742857142857143,
+          "precision": 0.9054054054054054,
+          "recall": 0.8170731707317073,
+          "f1": 0.8589743589743589,
+          "notes": []
+        },
+        "by_scenario": {
+          "empty_table": {
+            "n": 56,
+            "TP": 0,
+            "TN": 53,
+            "FP": 3,
+            "FN": 0,
+            "accuracy": 0.9464285714285714,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_sitting": {
+            "n": 62,
+            "TP": 58,
+            "TN": 0,
+            "FP": 0,
+            "FN": 4,
+            "accuracy": 0.9354838709677419,
+            "precision": 1.0,
+            "recall": 0.9354838709677419,
+            "f1": 0.9666666666666666,
+            "notes": []
+          },
+          "staff_walking_past": {
+            "n": 10,
+            "TP": 0,
+            "TN": 8,
+            "FP": 2,
+            "FN": 0,
+            "accuracy": 0.8,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_walking_past": {
+            "n": 24,
+            "TP": 0,
+            "TN": 24,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_temporarily_leaving": {
+            "n": 16,
+            "TP": 5,
+            "TN": 0,
+            "FP": 0,
+            "FN": 11,
+            "accuracy": 0.3125,
+            "precision": 1.0,
+            "recall": 0.3125,
+            "f1": 0.47619047619047616,
+            "notes": []
+          },
+          "customer_going_to_restroom": {
+            "n": 0,
+            "TP": 0,
+            "TN": 0,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": null,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "no valid samples",
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples"
+            ]
+          },
+          "multiple_customers": {
+            "n": 0,
+            "TP": 0,
+            "TN": 0,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": null,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "no valid samples",
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples"
+            ]
+          },
+          "customer_leaving_restaurant": {
+            "n": 7,
+            "TP": 4,
+            "TN": 1,
+            "FP": 2,
+            "FN": 0,
+            "accuracy": 0.7142857142857143,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "notes": []
+          }
+        },
+        "by_table": {
+          "1": {
+            "n": 7,
+            "TP": 0,
+            "TN": 4,
+            "FP": 3,
+            "FN": 0,
+            "accuracy": 0.5714285714285714,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "2": {
+            "n": 72,
+            "TP": 51,
+            "TN": 12,
+            "FP": 2,
+            "FN": 7,
+            "accuracy": 0.875,
+            "precision": 0.9622641509433962,
+            "recall": 0.8793103448275862,
+            "f1": 0.9189189189189189,
+            "notes": []
+          },
+          "3": {
+            "n": 22,
+            "TP": 0,
+            "TN": 22,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "4": {
+            "n": 8,
+            "TP": 0,
+            "TN": 8,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "5": {
+            "n": 14,
+            "TP": 0,
+            "TN": 14,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "6": {
+            "n": 39,
+            "TP": 16,
+            "TN": 16,
+            "FP": 2,
+            "FN": 5,
+            "accuracy": 0.8205128205128205,
+            "precision": 0.8888888888888888,
+            "recall": 0.7619047619047619,
+            "f1": 0.8205128205128205,
+            "notes": []
+          },
+          "7": {
+            "n": 13,
+            "TP": 0,
+            "TN": 10,
+            "FP": 0,
+            "FN": 3,
+            "accuracy": 0.7692307692307693,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          }
+        },
+        "rows_without_value": 0
+      },
+      "status_changes": {
+        "ground_truth": {
+          "total": 5,
+          "per_table": {
+            "1": 0,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 2,
+            "7": 2
+          }
+        },
+        "final_status": {
+          "total": 9,
+          "per_table": {
+            "1": 2,
+            "2": 5,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 2,
+            "7": 0
+          }
+        },
+        "bbox_overlap_status": {
+          "total": 45,
+          "per_table": {
+            "1": 2,
+            "2": 19,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 10,
+            "7": 2
+          }
+        },
+        "point_in_zone_status": {
+          "total": 23,
+          "per_table": {
+            "1": 2,
+            "2": 15,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 4,
+            "7": 2
+          }
+        }
+      },
+      "stages": {
+        "bbox_overlap_status": {
+          "overall": {
+            "n": 175,
+            "TP": 62,
+            "TN": 70,
+            "FP": 23,
+            "FN": 20,
+            "accuracy": 0.7542857142857143,
+            "precision": 0.7294117647058823,
+            "recall": 0.7560975609756098,
+            "f1": 0.7425149700598803,
+            "notes": []
+          },
+          "by_scenario": {
+            "empty_table": {
+              "n": 56,
+              "TP": 0,
+              "TN": 50,
+              "FP": 6,
+              "FN": 0,
+              "accuracy": 0.8928571428571429,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_sitting": {
+              "n": 62,
+              "TP": 56,
+              "TN": 0,
+              "FP": 0,
+              "FN": 6,
+              "accuracy": 0.9032258064516129,
+              "precision": 1.0,
+              "recall": 0.9032258064516129,
+              "f1": 0.9491525423728813,
+              "notes": []
+            },
+            "staff_walking_past": {
+              "n": 10,
+              "TP": 0,
+              "TN": 2,
+              "FP": 8,
+              "FN": 0,
+              "accuracy": 0.2,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_walking_past": {
+              "n": 24,
+              "TP": 0,
+              "TN": 16,
+              "FP": 8,
+              "FN": 0,
+              "accuracy": 0.6666666666666666,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_temporarily_leaving": {
+              "n": 16,
+              "TP": 3,
+              "TN": 0,
+              "FP": 0,
+              "FN": 13,
+              "accuracy": 0.1875,
+              "precision": 1.0,
+              "recall": 0.1875,
+              "f1": 0.3157894736842105,
+              "notes": []
+            },
+            "customer_going_to_restroom": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "multiple_customers": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "customer_leaving_restaurant": {
+              "n": 7,
+              "TP": 3,
+              "TN": 2,
+              "FP": 1,
+              "FN": 1,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.75,
+              "recall": 0.75,
+              "f1": 0.75,
+              "notes": []
+            }
+          },
+          "by_table": {
+            "1": {
+              "n": 7,
+              "TP": 0,
+              "TN": 5,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "2": {
+              "n": 72,
+              "TP": 44,
+              "TN": 8,
+              "FP": 6,
+              "FN": 14,
+              "accuracy": 0.7222222222222222,
+              "precision": 0.88,
+              "recall": 0.7586206896551724,
+              "f1": 0.8148148148148148,
+              "notes": []
+            },
+            "3": {
+              "n": 22,
+              "TP": 0,
+              "TN": 20,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.9090909090909091,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "4": {
+              "n": 8,
+              "TP": 0,
+              "TN": 5,
+              "FP": 3,
+              "FN": 0,
+              "accuracy": 0.625,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "5": {
+              "n": 14,
+              "TP": 0,
+              "TN": 10,
+              "FP": 4,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "6": {
+              "n": 39,
+              "TP": 17,
+              "TN": 12,
+              "FP": 6,
+              "FN": 4,
+              "accuracy": 0.7435897435897436,
+              "precision": 0.7391304347826086,
+              "recall": 0.8095238095238095,
+              "f1": 0.7727272727272727,
+              "notes": []
+            },
+            "7": {
+              "n": 13,
+              "TP": 1,
+              "TN": 10,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.8461538461538461,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "notes": []
+            }
+          },
+          "rows_without_value": 0
+        },
+        "point_in_zone_status": {
+          "overall": {
+            "n": 175,
+            "TP": 60,
+            "TN": 88,
+            "FP": 5,
+            "FN": 22,
+            "accuracy": 0.8457142857142858,
+            "precision": 0.9230769230769231,
+            "recall": 0.7317073170731707,
+            "f1": 0.8163265306122449,
+            "notes": []
+          },
+          "by_scenario": {
+            "empty_table": {
+              "n": 56,
+              "TP": 0,
+              "TN": 56,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_sitting": {
+              "n": 62,
+              "TP": 55,
+              "TN": 0,
+              "FP": 0,
+              "FN": 7,
+              "accuracy": 0.8870967741935484,
+              "precision": 1.0,
+              "recall": 0.8870967741935484,
+              "f1": 0.9401709401709402,
+              "notes": []
+            },
+            "staff_walking_past": {
+              "n": 10,
+              "TP": 0,
+              "TN": 5,
+              "FP": 5,
+              "FN": 0,
+              "accuracy": 0.5,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_walking_past": {
+              "n": 24,
+              "TP": 0,
+              "TN": 24,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_temporarily_leaving": {
+              "n": 16,
+              "TP": 3,
+              "TN": 0,
+              "FP": 0,
+              "FN": 13,
+              "accuracy": 0.1875,
+              "precision": 1.0,
+              "recall": 0.1875,
+              "f1": 0.3157894736842105,
+              "notes": []
+            },
+            "customer_going_to_restroom": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "multiple_customers": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "customer_leaving_restaurant": {
+              "n": 7,
+              "TP": 2,
+              "TN": 3,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.7142857142857143,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6666666666666666,
+              "notes": []
+            }
+          },
+          "by_table": {
+            "1": {
+              "n": 7,
+              "TP": 0,
+              "TN": 5,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "2": {
+              "n": 72,
+              "TP": 42,
+              "TN": 12,
+              "FP": 2,
+              "FN": 16,
+              "accuracy": 0.75,
+              "precision": 0.9545454545454546,
+              "recall": 0.7241379310344828,
+              "f1": 0.823529411764706,
+              "notes": []
+            },
+            "3": {
+              "n": 22,
+              "TP": 0,
+              "TN": 22,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "4": {
+              "n": 8,
+              "TP": 0,
+              "TN": 8,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "5": {
+              "n": 14,
+              "TP": 0,
+              "TN": 14,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "6": {
+              "n": 39,
+              "TP": 17,
+              "TN": 17,
+              "FP": 1,
+              "FN": 4,
+              "accuracy": 0.8717948717948718,
+              "precision": 0.9444444444444444,
+              "recall": 0.8095238095238095,
+              "f1": 0.8717948717948718,
+              "notes": []
+            },
+            "7": {
+              "n": 13,
+              "TP": 1,
+              "TN": 10,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.8461538461538461,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "notes": []
+            }
+          },
+          "rows_without_value": 0
+        }
+      }
+    },
+    "0.35": {
+      "final_status": {
+        "overall": {
+          "n": 175,
+          "TP": 63,
+          "TN": 88,
+          "FP": 5,
+          "FN": 19,
+          "accuracy": 0.8628571428571429,
+          "precision": 0.9264705882352942,
+          "recall": 0.7682926829268293,
+          "f1": 0.84,
+          "notes": []
+        },
+        "by_scenario": {
+          "empty_table": {
+            "n": 56,
+            "TP": 0,
+            "TN": 55,
+            "FP": 1,
+            "FN": 0,
+            "accuracy": 0.9821428571428571,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_sitting": {
+            "n": 62,
+            "TP": 54,
+            "TN": 0,
+            "FP": 0,
+            "FN": 8,
+            "accuracy": 0.8709677419354839,
+            "precision": 1.0,
+            "recall": 0.8709677419354839,
+            "f1": 0.9310344827586207,
+            "notes": []
+          },
+          "staff_walking_past": {
+            "n": 10,
+            "TP": 0,
+            "TN": 8,
+            "FP": 2,
+            "FN": 0,
+            "accuracy": 0.8,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_walking_past": {
+            "n": 24,
+            "TP": 0,
+            "TN": 24,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "customer_temporarily_leaving": {
+            "n": 16,
+            "TP": 5,
+            "TN": 0,
+            "FP": 0,
+            "FN": 11,
+            "accuracy": 0.3125,
+            "precision": 1.0,
+            "recall": 0.3125,
+            "f1": 0.47619047619047616,
+            "notes": []
+          },
+          "customer_going_to_restroom": {
+            "n": 0,
+            "TP": 0,
+            "TN": 0,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": null,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "no valid samples",
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples"
+            ]
+          },
+          "multiple_customers": {
+            "n": 0,
+            "TP": 0,
+            "TN": 0,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": null,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "no valid samples",
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples"
+            ]
+          },
+          "customer_leaving_restaurant": {
+            "n": 7,
+            "TP": 4,
+            "TN": 1,
+            "FP": 2,
+            "FN": 0,
+            "accuracy": 0.7142857142857143,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "notes": []
+          }
+        },
+        "by_table": {
+          "1": {
+            "n": 7,
+            "TP": 0,
+            "TN": 6,
+            "FP": 1,
+            "FN": 0,
+            "accuracy": 0.8571428571428571,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "2": {
+            "n": 72,
+            "TP": 48,
+            "TN": 12,
+            "FP": 2,
+            "FN": 10,
+            "accuracy": 0.8333333333333334,
+            "precision": 0.96,
+            "recall": 0.8275862068965517,
+            "f1": 0.888888888888889,
+            "notes": []
+          },
+          "3": {
+            "n": 22,
+            "TP": 0,
+            "TN": 22,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "4": {
+            "n": 8,
+            "TP": 0,
+            "TN": 8,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "5": {
+            "n": 14,
+            "TP": 0,
+            "TN": 14,
+            "FP": 0,
+            "FN": 0,
+            "accuracy": 1.0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "recall undefined: no occupied Ground Truth samples",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          },
+          "6": {
+            "n": 39,
+            "TP": 15,
+            "TN": 16,
+            "FP": 2,
+            "FN": 6,
+            "accuracy": 0.7948717948717948,
+            "precision": 0.8823529411764706,
+            "recall": 0.7142857142857143,
+            "f1": 0.7894736842105262,
+            "notes": []
+          },
+          "7": {
+            "n": 13,
+            "TP": 0,
+            "TN": 10,
+            "FP": 0,
+            "FN": 3,
+            "accuracy": 0.7692307692307693,
+            "precision": null,
+            "recall": 0.0,
+            "f1": null,
+            "notes": [
+              "precision undefined: no occupied predictions",
+              "F1 undefined because precision or recall is undefined"
+            ]
+          }
+        },
+        "rows_without_value": 0
+      },
+      "status_changes": {
+        "ground_truth": {
+          "total": 5,
+          "per_table": {
+            "1": 0,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 2,
+            "7": 2
+          }
+        },
+        "final_status": {
+          "total": 15,
+          "per_table": {
+            "1": 2,
+            "2": 9,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 4,
+            "7": 0
+          }
+        },
+        "bbox_overlap_status": {
+          "total": 51,
+          "per_table": {
+            "1": 2,
+            "2": 23,
+            "3": 4,
+            "4": 4,
+            "5": 4,
+            "6": 12,
+            "7": 2
+          }
+        },
+        "point_in_zone_status": {
+          "total": 27,
+          "per_table": {
+            "1": 2,
+            "2": 17,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 6,
+            "7": 2
+          }
+        }
+      },
+      "stages": {
+        "bbox_overlap_status": {
+          "overall": {
+            "n": 175,
+            "TP": 59,
+            "TN": 71,
+            "FP": 22,
+            "FN": 23,
+            "accuracy": 0.7428571428571429,
+            "precision": 0.7283950617283951,
+            "recall": 0.7195121951219512,
+            "f1": 0.7239263803680983,
+            "notes": []
+          },
+          "by_scenario": {
+            "empty_table": {
+              "n": 56,
+              "TP": 0,
+              "TN": 50,
+              "FP": 6,
+              "FN": 0,
+              "accuracy": 0.8928571428571429,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_sitting": {
+              "n": 62,
+              "TP": 53,
+              "TN": 0,
+              "FP": 0,
+              "FN": 9,
+              "accuracy": 0.8548387096774194,
+              "precision": 1.0,
+              "recall": 0.8548387096774194,
+              "f1": 0.9217391304347826,
+              "notes": []
+            },
+            "staff_walking_past": {
+              "n": 10,
+              "TP": 0,
+              "TN": 2,
+              "FP": 8,
+              "FN": 0,
+              "accuracy": 0.2,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_walking_past": {
+              "n": 24,
+              "TP": 0,
+              "TN": 17,
+              "FP": 7,
+              "FN": 0,
+              "accuracy": 0.7083333333333334,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_temporarily_leaving": {
+              "n": 16,
+              "TP": 3,
+              "TN": 0,
+              "FP": 0,
+              "FN": 13,
+              "accuracy": 0.1875,
+              "precision": 1.0,
+              "recall": 0.1875,
+              "f1": 0.3157894736842105,
+              "notes": []
+            },
+            "customer_going_to_restroom": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "multiple_customers": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "customer_leaving_restaurant": {
+              "n": 7,
+              "TP": 3,
+              "TN": 2,
+              "FP": 1,
+              "FN": 1,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.75,
+              "recall": 0.75,
+              "f1": 0.75,
+              "notes": []
+            }
+          },
+          "by_table": {
+            "1": {
+              "n": 7,
+              "TP": 0,
+              "TN": 5,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "2": {
+              "n": 72,
+              "TP": 42,
+              "TN": 8,
+              "FP": 6,
+              "FN": 16,
+              "accuracy": 0.6944444444444444,
+              "precision": 0.875,
+              "recall": 0.7241379310344828,
+              "f1": 0.7924528301886793,
+              "notes": []
+            },
+            "3": {
+              "n": 22,
+              "TP": 0,
+              "TN": 20,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.9090909090909091,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "4": {
+              "n": 8,
+              "TP": 0,
+              "TN": 5,
+              "FP": 3,
+              "FN": 0,
+              "accuracy": 0.625,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "5": {
+              "n": 14,
+              "TP": 0,
+              "TN": 10,
+              "FP": 4,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "6": {
+              "n": 39,
+              "TP": 16,
+              "TN": 13,
+              "FP": 5,
+              "FN": 5,
+              "accuracy": 0.7435897435897436,
+              "precision": 0.7619047619047619,
+              "recall": 0.7619047619047619,
+              "f1": 0.7619047619047619,
+              "notes": []
+            },
+            "7": {
+              "n": 13,
+              "TP": 1,
+              "TN": 10,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.8461538461538461,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "notes": []
+            }
+          },
+          "rows_without_value": 0
+        },
+        "point_in_zone_status": {
+          "overall": {
+            "n": 175,
+            "TP": 57,
+            "TN": 88,
+            "FP": 5,
+            "FN": 25,
+            "accuracy": 0.8285714285714286,
+            "precision": 0.9193548387096774,
+            "recall": 0.6951219512195121,
+            "f1": 0.7916666666666667,
+            "notes": []
+          },
+          "by_scenario": {
+            "empty_table": {
+              "n": 56,
+              "TP": 0,
+              "TN": 56,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_sitting": {
+              "n": 62,
+              "TP": 52,
+              "TN": 0,
+              "FP": 0,
+              "FN": 10,
+              "accuracy": 0.8387096774193549,
+              "precision": 1.0,
+              "recall": 0.8387096774193549,
+              "f1": 0.9122807017543859,
+              "notes": []
+            },
+            "staff_walking_past": {
+              "n": 10,
+              "TP": 0,
+              "TN": 5,
+              "FP": 5,
+              "FN": 0,
+              "accuracy": 0.5,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_walking_past": {
+              "n": 24,
+              "TP": 0,
+              "TN": 24,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "customer_temporarily_leaving": {
+              "n": 16,
+              "TP": 3,
+              "TN": 0,
+              "FP": 0,
+              "FN": 13,
+              "accuracy": 0.1875,
+              "precision": 1.0,
+              "recall": 0.1875,
+              "f1": 0.3157894736842105,
+              "notes": []
+            },
+            "customer_going_to_restroom": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "multiple_customers": {
+              "n": 0,
+              "TP": 0,
+              "TN": 0,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": null,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "no valid samples",
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples"
+              ]
+            },
+            "customer_leaving_restaurant": {
+              "n": 7,
+              "TP": 2,
+              "TN": 3,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.7142857142857143,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6666666666666666,
+              "notes": []
+            }
+          },
+          "by_table": {
+            "1": {
+              "n": 7,
+              "TP": 0,
+              "TN": 5,
+              "FP": 2,
+              "FN": 0,
+              "accuracy": 0.7142857142857143,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "2": {
+              "n": 72,
+              "TP": 40,
+              "TN": 12,
+              "FP": 2,
+              "FN": 18,
+              "accuracy": 0.7222222222222222,
+              "precision": 0.9523809523809523,
+              "recall": 0.6896551724137931,
+              "f1": 0.7999999999999999,
+              "notes": []
+            },
+            "3": {
+              "n": 22,
+              "TP": 0,
+              "TN": 22,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "4": {
+              "n": 8,
+              "TP": 0,
+              "TN": 8,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "5": {
+              "n": 14,
+              "TP": 0,
+              "TN": 14,
+              "FP": 0,
+              "FN": 0,
+              "accuracy": 1.0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "notes": [
+                "precision undefined: no occupied predictions",
+                "recall undefined: no occupied Ground Truth samples",
+                "F1 undefined because precision or recall is undefined"
+              ]
+            },
+            "6": {
+              "n": 39,
+              "TP": 16,
+              "TN": 17,
+              "FP": 1,
+              "FN": 5,
+              "accuracy": 0.8461538461538461,
+              "precision": 0.9411764705882353,
+              "recall": 0.7619047619047619,
+              "f1": 0.8421052631578947,
+              "notes": []
+            },
+            "7": {
+              "n": 13,
+              "TP": 1,
+              "TN": 10,
+              "FP": 0,
+              "FN": 2,
+              "accuracy": 0.8461538461538461,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "notes": []
+            }
+          },
+          "rows_without_value": 0
+        }
+      }
+    }
+  }
+}

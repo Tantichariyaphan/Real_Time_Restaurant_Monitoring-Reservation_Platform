@@ -1,0 +1,22 @@
+{
+  "run_date": "2026-11-26 18:18",
+  "run_dir_rel": "evaluation/phase1_runs/verified_gt_20261126_181839",
+  "video_name": "gfrestaurant2.MP4",
+  "video_sha256": "7fc036c4c0e4d58044ea1fb5c4ceb1672e4cca7ee7dff7da332343e035c11c10",
+  "zones_rel": "evaluation/mock_safie/DRAFT_zones_gfrestaurant2.json",
+  "zones_sha256": "6a71c99b46419c9588b823148edff03d12b977fd8b96f6cb0a898c5bdc787852",
+  "zones_draft": true,
+  "gt_counts": {
+    "confirmed": 175,
+    "not_reviewed": 1,
+    "scenario_changed": 1,
+    "used": 175,
+    "draft_rows": 176
+  },
+  "preds_reused_from": "/sessions/rcw-01lvk1gyseqtvi1r2ul1hdrz/mnt/safie_ai/evaluation/mock_safie/runs/sandbox_2026-11-19/phase1",
+  "thresholds": [
+    "0.25",
+    "0.30",
+    "0.35"
+  ]
+}

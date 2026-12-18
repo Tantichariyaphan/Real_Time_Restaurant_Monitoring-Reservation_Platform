@@ -1,0 +1,85 @@
+.........................
+----------------------------------------------------------------------
+Ran 25 tests in 0.108s
+
+OK
+# Phase 1 table occupancy metrics
+
+Generated: 2026-11-19T04:33:41  
+Evaluation type: table-level occupancy (positive class = occupied). This is not a person-count result.
+
+Valid rows: 1  
+Excluded rows: 0
+
+Threshold comparability: **n/a** (fewer than two thresholds present; no comparison)
+
+## Overall by confidence threshold
+
+| Threshold | n | TP | TN | FP | FN | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.30 | 1 | 1 | 0 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+## Threshold 0.30
+
+Confusion matrix (rows = Ground Truth, columns = prediction):
+
+| | Pred occupied | Pred available |
+|---|---|---|
+| **GT occupied** | TP = 1 | FN = 0 |
+| **GT available** | FP = 0 | TN = 0 |
+
+| Scenario | n | Accuracy | FP | FN |
+|---|---|---|---|---|
+| empty_table | 0 | Not evaluated | 0 | 0 |
+| customer_sitting | 1 | 100.00% | 0 | 0 |
+| staff_walking_past | 0 | Not evaluated | 0 | 0 |
+| customer_walking_past | 0 | Not evaluated | 0 | 0 |
+| customer_temporarily_leaving | 0 | Not evaluated | 0 | 0 |
+| customer_going_to_restroom | 0 | Not evaluated | 0 | 0 |
+| multiple_customers | 0 | Not evaluated | 0 | 0 |
+| customer_leaving_restaurant | 0 | Not evaluated | 0 | 0 |
+
+
+Outputs written to: /sessions/rcw-01lvk1gxscryugt6g1m5vctb/tmp/tmp4k3bjm4l/out
+# Phase 1 table occupancy metrics
+
+Generated: 2026-11-19T04:33:41  
+Evaluation type: table-level occupancy (positive class = occupied). This is not a person-count result.
+
+Valid rows: 1  
+Excluded rows: 1
+
+| Exclusion reason | Rows |
+|---|---|
+| missing predicted_status | 1 |
+
+Threshold comparability: **n/a** (fewer than two thresholds present; no comparison)
+
+## Overall by confidence threshold
+
+| Threshold | n | TP | TN | FP | FN | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.30 | 1 | 1 | 0 | 0 | 0 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+## Threshold 0.30
+
+Confusion matrix (rows = Ground Truth, columns = prediction):
+
+| | Pred occupied | Pred available |
+|---|---|---|
+| **GT occupied** | TP = 1 | FN = 0 |
+| **GT available** | FP = 0 | TN = 0 |
+
+| Scenario | n | Accuracy | FP | FN |
+|---|---|---|---|---|
+| empty_table | 0 | Not evaluated | 0 | 0 |
+| customer_sitting | 1 | 100.00% | 0 | 0 |
+| staff_walking_past | 0 | Not evaluated | 0 | 0 |
+| customer_walking_past | 0 | Not evaluated | 0 | 0 |
+| customer_temporarily_leaving | 0 | Not evaluated | 0 | 0 |
+| customer_going_to_restroom | 0 | Not evaluated | 0 | 0 |
+| multiple_customers | 0 | Not evaluated | 0 | 0 |
+| customer_leaving_restaurant | 0 | Not evaluated | 0 | 0 |
+
+
+Outputs written to: /sessions/rcw-01lvk1gxscryugt6g1m5vctb/tmp/tmpremqv0co/o

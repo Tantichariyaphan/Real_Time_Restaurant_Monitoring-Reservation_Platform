@@ -1,0 +1,946 @@
+sample_id,timestamp,video_source,frame_offset_s,table_id,table_name,confidence_threshold,yolo_person_count_frame,persons_foot_in_zone,bbox_overlap_status,point_in_zone_status,predicted_status,smoothing_step,smoothing_warmup,occupy_threshold,vacate_threshold,frame_read_ok
+gfrestaurant2.MP4@0.0_T1,,gfrestaurant2.MP4,0.0,1,V1 back-left window,0.25,0,0,available,available,available,0,True,2,3,True
+gfrestaurant2.MP4@0.0_T2,,gfrestaurant2.MP4,0.0,2,V2 back-centre window,0.25,0,0,available,available,available,0,True,2,3,True
+gfrestaurant2.MP4@0.0_T3,,gfrestaurant2.MP4,0.0,3,V3 back-right window,0.25,0,0,available,available,available,0,True,2,3,True
+gfrestaurant2.MP4@0.0_T4,,gfrestaurant2.MP4,0.0,4,V4 middle-left,0.25,0,0,available,available,available,0,True,2,3,True
+gfrestaurant2.MP4@0.0_T5,,gfrestaurant2.MP4,0.0,5,V5 middle-right,0.25,0,0,available,available,available,0,True,2,3,True
+gfrestaurant2.MP4@0.0_T6,,gfrestaurant2.MP4,0.0,6,V6 front sofa set,0.25,0,0,available,available,available,0,True,2,3,True
+gfrestaurant2.MP4@0.0_T7,,gfrestaurant2.MP4,0.0,7,V7 front-right wicker,0.25,0,0,available,available,available,0,True,2,3,True
+gfrestaurant2.MP4@10.0_T1,,gfrestaurant2.MP4,10.0,1,V1 back-left window,0.25,1,0,available,available,available,1,True,2,3,True
+gfrestaurant2.MP4@10.0_T2,,gfrestaurant2.MP4,10.0,2,V2 back-centre window,0.25,1,0,available,available,available,1,True,2,3,True
+gfrestaurant2.MP4@10.0_T3,,gfrestaurant2.MP4,10.0,3,V3 back-right window,0.25,1,0,available,available,available,1,True,2,3,True
+gfrestaurant2.MP4@10.0_T4,,gfrestaurant2.MP4,10.0,4,V4 middle-left,0.25,1,0,available,available,available,1,True,2,3,True
+gfrestaurant2.MP4@10.0_T5,,gfrestaurant2.MP4,10.0,5,V5 middle-right,0.25,1,0,available,available,available,1,True,2,3,True
+gfrestaurant2.MP4@10.0_T6,,gfrestaurant2.MP4,10.0,6,V6 front sofa set,0.25,1,0,occupied,available,available,1,True,2,3,True
+gfrestaurant2.MP4@10.0_T7,,gfrestaurant2.MP4,10.0,7,V7 front-right wicker,0.25,1,0,available,available,available,1,True,2,3,True
+gfrestaurant2.MP4@20.0_T1,,gfrestaurant2.MP4,20.0,1,V1 back-left window,0.25,1,0,available,available,available,2,True,2,3,True
+gfrestaurant2.MP4@20.0_T2,,gfrestaurant2.MP4,20.0,2,V2 back-centre window,0.25,1,0,available,available,available,2,True,2,3,True
+gfrestaurant2.MP4@20.0_T3,,gfrestaurant2.MP4,20.0,3,V3 back-right window,0.25,1,0,available,available,available,2,True,2,3,True
+gfrestaurant2.MP4@20.0_T4,,gfrestaurant2.MP4,20.0,4,V4 middle-left,0.25,1,0,available,available,available,2,True,2,3,True
+gfrestaurant2.MP4@20.0_T5,,gfrestaurant2.MP4,20.0,5,V5 middle-right,0.25,1,0,available,available,available,2,True,2,3,True
+gfrestaurant2.MP4@20.0_T6,,gfrestaurant2.MP4,20.0,6,V6 front sofa set,0.25,1,0,available,available,available,2,True,2,3,True
+gfrestaurant2.MP4@20.0_T7,,gfrestaurant2.MP4,20.0,7,V7 front-right wicker,0.25,1,0,available,available,available,2,True,2,3,True
+gfrestaurant2.MP4@30.0_T1,,gfrestaurant2.MP4,30.0,1,V1 back-left window,0.25,2,0,available,available,available,3,False,2,3,True
+gfrestaurant2.MP4@30.0_T2,,gfrestaurant2.MP4,30.0,2,V2 back-centre window,0.25,2,1,occupied,occupied,available,3,False,2,3,True
+gfrestaurant2.MP4@30.0_T3,,gfrestaurant2.MP4,30.0,3,V3 back-right window,0.25,2,0,available,available,available,3,False,2,3,True
+gfrestaurant2.MP4@30.0_T4,,gfrestaurant2.MP4,30.0,4,V4 middle-left,0.25,2,0,available,available,available,3,False,2,3,True
+gfrestaurant2.MP4@30.0_T5,,gfrestaurant2.MP4,30.0,5,V5 middle-right,0.25,2,0,available,available,available,3,False,2,3,True
+gfrestaurant2.MP4@30.0_T6,,gfrestaurant2.MP4,30.0,6,V6 front sofa set,0.25,2,0,available,available,available,3,False,2,3,True
+gfrestaurant2.MP4@30.0_T7,,gfrestaurant2.MP4,30.0,7,V7 front-right wicker,0.25,2,0,available,available,available,3,False,2,3,True
+gfrestaurant2.MP4@40.0_T1,,gfrestaurant2.MP4,40.0,1,V1 back-left window,0.25,4,0,available,available,available,4,False,2,3,True
+gfrestaurant2.MP4@40.0_T2,,gfrestaurant2.MP4,40.0,2,V2 back-centre window,0.25,4,3,occupied,occupied,occupied,4,False,2,3,True
+gfrestaurant2.MP4@40.0_T3,,gfrestaurant2.MP4,40.0,3,V3 back-right window,0.25,4,0,available,available,available,4,False,2,3,True
+gfrestaurant2.MP4@40.0_T4,,gfrestaurant2.MP4,40.0,4,V4 middle-left,0.25,4,0,available,available,available,4,False,2,3,True
+gfrestaurant2.MP4@40.0_T5,,gfrestaurant2.MP4,40.0,5,V5 middle-right,0.25,4,0,available,available,available,4,False,2,3,True
+gfrestaurant2.MP4@40.0_T6,,gfrestaurant2.MP4,40.0,6,V6 front sofa set,0.25,4,0,occupied,available,available,4,False,2,3,True
+gfrestaurant2.MP4@40.0_T7,,gfrestaurant2.MP4,40.0,7,V7 front-right wicker,0.25,4,0,available,available,available,4,False,2,3,True
+gfrestaurant2.MP4@50.0_T1,,gfrestaurant2.MP4,50.0,1,V1 back-left window,0.25,3,0,available,available,available,5,False,2,3,True
+gfrestaurant2.MP4@50.0_T2,,gfrestaurant2.MP4,50.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,5,False,2,3,True
+gfrestaurant2.MP4@50.0_T3,,gfrestaurant2.MP4,50.0,3,V3 back-right window,0.25,3,0,available,available,available,5,False,2,3,True
+gfrestaurant2.MP4@50.0_T4,,gfrestaurant2.MP4,50.0,4,V4 middle-left,0.25,3,0,available,available,available,5,False,2,3,True
+gfrestaurant2.MP4@50.0_T5,,gfrestaurant2.MP4,50.0,5,V5 middle-right,0.25,3,0,available,available,available,5,False,2,3,True
+gfrestaurant2.MP4@50.0_T6,,gfrestaurant2.MP4,50.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,available,5,False,2,3,True
+gfrestaurant2.MP4@50.0_T7,,gfrestaurant2.MP4,50.0,7,V7 front-right wicker,0.25,3,0,available,available,available,5,False,2,3,True
+gfrestaurant2.MP4@60.0_T1,,gfrestaurant2.MP4,60.0,1,V1 back-left window,0.25,4,1,occupied,occupied,available,6,False,2,3,True
+gfrestaurant2.MP4@60.0_T2,,gfrestaurant2.MP4,60.0,2,V2 back-centre window,0.25,4,3,occupied,occupied,occupied,6,False,2,3,True
+gfrestaurant2.MP4@60.0_T3,,gfrestaurant2.MP4,60.0,3,V3 back-right window,0.25,4,0,available,available,available,6,False,2,3,True
+gfrestaurant2.MP4@60.0_T4,,gfrestaurant2.MP4,60.0,4,V4 middle-left,0.25,4,0,available,available,available,6,False,2,3,True
+gfrestaurant2.MP4@60.0_T5,,gfrestaurant2.MP4,60.0,5,V5 middle-right,0.25,4,0,available,available,available,6,False,2,3,True
+gfrestaurant2.MP4@60.0_T6,,gfrestaurant2.MP4,60.0,6,V6 front sofa set,0.25,4,0,available,available,available,6,False,2,3,True
+gfrestaurant2.MP4@60.0_T7,,gfrestaurant2.MP4,60.0,7,V7 front-right wicker,0.25,4,0,available,available,available,6,False,2,3,True
+gfrestaurant2.MP4@70.0_T1,,gfrestaurant2.MP4,70.0,1,V1 back-left window,0.25,5,1,occupied,occupied,occupied,7,False,2,3,True
+gfrestaurant2.MP4@70.0_T2,,gfrestaurant2.MP4,70.0,2,V2 back-centre window,0.25,5,4,occupied,occupied,occupied,7,False,2,3,True
+gfrestaurant2.MP4@70.0_T3,,gfrestaurant2.MP4,70.0,3,V3 back-right window,0.25,5,0,available,available,available,7,False,2,3,True
+gfrestaurant2.MP4@70.0_T4,,gfrestaurant2.MP4,70.0,4,V4 middle-left,0.25,5,0,available,available,available,7,False,2,3,True
+gfrestaurant2.MP4@70.0_T5,,gfrestaurant2.MP4,70.0,5,V5 middle-right,0.25,5,0,available,available,available,7,False,2,3,True
+gfrestaurant2.MP4@70.0_T6,,gfrestaurant2.MP4,70.0,6,V6 front sofa set,0.25,5,0,available,available,available,7,False,2,3,True
+gfrestaurant2.MP4@70.0_T7,,gfrestaurant2.MP4,70.0,7,V7 front-right wicker,0.25,5,0,available,available,available,7,False,2,3,True
+gfrestaurant2.MP4@80.0_T1,,gfrestaurant2.MP4,80.0,1,V1 back-left window,0.25,3,0,available,available,occupied,8,False,2,3,True
+gfrestaurant2.MP4@80.0_T2,,gfrestaurant2.MP4,80.0,2,V2 back-centre window,0.25,3,3,occupied,occupied,occupied,8,False,2,3,True
+gfrestaurant2.MP4@80.0_T3,,gfrestaurant2.MP4,80.0,3,V3 back-right window,0.25,3,0,available,available,available,8,False,2,3,True
+gfrestaurant2.MP4@80.0_T4,,gfrestaurant2.MP4,80.0,4,V4 middle-left,0.25,3,0,available,available,available,8,False,2,3,True
+gfrestaurant2.MP4@80.0_T5,,gfrestaurant2.MP4,80.0,5,V5 middle-right,0.25,3,0,available,available,available,8,False,2,3,True
+gfrestaurant2.MP4@80.0_T6,,gfrestaurant2.MP4,80.0,6,V6 front sofa set,0.25,3,0,available,available,available,8,False,2,3,True
+gfrestaurant2.MP4@80.0_T7,,gfrestaurant2.MP4,80.0,7,V7 front-right wicker,0.25,3,0,available,available,available,8,False,2,3,True
+gfrestaurant2.MP4@90.0_T1,,gfrestaurant2.MP4,90.0,1,V1 back-left window,0.25,3,0,available,available,occupied,9,False,2,3,True
+gfrestaurant2.MP4@90.0_T2,,gfrestaurant2.MP4,90.0,2,V2 back-centre window,0.25,3,3,occupied,occupied,occupied,9,False,2,3,True
+gfrestaurant2.MP4@90.0_T3,,gfrestaurant2.MP4,90.0,3,V3 back-right window,0.25,3,0,available,available,available,9,False,2,3,True
+gfrestaurant2.MP4@90.0_T4,,gfrestaurant2.MP4,90.0,4,V4 middle-left,0.25,3,0,available,available,available,9,False,2,3,True
+gfrestaurant2.MP4@90.0_T5,,gfrestaurant2.MP4,90.0,5,V5 middle-right,0.25,3,0,available,available,available,9,False,2,3,True
+gfrestaurant2.MP4@90.0_T6,,gfrestaurant2.MP4,90.0,6,V6 front sofa set,0.25,3,0,available,available,available,9,False,2,3,True
+gfrestaurant2.MP4@90.0_T7,,gfrestaurant2.MP4,90.0,7,V7 front-right wicker,0.25,3,0,available,available,available,9,False,2,3,True
+gfrestaurant2.MP4@100.0_T1,,gfrestaurant2.MP4,100.0,1,V1 back-left window,0.25,2,0,available,available,available,10,False,2,3,True
+gfrestaurant2.MP4@100.0_T2,,gfrestaurant2.MP4,100.0,2,V2 back-centre window,0.25,2,1,occupied,occupied,occupied,10,False,2,3,True
+gfrestaurant2.MP4@100.0_T3,,gfrestaurant2.MP4,100.0,3,V3 back-right window,0.25,2,0,available,available,available,10,False,2,3,True
+gfrestaurant2.MP4@100.0_T4,,gfrestaurant2.MP4,100.0,4,V4 middle-left,0.25,2,0,available,available,available,10,False,2,3,True
+gfrestaurant2.MP4@100.0_T5,,gfrestaurant2.MP4,100.0,5,V5 middle-right,0.25,2,0,available,available,available,10,False,2,3,True
+gfrestaurant2.MP4@100.0_T6,,gfrestaurant2.MP4,100.0,6,V6 front sofa set,0.25,2,0,occupied,available,available,10,False,2,3,True
+gfrestaurant2.MP4@100.0_T7,,gfrestaurant2.MP4,100.0,7,V7 front-right wicker,0.25,2,0,available,available,available,10,False,2,3,True
+gfrestaurant2.MP4@110.0_T1,,gfrestaurant2.MP4,110.0,1,V1 back-left window,0.25,1,0,available,available,available,11,False,2,3,True
+gfrestaurant2.MP4@110.0_T2,,gfrestaurant2.MP4,110.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,11,False,2,3,True
+gfrestaurant2.MP4@110.0_T3,,gfrestaurant2.MP4,110.0,3,V3 back-right window,0.25,1,0,available,available,available,11,False,2,3,True
+gfrestaurant2.MP4@110.0_T4,,gfrestaurant2.MP4,110.0,4,V4 middle-left,0.25,1,0,available,available,available,11,False,2,3,True
+gfrestaurant2.MP4@110.0_T5,,gfrestaurant2.MP4,110.0,5,V5 middle-right,0.25,1,0,available,available,available,11,False,2,3,True
+gfrestaurant2.MP4@110.0_T6,,gfrestaurant2.MP4,110.0,6,V6 front sofa set,0.25,1,0,available,available,available,11,False,2,3,True
+gfrestaurant2.MP4@110.0_T7,,gfrestaurant2.MP4,110.0,7,V7 front-right wicker,0.25,1,0,available,available,available,11,False,2,3,True
+gfrestaurant2.MP4@120.0_T1,,gfrestaurant2.MP4,120.0,1,V1 back-left window,0.25,3,0,available,available,available,12,False,2,3,True
+gfrestaurant2.MP4@120.0_T2,,gfrestaurant2.MP4,120.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,12,False,2,3,True
+gfrestaurant2.MP4@120.0_T3,,gfrestaurant2.MP4,120.0,3,V3 back-right window,0.25,3,0,available,available,available,12,False,2,3,True
+gfrestaurant2.MP4@120.0_T4,,gfrestaurant2.MP4,120.0,4,V4 middle-left,0.25,3,0,available,available,available,12,False,2,3,True
+gfrestaurant2.MP4@120.0_T5,,gfrestaurant2.MP4,120.0,5,V5 middle-right,0.25,3,0,available,available,available,12,False,2,3,True
+gfrestaurant2.MP4@120.0_T6,,gfrestaurant2.MP4,120.0,6,V6 front sofa set,0.25,3,0,occupied,available,available,12,False,2,3,True
+gfrestaurant2.MP4@120.0_T7,,gfrestaurant2.MP4,120.0,7,V7 front-right wicker,0.25,3,0,available,available,available,12,False,2,3,True
+gfrestaurant2.MP4@130.0_T1,,gfrestaurant2.MP4,130.0,1,V1 back-left window,0.25,6,0,available,available,available,13,False,2,3,True
+gfrestaurant2.MP4@130.0_T2,,gfrestaurant2.MP4,130.0,2,V2 back-centre window,0.25,6,3,occupied,occupied,occupied,13,False,2,3,True
+gfrestaurant2.MP4@130.0_T3,,gfrestaurant2.MP4,130.0,3,V3 back-right window,0.25,6,0,available,available,available,13,False,2,3,True
+gfrestaurant2.MP4@130.0_T4,,gfrestaurant2.MP4,130.0,4,V4 middle-left,0.25,6,0,available,available,available,13,False,2,3,True
+gfrestaurant2.MP4@130.0_T5,,gfrestaurant2.MP4,130.0,5,V5 middle-right,0.25,6,0,available,available,available,13,False,2,3,True
+gfrestaurant2.MP4@130.0_T6,,gfrestaurant2.MP4,130.0,6,V6 front sofa set,0.25,6,0,occupied,available,available,13,False,2,3,True
+gfrestaurant2.MP4@130.0_T7,,gfrestaurant2.MP4,130.0,7,V7 front-right wicker,0.25,6,0,available,available,available,13,False,2,3,True
+gfrestaurant2.MP4@140.0_T1,,gfrestaurant2.MP4,140.0,1,V1 back-left window,0.25,4,0,available,available,available,14,False,2,3,True
+gfrestaurant2.MP4@140.0_T2,,gfrestaurant2.MP4,140.0,2,V2 back-centre window,0.25,4,3,occupied,occupied,occupied,14,False,2,3,True
+gfrestaurant2.MP4@140.0_T3,,gfrestaurant2.MP4,140.0,3,V3 back-right window,0.25,4,0,available,available,available,14,False,2,3,True
+gfrestaurant2.MP4@140.0_T4,,gfrestaurant2.MP4,140.0,4,V4 middle-left,0.25,4,0,available,available,available,14,False,2,3,True
+gfrestaurant2.MP4@140.0_T5,,gfrestaurant2.MP4,140.0,5,V5 middle-right,0.25,4,0,available,available,available,14,False,2,3,True
+gfrestaurant2.MP4@140.0_T6,,gfrestaurant2.MP4,140.0,6,V6 front sofa set,0.25,4,0,available,available,available,14,False,2,3,True
+gfrestaurant2.MP4@140.0_T7,,gfrestaurant2.MP4,140.0,7,V7 front-right wicker,0.25,4,0,available,available,available,14,False,2,3,True
+gfrestaurant2.MP4@150.0_T1,,gfrestaurant2.MP4,150.0,1,V1 back-left window,0.25,3,0,available,available,available,15,False,2,3,True
+gfrestaurant2.MP4@150.0_T2,,gfrestaurant2.MP4,150.0,2,V2 back-centre window,0.25,3,3,occupied,occupied,occupied,15,False,2,3,True
+gfrestaurant2.MP4@150.0_T3,,gfrestaurant2.MP4,150.0,3,V3 back-right window,0.25,3,0,available,available,available,15,False,2,3,True
+gfrestaurant2.MP4@150.0_T4,,gfrestaurant2.MP4,150.0,4,V4 middle-left,0.25,3,0,available,available,available,15,False,2,3,True
+gfrestaurant2.MP4@150.0_T5,,gfrestaurant2.MP4,150.0,5,V5 middle-right,0.25,3,0,available,available,available,15,False,2,3,True
+gfrestaurant2.MP4@150.0_T6,,gfrestaurant2.MP4,150.0,6,V6 front sofa set,0.25,3,0,available,available,available,15,False,2,3,True
+gfrestaurant2.MP4@150.0_T7,,gfrestaurant2.MP4,150.0,7,V7 front-right wicker,0.25,3,0,available,available,available,15,False,2,3,True
+gfrestaurant2.MP4@160.0_T1,,gfrestaurant2.MP4,160.0,1,V1 back-left window,0.25,3,0,available,available,available,16,False,2,3,True
+gfrestaurant2.MP4@160.0_T2,,gfrestaurant2.MP4,160.0,2,V2 back-centre window,0.25,3,3,occupied,occupied,occupied,16,False,2,3,True
+gfrestaurant2.MP4@160.0_T3,,gfrestaurant2.MP4,160.0,3,V3 back-right window,0.25,3,0,available,available,available,16,False,2,3,True
+gfrestaurant2.MP4@160.0_T4,,gfrestaurant2.MP4,160.0,4,V4 middle-left,0.25,3,0,available,available,available,16,False,2,3,True
+gfrestaurant2.MP4@160.0_T5,,gfrestaurant2.MP4,160.0,5,V5 middle-right,0.25,3,0,available,available,available,16,False,2,3,True
+gfrestaurant2.MP4@160.0_T6,,gfrestaurant2.MP4,160.0,6,V6 front sofa set,0.25,3,0,available,available,available,16,False,2,3,True
+gfrestaurant2.MP4@160.0_T7,,gfrestaurant2.MP4,160.0,7,V7 front-right wicker,0.25,3,0,available,available,available,16,False,2,3,True
+gfrestaurant2.MP4@170.0_T1,,gfrestaurant2.MP4,170.0,1,V1 back-left window,0.25,1,0,available,available,available,17,False,2,3,True
+gfrestaurant2.MP4@170.0_T2,,gfrestaurant2.MP4,170.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,17,False,2,3,True
+gfrestaurant2.MP4@170.0_T3,,gfrestaurant2.MP4,170.0,3,V3 back-right window,0.25,1,0,available,available,available,17,False,2,3,True
+gfrestaurant2.MP4@170.0_T4,,gfrestaurant2.MP4,170.0,4,V4 middle-left,0.25,1,0,available,available,available,17,False,2,3,True
+gfrestaurant2.MP4@170.0_T5,,gfrestaurant2.MP4,170.0,5,V5 middle-right,0.25,1,0,available,available,available,17,False,2,3,True
+gfrestaurant2.MP4@170.0_T6,,gfrestaurant2.MP4,170.0,6,V6 front sofa set,0.25,1,0,available,available,available,17,False,2,3,True
+gfrestaurant2.MP4@170.0_T7,,gfrestaurant2.MP4,170.0,7,V7 front-right wicker,0.25,1,0,available,available,available,17,False,2,3,True
+gfrestaurant2.MP4@180.0_T1,,gfrestaurant2.MP4,180.0,1,V1 back-left window,0.25,1,0,available,available,available,18,False,2,3,True
+gfrestaurant2.MP4@180.0_T2,,gfrestaurant2.MP4,180.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,18,False,2,3,True
+gfrestaurant2.MP4@180.0_T3,,gfrestaurant2.MP4,180.0,3,V3 back-right window,0.25,1,0,available,available,available,18,False,2,3,True
+gfrestaurant2.MP4@180.0_T4,,gfrestaurant2.MP4,180.0,4,V4 middle-left,0.25,1,0,available,available,available,18,False,2,3,True
+gfrestaurant2.MP4@180.0_T5,,gfrestaurant2.MP4,180.0,5,V5 middle-right,0.25,1,0,available,available,available,18,False,2,3,True
+gfrestaurant2.MP4@180.0_T6,,gfrestaurant2.MP4,180.0,6,V6 front sofa set,0.25,1,0,available,available,available,18,False,2,3,True
+gfrestaurant2.MP4@180.0_T7,,gfrestaurant2.MP4,180.0,7,V7 front-right wicker,0.25,1,0,available,available,available,18,False,2,3,True
+gfrestaurant2.MP4@190.0_T1,,gfrestaurant2.MP4,190.0,1,V1 back-left window,0.25,3,0,available,available,available,19,False,2,3,True
+gfrestaurant2.MP4@190.0_T2,,gfrestaurant2.MP4,190.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,19,False,2,3,True
+gfrestaurant2.MP4@190.0_T3,,gfrestaurant2.MP4,190.0,3,V3 back-right window,0.25,3,0,available,available,available,19,False,2,3,True
+gfrestaurant2.MP4@190.0_T4,,gfrestaurant2.MP4,190.0,4,V4 middle-left,0.25,3,0,occupied,available,available,19,False,2,3,True
+gfrestaurant2.MP4@190.0_T5,,gfrestaurant2.MP4,190.0,5,V5 middle-right,0.25,3,0,available,available,available,19,False,2,3,True
+gfrestaurant2.MP4@190.0_T6,,gfrestaurant2.MP4,190.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,available,19,False,2,3,True
+gfrestaurant2.MP4@190.0_T7,,gfrestaurant2.MP4,190.0,7,V7 front-right wicker,0.25,3,0,available,available,available,19,False,2,3,True
+gfrestaurant2.MP4@200.0_T1,,gfrestaurant2.MP4,200.0,1,V1 back-left window,0.25,5,0,available,available,available,20,False,2,3,True
+gfrestaurant2.MP4@200.0_T2,,gfrestaurant2.MP4,200.0,2,V2 back-centre window,0.25,5,2,occupied,occupied,occupied,20,False,2,3,True
+gfrestaurant2.MP4@200.0_T3,,gfrestaurant2.MP4,200.0,3,V3 back-right window,0.25,5,0,available,available,available,20,False,2,3,True
+gfrestaurant2.MP4@200.0_T4,,gfrestaurant2.MP4,200.0,4,V4 middle-left,0.25,5,0,occupied,available,available,20,False,2,3,True
+gfrestaurant2.MP4@200.0_T5,,gfrestaurant2.MP4,200.0,5,V5 middle-right,0.25,5,0,available,available,available,20,False,2,3,True
+gfrestaurant2.MP4@200.0_T6,,gfrestaurant2.MP4,200.0,6,V6 front sofa set,0.25,5,2,occupied,occupied,occupied,20,False,2,3,True
+gfrestaurant2.MP4@200.0_T7,,gfrestaurant2.MP4,200.0,7,V7 front-right wicker,0.25,5,0,available,available,available,20,False,2,3,True
+gfrestaurant2.MP4@210.0_T1,,gfrestaurant2.MP4,210.0,1,V1 back-left window,0.25,4,0,available,available,available,21,False,2,3,True
+gfrestaurant2.MP4@210.0_T2,,gfrestaurant2.MP4,210.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,21,False,2,3,True
+gfrestaurant2.MP4@210.0_T3,,gfrestaurant2.MP4,210.0,3,V3 back-right window,0.25,4,0,available,available,available,21,False,2,3,True
+gfrestaurant2.MP4@210.0_T4,,gfrestaurant2.MP4,210.0,4,V4 middle-left,0.25,4,0,occupied,available,available,21,False,2,3,True
+gfrestaurant2.MP4@210.0_T5,,gfrestaurant2.MP4,210.0,5,V5 middle-right,0.25,4,0,available,available,available,21,False,2,3,True
+gfrestaurant2.MP4@210.0_T6,,gfrestaurant2.MP4,210.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,21,False,2,3,True
+gfrestaurant2.MP4@210.0_T7,,gfrestaurant2.MP4,210.0,7,V7 front-right wicker,0.25,4,0,available,available,available,21,False,2,3,True
+gfrestaurant2.MP4@220.0_T1,,gfrestaurant2.MP4,220.0,1,V1 back-left window,0.25,4,0,available,available,available,22,False,2,3,True
+gfrestaurant2.MP4@220.0_T2,,gfrestaurant2.MP4,220.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,22,False,2,3,True
+gfrestaurant2.MP4@220.0_T3,,gfrestaurant2.MP4,220.0,3,V3 back-right window,0.25,4,0,available,available,available,22,False,2,3,True
+gfrestaurant2.MP4@220.0_T4,,gfrestaurant2.MP4,220.0,4,V4 middle-left,0.25,4,0,occupied,available,available,22,False,2,3,True
+gfrestaurant2.MP4@220.0_T5,,gfrestaurant2.MP4,220.0,5,V5 middle-right,0.25,4,0,available,available,available,22,False,2,3,True
+gfrestaurant2.MP4@220.0_T6,,gfrestaurant2.MP4,220.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,22,False,2,3,True
+gfrestaurant2.MP4@220.0_T7,,gfrestaurant2.MP4,220.0,7,V7 front-right wicker,0.25,4,0,available,available,available,22,False,2,3,True
+gfrestaurant2.MP4@230.0_T1,,gfrestaurant2.MP4,230.0,1,V1 back-left window,0.25,2,0,available,available,available,23,False,2,3,True
+gfrestaurant2.MP4@230.0_T2,,gfrestaurant2.MP4,230.0,2,V2 back-centre window,0.25,2,0,available,available,occupied,23,False,2,3,True
+gfrestaurant2.MP4@230.0_T3,,gfrestaurant2.MP4,230.0,3,V3 back-right window,0.25,2,0,available,available,available,23,False,2,3,True
+gfrestaurant2.MP4@230.0_T4,,gfrestaurant2.MP4,230.0,4,V4 middle-left,0.25,2,0,occupied,available,available,23,False,2,3,True
+gfrestaurant2.MP4@230.0_T5,,gfrestaurant2.MP4,230.0,5,V5 middle-right,0.25,2,0,available,available,available,23,False,2,3,True
+gfrestaurant2.MP4@230.0_T6,,gfrestaurant2.MP4,230.0,6,V6 front sofa set,0.25,2,2,occupied,occupied,occupied,23,False,2,3,True
+gfrestaurant2.MP4@230.0_T7,,gfrestaurant2.MP4,230.0,7,V7 front-right wicker,0.25,2,0,available,available,available,23,False,2,3,True
+gfrestaurant2.MP4@240.0_T1,,gfrestaurant2.MP4,240.0,1,V1 back-left window,0.25,3,0,available,available,available,24,False,2,3,True
+gfrestaurant2.MP4@240.0_T2,,gfrestaurant2.MP4,240.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,24,False,2,3,True
+gfrestaurant2.MP4@240.0_T3,,gfrestaurant2.MP4,240.0,3,V3 back-right window,0.25,3,0,available,available,available,24,False,2,3,True
+gfrestaurant2.MP4@240.0_T4,,gfrestaurant2.MP4,240.0,4,V4 middle-left,0.25,3,0,occupied,available,available,24,False,2,3,True
+gfrestaurant2.MP4@240.0_T5,,gfrestaurant2.MP4,240.0,5,V5 middle-right,0.25,3,0,available,available,available,24,False,2,3,True
+gfrestaurant2.MP4@240.0_T6,,gfrestaurant2.MP4,240.0,6,V6 front sofa set,0.25,3,2,occupied,occupied,occupied,24,False,2,3,True
+gfrestaurant2.MP4@240.0_T7,,gfrestaurant2.MP4,240.0,7,V7 front-right wicker,0.25,3,0,available,available,available,24,False,2,3,True
+gfrestaurant2.MP4@250.0_T1,,gfrestaurant2.MP4,250.0,1,V1 back-left window,0.25,3,0,available,available,available,25,False,2,3,True
+gfrestaurant2.MP4@250.0_T2,,gfrestaurant2.MP4,250.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,25,False,2,3,True
+gfrestaurant2.MP4@250.0_T3,,gfrestaurant2.MP4,250.0,3,V3 back-right window,0.25,3,0,available,available,available,25,False,2,3,True
+gfrestaurant2.MP4@250.0_T4,,gfrestaurant2.MP4,250.0,4,V4 middle-left,0.25,3,0,occupied,available,available,25,False,2,3,True
+gfrestaurant2.MP4@250.0_T5,,gfrestaurant2.MP4,250.0,5,V5 middle-right,0.25,3,0,available,available,available,25,False,2,3,True
+gfrestaurant2.MP4@250.0_T6,,gfrestaurant2.MP4,250.0,6,V6 front sofa set,0.25,3,2,occupied,occupied,occupied,25,False,2,3,True
+gfrestaurant2.MP4@250.0_T7,,gfrestaurant2.MP4,250.0,7,V7 front-right wicker,0.25,3,0,available,available,available,25,False,2,3,True
+gfrestaurant2.MP4@260.0_T1,,gfrestaurant2.MP4,260.0,1,V1 back-left window,0.25,2,0,available,available,available,26,False,2,3,True
+gfrestaurant2.MP4@260.0_T2,,gfrestaurant2.MP4,260.0,2,V2 back-centre window,0.25,2,0,available,available,occupied,26,False,2,3,True
+gfrestaurant2.MP4@260.0_T3,,gfrestaurant2.MP4,260.0,3,V3 back-right window,0.25,2,0,available,available,available,26,False,2,3,True
+gfrestaurant2.MP4@260.0_T4,,gfrestaurant2.MP4,260.0,4,V4 middle-left,0.25,2,0,occupied,available,available,26,False,2,3,True
+gfrestaurant2.MP4@260.0_T5,,gfrestaurant2.MP4,260.0,5,V5 middle-right,0.25,2,0,available,available,available,26,False,2,3,True
+gfrestaurant2.MP4@260.0_T6,,gfrestaurant2.MP4,260.0,6,V6 front sofa set,0.25,2,2,occupied,occupied,occupied,26,False,2,3,True
+gfrestaurant2.MP4@260.0_T7,,gfrestaurant2.MP4,260.0,7,V7 front-right wicker,0.25,2,0,available,available,available,26,False,2,3,True
+gfrestaurant2.MP4@270.0_T1,,gfrestaurant2.MP4,270.0,1,V1 back-left window,0.25,1,0,available,available,available,27,False,2,3,True
+gfrestaurant2.MP4@270.0_T2,,gfrestaurant2.MP4,270.0,2,V2 back-centre window,0.25,1,0,available,available,occupied,27,False,2,3,True
+gfrestaurant2.MP4@270.0_T3,,gfrestaurant2.MP4,270.0,3,V3 back-right window,0.25,1,0,available,available,available,27,False,2,3,True
+gfrestaurant2.MP4@270.0_T4,,gfrestaurant2.MP4,270.0,4,V4 middle-left,0.25,1,0,occupied,available,available,27,False,2,3,True
+gfrestaurant2.MP4@270.0_T5,,gfrestaurant2.MP4,270.0,5,V5 middle-right,0.25,1,0,available,available,available,27,False,2,3,True
+gfrestaurant2.MP4@270.0_T6,,gfrestaurant2.MP4,270.0,6,V6 front sofa set,0.25,1,1,occupied,occupied,occupied,27,False,2,3,True
+gfrestaurant2.MP4@270.0_T7,,gfrestaurant2.MP4,270.0,7,V7 front-right wicker,0.25,1,0,available,available,available,27,False,2,3,True
+gfrestaurant2.MP4@280.0_T1,,gfrestaurant2.MP4,280.0,1,V1 back-left window,0.25,2,0,available,available,available,28,False,2,3,True
+gfrestaurant2.MP4@280.0_T2,,gfrestaurant2.MP4,280.0,2,V2 back-centre window,0.25,2,0,available,available,available,28,False,2,3,True
+gfrestaurant2.MP4@280.0_T3,,gfrestaurant2.MP4,280.0,3,V3 back-right window,0.25,2,0,available,available,available,28,False,2,3,True
+gfrestaurant2.MP4@280.0_T4,,gfrestaurant2.MP4,280.0,4,V4 middle-left,0.25,2,0,occupied,available,available,28,False,2,3,True
+gfrestaurant2.MP4@280.0_T5,,gfrestaurant2.MP4,280.0,5,V5 middle-right,0.25,2,0,available,available,available,28,False,2,3,True
+gfrestaurant2.MP4@280.0_T6,,gfrestaurant2.MP4,280.0,6,V6 front sofa set,0.25,2,2,occupied,occupied,occupied,28,False,2,3,True
+gfrestaurant2.MP4@280.0_T7,,gfrestaurant2.MP4,280.0,7,V7 front-right wicker,0.25,2,0,available,available,available,28,False,2,3,True
+gfrestaurant2.MP4@290.0_T1,,gfrestaurant2.MP4,290.0,1,V1 back-left window,0.25,1,0,available,available,available,29,False,2,3,True
+gfrestaurant2.MP4@290.0_T2,,gfrestaurant2.MP4,290.0,2,V2 back-centre window,0.25,1,0,available,available,available,29,False,2,3,True
+gfrestaurant2.MP4@290.0_T3,,gfrestaurant2.MP4,290.0,3,V3 back-right window,0.25,1,0,available,available,available,29,False,2,3,True
+gfrestaurant2.MP4@290.0_T4,,gfrestaurant2.MP4,290.0,4,V4 middle-left,0.25,1,0,available,available,available,29,False,2,3,True
+gfrestaurant2.MP4@290.0_T5,,gfrestaurant2.MP4,290.0,5,V5 middle-right,0.25,1,0,available,available,available,29,False,2,3,True
+gfrestaurant2.MP4@290.0_T6,,gfrestaurant2.MP4,290.0,6,V6 front sofa set,0.25,1,1,occupied,occupied,occupied,29,False,2,3,True
+gfrestaurant2.MP4@290.0_T7,,gfrestaurant2.MP4,290.0,7,V7 front-right wicker,0.25,1,0,available,available,available,29,False,2,3,True
+gfrestaurant2.MP4@300.0_T1,,gfrestaurant2.MP4,300.0,1,V1 back-left window,0.25,2,0,available,available,available,30,False,2,3,True
+gfrestaurant2.MP4@300.0_T2,,gfrestaurant2.MP4,300.0,2,V2 back-centre window,0.25,2,0,available,available,available,30,False,2,3,True
+gfrestaurant2.MP4@300.0_T3,,gfrestaurant2.MP4,300.0,3,V3 back-right window,0.25,2,0,available,available,available,30,False,2,3,True
+gfrestaurant2.MP4@300.0_T4,,gfrestaurant2.MP4,300.0,4,V4 middle-left,0.25,2,0,occupied,available,available,30,False,2,3,True
+gfrestaurant2.MP4@300.0_T5,,gfrestaurant2.MP4,300.0,5,V5 middle-right,0.25,2,0,available,available,available,30,False,2,3,True
+gfrestaurant2.MP4@300.0_T6,,gfrestaurant2.MP4,300.0,6,V6 front sofa set,0.25,2,2,occupied,occupied,occupied,30,False,2,3,True
+gfrestaurant2.MP4@300.0_T7,,gfrestaurant2.MP4,300.0,7,V7 front-right wicker,0.25,2,0,available,available,available,30,False,2,3,True
+gfrestaurant2.MP4@310.0_T1,,gfrestaurant2.MP4,310.0,1,V1 back-left window,0.25,3,0,available,available,available,31,False,2,3,True
+gfrestaurant2.MP4@310.0_T2,,gfrestaurant2.MP4,310.0,2,V2 back-centre window,0.25,3,0,available,available,available,31,False,2,3,True
+gfrestaurant2.MP4@310.0_T3,,gfrestaurant2.MP4,310.0,3,V3 back-right window,0.25,3,0,available,available,available,31,False,2,3,True
+gfrestaurant2.MP4@310.0_T4,,gfrestaurant2.MP4,310.0,4,V4 middle-left,0.25,3,0,occupied,available,available,31,False,2,3,True
+gfrestaurant2.MP4@310.0_T5,,gfrestaurant2.MP4,310.0,5,V5 middle-right,0.25,3,0,available,available,available,31,False,2,3,True
+gfrestaurant2.MP4@310.0_T6,,gfrestaurant2.MP4,310.0,6,V6 front sofa set,0.25,3,3,occupied,occupied,occupied,31,False,2,3,True
+gfrestaurant2.MP4@310.0_T7,,gfrestaurant2.MP4,310.0,7,V7 front-right wicker,0.25,3,0,available,available,available,31,False,2,3,True
+gfrestaurant2.MP4@320.0_T1,,gfrestaurant2.MP4,320.0,1,V1 back-left window,0.25,2,0,available,available,available,32,False,2,3,True
+gfrestaurant2.MP4@320.0_T2,,gfrestaurant2.MP4,320.0,2,V2 back-centre window,0.25,2,0,available,available,available,32,False,2,3,True
+gfrestaurant2.MP4@320.0_T3,,gfrestaurant2.MP4,320.0,3,V3 back-right window,0.25,2,0,available,available,available,32,False,2,3,True
+gfrestaurant2.MP4@320.0_T4,,gfrestaurant2.MP4,320.0,4,V4 middle-left,0.25,2,0,occupied,available,available,32,False,2,3,True
+gfrestaurant2.MP4@320.0_T5,,gfrestaurant2.MP4,320.0,5,V5 middle-right,0.25,2,0,available,available,available,32,False,2,3,True
+gfrestaurant2.MP4@320.0_T6,,gfrestaurant2.MP4,320.0,6,V6 front sofa set,0.25,2,2,occupied,occupied,occupied,32,False,2,3,True
+gfrestaurant2.MP4@320.0_T7,,gfrestaurant2.MP4,320.0,7,V7 front-right wicker,0.25,2,0,available,available,available,32,False,2,3,True
+gfrestaurant2.MP4@330.0_T1,,gfrestaurant2.MP4,330.0,1,V1 back-left window,0.25,2,0,available,available,available,33,False,2,3,True
+gfrestaurant2.MP4@330.0_T2,,gfrestaurant2.MP4,330.0,2,V2 back-centre window,0.25,2,0,available,available,available,33,False,2,3,True
+gfrestaurant2.MP4@330.0_T3,,gfrestaurant2.MP4,330.0,3,V3 back-right window,0.25,2,0,available,available,available,33,False,2,3,True
+gfrestaurant2.MP4@330.0_T4,,gfrestaurant2.MP4,330.0,4,V4 middle-left,0.25,2,0,occupied,available,available,33,False,2,3,True
+gfrestaurant2.MP4@330.0_T5,,gfrestaurant2.MP4,330.0,5,V5 middle-right,0.25,2,0,available,available,available,33,False,2,3,True
+gfrestaurant2.MP4@330.0_T6,,gfrestaurant2.MP4,330.0,6,V6 front sofa set,0.25,2,1,occupied,occupied,occupied,33,False,2,3,True
+gfrestaurant2.MP4@330.0_T7,,gfrestaurant2.MP4,330.0,7,V7 front-right wicker,0.25,2,0,available,available,available,33,False,2,3,True
+gfrestaurant2.MP4@340.0_T1,,gfrestaurant2.MP4,340.0,1,V1 back-left window,0.25,4,1,occupied,occupied,available,34,False,2,3,True
+gfrestaurant2.MP4@340.0_T2,,gfrestaurant2.MP4,340.0,2,V2 back-centre window,0.25,4,1,occupied,occupied,available,34,False,2,3,True
+gfrestaurant2.MP4@340.0_T3,,gfrestaurant2.MP4,340.0,3,V3 back-right window,0.25,4,0,available,available,available,34,False,2,3,True
+gfrestaurant2.MP4@340.0_T4,,gfrestaurant2.MP4,340.0,4,V4 middle-left,0.25,4,0,occupied,available,available,34,False,2,3,True
+gfrestaurant2.MP4@340.0_T5,,gfrestaurant2.MP4,340.0,5,V5 middle-right,0.25,4,0,available,available,available,34,False,2,3,True
+gfrestaurant2.MP4@340.0_T6,,gfrestaurant2.MP4,340.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,34,False,2,3,True
+gfrestaurant2.MP4@340.0_T7,,gfrestaurant2.MP4,340.0,7,V7 front-right wicker,0.25,4,0,available,available,available,34,False,2,3,True
+gfrestaurant2.MP4@350.0_T1,,gfrestaurant2.MP4,350.0,1,V1 back-left window,0.25,3,0,available,available,available,35,False,2,3,True
+gfrestaurant2.MP4@350.0_T2,,gfrestaurant2.MP4,350.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,35,False,2,3,True
+gfrestaurant2.MP4@350.0_T3,,gfrestaurant2.MP4,350.0,3,V3 back-right window,0.25,3,0,available,available,available,35,False,2,3,True
+gfrestaurant2.MP4@350.0_T4,,gfrestaurant2.MP4,350.0,4,V4 middle-left,0.25,3,0,available,available,available,35,False,2,3,True
+gfrestaurant2.MP4@350.0_T5,,gfrestaurant2.MP4,350.0,5,V5 middle-right,0.25,3,0,available,available,available,35,False,2,3,True
+gfrestaurant2.MP4@350.0_T6,,gfrestaurant2.MP4,350.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,occupied,35,False,2,3,True
+gfrestaurant2.MP4@350.0_T7,,gfrestaurant2.MP4,350.0,7,V7 front-right wicker,0.25,3,0,available,available,available,35,False,2,3,True
+gfrestaurant2.MP4@360.0_T1,,gfrestaurant2.MP4,360.0,1,V1 back-left window,0.25,3,0,available,available,available,36,False,2,3,True
+gfrestaurant2.MP4@360.0_T2,,gfrestaurant2.MP4,360.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,36,False,2,3,True
+gfrestaurant2.MP4@360.0_T3,,gfrestaurant2.MP4,360.0,3,V3 back-right window,0.25,3,0,available,available,available,36,False,2,3,True
+gfrestaurant2.MP4@360.0_T4,,gfrestaurant2.MP4,360.0,4,V4 middle-left,0.25,3,0,available,available,available,36,False,2,3,True
+gfrestaurant2.MP4@360.0_T5,,gfrestaurant2.MP4,360.0,5,V5 middle-right,0.25,3,0,available,available,available,36,False,2,3,True
+gfrestaurant2.MP4@360.0_T6,,gfrestaurant2.MP4,360.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,occupied,36,False,2,3,True
+gfrestaurant2.MP4@360.0_T7,,gfrestaurant2.MP4,360.0,7,V7 front-right wicker,0.25,3,0,available,available,available,36,False,2,3,True
+gfrestaurant2.MP4@370.0_T1,,gfrestaurant2.MP4,370.0,1,V1 back-left window,0.25,3,0,available,available,available,37,False,2,3,True
+gfrestaurant2.MP4@370.0_T2,,gfrestaurant2.MP4,370.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,37,False,2,3,True
+gfrestaurant2.MP4@370.0_T3,,gfrestaurant2.MP4,370.0,3,V3 back-right window,0.25,3,0,available,available,available,37,False,2,3,True
+gfrestaurant2.MP4@370.0_T4,,gfrestaurant2.MP4,370.0,4,V4 middle-left,0.25,3,0,available,available,available,37,False,2,3,True
+gfrestaurant2.MP4@370.0_T5,,gfrestaurant2.MP4,370.0,5,V5 middle-right,0.25,3,0,available,available,available,37,False,2,3,True
+gfrestaurant2.MP4@370.0_T6,,gfrestaurant2.MP4,370.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,occupied,37,False,2,3,True
+gfrestaurant2.MP4@370.0_T7,,gfrestaurant2.MP4,370.0,7,V7 front-right wicker,0.25,3,0,available,available,available,37,False,2,3,True
+gfrestaurant2.MP4@380.0_T1,,gfrestaurant2.MP4,380.0,1,V1 back-left window,0.25,4,0,available,available,available,38,False,2,3,True
+gfrestaurant2.MP4@380.0_T2,,gfrestaurant2.MP4,380.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,38,False,2,3,True
+gfrestaurant2.MP4@380.0_T3,,gfrestaurant2.MP4,380.0,3,V3 back-right window,0.25,4,0,available,available,available,38,False,2,3,True
+gfrestaurant2.MP4@380.0_T4,,gfrestaurant2.MP4,380.0,4,V4 middle-left,0.25,4,0,occupied,available,available,38,False,2,3,True
+gfrestaurant2.MP4@380.0_T5,,gfrestaurant2.MP4,380.0,5,V5 middle-right,0.25,4,0,available,available,available,38,False,2,3,True
+gfrestaurant2.MP4@380.0_T6,,gfrestaurant2.MP4,380.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,38,False,2,3,True
+gfrestaurant2.MP4@380.0_T7,,gfrestaurant2.MP4,380.0,7,V7 front-right wicker,0.25,4,0,available,available,available,38,False,2,3,True
+gfrestaurant2.MP4@390.0_T1,,gfrestaurant2.MP4,390.0,1,V1 back-left window,0.25,4,0,available,available,available,39,False,2,3,True
+gfrestaurant2.MP4@390.0_T2,,gfrestaurant2.MP4,390.0,2,V2 back-centre window,0.25,4,3,occupied,occupied,occupied,39,False,2,3,True
+gfrestaurant2.MP4@390.0_T3,,gfrestaurant2.MP4,390.0,3,V3 back-right window,0.25,4,0,available,available,available,39,False,2,3,True
+gfrestaurant2.MP4@390.0_T4,,gfrestaurant2.MP4,390.0,4,V4 middle-left,0.25,4,0,occupied,available,available,39,False,2,3,True
+gfrestaurant2.MP4@390.0_T5,,gfrestaurant2.MP4,390.0,5,V5 middle-right,0.25,4,0,available,available,available,39,False,2,3,True
+gfrestaurant2.MP4@390.0_T6,,gfrestaurant2.MP4,390.0,6,V6 front sofa set,0.25,4,0,occupied,available,occupied,39,False,2,3,True
+gfrestaurant2.MP4@390.0_T7,,gfrestaurant2.MP4,390.0,7,V7 front-right wicker,0.25,4,0,available,available,available,39,False,2,3,True
+gfrestaurant2.MP4@400.0_T1,,gfrestaurant2.MP4,400.0,1,V1 back-left window,0.25,5,0,available,available,available,40,False,2,3,True
+gfrestaurant2.MP4@400.0_T2,,gfrestaurant2.MP4,400.0,2,V2 back-centre window,0.25,5,3,occupied,occupied,occupied,40,False,2,3,True
+gfrestaurant2.MP4@400.0_T3,,gfrestaurant2.MP4,400.0,3,V3 back-right window,0.25,5,0,available,available,available,40,False,2,3,True
+gfrestaurant2.MP4@400.0_T4,,gfrestaurant2.MP4,400.0,4,V4 middle-left,0.25,5,0,occupied,available,available,40,False,2,3,True
+gfrestaurant2.MP4@400.0_T5,,gfrestaurant2.MP4,400.0,5,V5 middle-right,0.25,5,0,available,available,available,40,False,2,3,True
+gfrestaurant2.MP4@400.0_T6,,gfrestaurant2.MP4,400.0,6,V6 front sofa set,0.25,5,2,occupied,occupied,occupied,40,False,2,3,True
+gfrestaurant2.MP4@400.0_T7,,gfrestaurant2.MP4,400.0,7,V7 front-right wicker,0.25,5,0,available,available,available,40,False,2,3,True
+gfrestaurant2.MP4@410.0_T1,,gfrestaurant2.MP4,410.0,1,V1 back-left window,0.25,6,0,available,available,available,41,False,2,3,True
+gfrestaurant2.MP4@410.0_T2,,gfrestaurant2.MP4,410.0,2,V2 back-centre window,0.25,6,2,occupied,occupied,occupied,41,False,2,3,True
+gfrestaurant2.MP4@410.0_T3,,gfrestaurant2.MP4,410.0,3,V3 back-right window,0.25,6,0,available,available,available,41,False,2,3,True
+gfrestaurant2.MP4@410.0_T4,,gfrestaurant2.MP4,410.0,4,V4 middle-left,0.25,6,0,occupied,available,available,41,False,2,3,True
+gfrestaurant2.MP4@410.0_T5,,gfrestaurant2.MP4,410.0,5,V5 middle-right,0.25,6,0,available,available,available,41,False,2,3,True
+gfrestaurant2.MP4@410.0_T6,,gfrestaurant2.MP4,410.0,6,V6 front sofa set,0.25,6,3,occupied,occupied,occupied,41,False,2,3,True
+gfrestaurant2.MP4@410.0_T7,,gfrestaurant2.MP4,410.0,7,V7 front-right wicker,0.25,6,0,available,available,available,41,False,2,3,True
+gfrestaurant2.MP4@420.0_T1,,gfrestaurant2.MP4,420.0,1,V1 back-left window,0.25,4,0,available,available,available,42,False,2,3,True
+gfrestaurant2.MP4@420.0_T2,,gfrestaurant2.MP4,420.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,42,False,2,3,True
+gfrestaurant2.MP4@420.0_T3,,gfrestaurant2.MP4,420.0,3,V3 back-right window,0.25,4,0,available,available,available,42,False,2,3,True
+gfrestaurant2.MP4@420.0_T4,,gfrestaurant2.MP4,420.0,4,V4 middle-left,0.25,4,0,occupied,available,available,42,False,2,3,True
+gfrestaurant2.MP4@420.0_T5,,gfrestaurant2.MP4,420.0,5,V5 middle-right,0.25,4,0,available,available,available,42,False,2,3,True
+gfrestaurant2.MP4@420.0_T6,,gfrestaurant2.MP4,420.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,42,False,2,3,True
+gfrestaurant2.MP4@420.0_T7,,gfrestaurant2.MP4,420.0,7,V7 front-right wicker,0.25,4,0,available,available,available,42,False,2,3,True
+gfrestaurant2.MP4@430.0_T1,,gfrestaurant2.MP4,430.0,1,V1 back-left window,0.25,3,0,available,available,available,43,False,2,3,True
+gfrestaurant2.MP4@430.0_T2,,gfrestaurant2.MP4,430.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,43,False,2,3,True
+gfrestaurant2.MP4@430.0_T3,,gfrestaurant2.MP4,430.0,3,V3 back-right window,0.25,3,0,available,available,available,43,False,2,3,True
+gfrestaurant2.MP4@430.0_T4,,gfrestaurant2.MP4,430.0,4,V4 middle-left,0.25,3,0,occupied,available,available,43,False,2,3,True
+gfrestaurant2.MP4@430.0_T5,,gfrestaurant2.MP4,430.0,5,V5 middle-right,0.25,3,0,available,available,available,43,False,2,3,True
+gfrestaurant2.MP4@430.0_T6,,gfrestaurant2.MP4,430.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,occupied,43,False,2,3,True
+gfrestaurant2.MP4@430.0_T7,,gfrestaurant2.MP4,430.0,7,V7 front-right wicker,0.25,3,0,available,available,available,43,False,2,3,True
+gfrestaurant2.MP4@440.0_T1,,gfrestaurant2.MP4,440.0,1,V1 back-left window,0.25,3,0,available,available,available,44,False,2,3,True
+gfrestaurant2.MP4@440.0_T2,,gfrestaurant2.MP4,440.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,44,False,2,3,True
+gfrestaurant2.MP4@440.0_T3,,gfrestaurant2.MP4,440.0,3,V3 back-right window,0.25,3,0,available,available,available,44,False,2,3,True
+gfrestaurant2.MP4@440.0_T4,,gfrestaurant2.MP4,440.0,4,V4 middle-left,0.25,3,0,occupied,available,available,44,False,2,3,True
+gfrestaurant2.MP4@440.0_T5,,gfrestaurant2.MP4,440.0,5,V5 middle-right,0.25,3,0,available,available,available,44,False,2,3,True
+gfrestaurant2.MP4@440.0_T6,,gfrestaurant2.MP4,440.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,occupied,44,False,2,3,True
+gfrestaurant2.MP4@440.0_T7,,gfrestaurant2.MP4,440.0,7,V7 front-right wicker,0.25,3,0,available,available,available,44,False,2,3,True
+gfrestaurant2.MP4@450.0_T1,,gfrestaurant2.MP4,450.0,1,V1 back-left window,0.25,3,0,available,available,available,45,False,2,3,True
+gfrestaurant2.MP4@450.0_T2,,gfrestaurant2.MP4,450.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,45,False,2,3,True
+gfrestaurant2.MP4@450.0_T3,,gfrestaurant2.MP4,450.0,3,V3 back-right window,0.25,3,0,available,available,available,45,False,2,3,True
+gfrestaurant2.MP4@450.0_T4,,gfrestaurant2.MP4,450.0,4,V4 middle-left,0.25,3,0,occupied,available,available,45,False,2,3,True
+gfrestaurant2.MP4@450.0_T5,,gfrestaurant2.MP4,450.0,5,V5 middle-right,0.25,3,0,available,available,available,45,False,2,3,True
+gfrestaurant2.MP4@450.0_T6,,gfrestaurant2.MP4,450.0,6,V6 front sofa set,0.25,3,2,occupied,occupied,occupied,45,False,2,3,True
+gfrestaurant2.MP4@450.0_T7,,gfrestaurant2.MP4,450.0,7,V7 front-right wicker,0.25,3,0,available,available,available,45,False,2,3,True
+gfrestaurant2.MP4@460.0_T1,,gfrestaurant2.MP4,460.0,1,V1 back-left window,0.25,3,0,available,available,available,46,False,2,3,True
+gfrestaurant2.MP4@460.0_T2,,gfrestaurant2.MP4,460.0,2,V2 back-centre window,0.25,3,0,available,available,occupied,46,False,2,3,True
+gfrestaurant2.MP4@460.0_T3,,gfrestaurant2.MP4,460.0,3,V3 back-right window,0.25,3,0,available,available,available,46,False,2,3,True
+gfrestaurant2.MP4@460.0_T4,,gfrestaurant2.MP4,460.0,4,V4 middle-left,0.25,3,0,occupied,available,available,46,False,2,3,True
+gfrestaurant2.MP4@460.0_T5,,gfrestaurant2.MP4,460.0,5,V5 middle-right,0.25,3,0,available,available,available,46,False,2,3,True
+gfrestaurant2.MP4@460.0_T6,,gfrestaurant2.MP4,460.0,6,V6 front sofa set,0.25,3,2,occupied,occupied,occupied,46,False,2,3,True
+gfrestaurant2.MP4@460.0_T7,,gfrestaurant2.MP4,460.0,7,V7 front-right wicker,0.25,3,0,available,available,available,46,False,2,3,True
+gfrestaurant2.MP4@470.0_T1,,gfrestaurant2.MP4,470.0,1,V1 back-left window,0.25,4,0,available,available,available,47,False,2,3,True
+gfrestaurant2.MP4@470.0_T2,,gfrestaurant2.MP4,470.0,2,V2 back-centre window,0.25,4,1,occupied,occupied,occupied,47,False,2,3,True
+gfrestaurant2.MP4@470.0_T3,,gfrestaurant2.MP4,470.0,3,V3 back-right window,0.25,4,0,available,available,available,47,False,2,3,True
+gfrestaurant2.MP4@470.0_T4,,gfrestaurant2.MP4,470.0,4,V4 middle-left,0.25,4,0,occupied,available,available,47,False,2,3,True
+gfrestaurant2.MP4@470.0_T5,,gfrestaurant2.MP4,470.0,5,V5 middle-right,0.25,4,0,available,available,available,47,False,2,3,True
+gfrestaurant2.MP4@470.0_T6,,gfrestaurant2.MP4,470.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,47,False,2,3,True
+gfrestaurant2.MP4@470.0_T7,,gfrestaurant2.MP4,470.0,7,V7 front-right wicker,0.25,4,0,available,available,available,47,False,2,3,True
+gfrestaurant2.MP4@480.0_T1,,gfrestaurant2.MP4,480.0,1,V1 back-left window,0.25,7,0,available,available,available,48,False,2,3,True
+gfrestaurant2.MP4@480.0_T2,,gfrestaurant2.MP4,480.0,2,V2 back-centre window,0.25,7,3,occupied,occupied,occupied,48,False,2,3,True
+gfrestaurant2.MP4@480.0_T3,,gfrestaurant2.MP4,480.0,3,V3 back-right window,0.25,7,0,available,available,available,48,False,2,3,True
+gfrestaurant2.MP4@480.0_T4,,gfrestaurant2.MP4,480.0,4,V4 middle-left,0.25,7,0,occupied,available,available,48,False,2,3,True
+gfrestaurant2.MP4@480.0_T5,,gfrestaurant2.MP4,480.0,5,V5 middle-right,0.25,7,0,available,available,available,48,False,2,3,True
+gfrestaurant2.MP4@480.0_T6,,gfrestaurant2.MP4,480.0,6,V6 front sofa set,0.25,7,3,occupied,occupied,occupied,48,False,2,3,True
+gfrestaurant2.MP4@480.0_T7,,gfrestaurant2.MP4,480.0,7,V7 front-right wicker,0.25,7,0,available,available,available,48,False,2,3,True
+gfrestaurant2.MP4@490.0_T1,,gfrestaurant2.MP4,490.0,1,V1 back-left window,0.25,3,0,available,available,available,49,False,2,3,True
+gfrestaurant2.MP4@490.0_T2,,gfrestaurant2.MP4,490.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,49,False,2,3,True
+gfrestaurant2.MP4@490.0_T3,,gfrestaurant2.MP4,490.0,3,V3 back-right window,0.25,3,0,available,available,available,49,False,2,3,True
+gfrestaurant2.MP4@490.0_T4,,gfrestaurant2.MP4,490.0,4,V4 middle-left,0.25,3,0,occupied,available,available,49,False,2,3,True
+gfrestaurant2.MP4@490.0_T5,,gfrestaurant2.MP4,490.0,5,V5 middle-right,0.25,3,0,available,available,available,49,False,2,3,True
+gfrestaurant2.MP4@490.0_T6,,gfrestaurant2.MP4,490.0,6,V6 front sofa set,0.25,3,2,occupied,occupied,occupied,49,False,2,3,True
+gfrestaurant2.MP4@490.0_T7,,gfrestaurant2.MP4,490.0,7,V7 front-right wicker,0.25,3,0,available,available,available,49,False,2,3,True
+gfrestaurant2.MP4@500.0_T1,,gfrestaurant2.MP4,500.0,1,V1 back-left window,0.25,3,0,available,available,available,50,False,2,3,True
+gfrestaurant2.MP4@500.0_T2,,gfrestaurant2.MP4,500.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,50,False,2,3,True
+gfrestaurant2.MP4@500.0_T3,,gfrestaurant2.MP4,500.0,3,V3 back-right window,0.25,3,0,available,available,available,50,False,2,3,True
+gfrestaurant2.MP4@500.0_T4,,gfrestaurant2.MP4,500.0,4,V4 middle-left,0.25,3,0,occupied,available,available,50,False,2,3,True
+gfrestaurant2.MP4@500.0_T5,,gfrestaurant2.MP4,500.0,5,V5 middle-right,0.25,3,0,available,available,available,50,False,2,3,True
+gfrestaurant2.MP4@500.0_T6,,gfrestaurant2.MP4,500.0,6,V6 front sofa set,0.25,3,2,occupied,occupied,occupied,50,False,2,3,True
+gfrestaurant2.MP4@500.0_T7,,gfrestaurant2.MP4,500.0,7,V7 front-right wicker,0.25,3,0,available,available,available,50,False,2,3,True
+gfrestaurant2.MP4@510.0_T1,,gfrestaurant2.MP4,510.0,1,V1 back-left window,0.25,4,0,available,available,available,51,False,2,3,True
+gfrestaurant2.MP4@510.0_T2,,gfrestaurant2.MP4,510.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,51,False,2,3,True
+gfrestaurant2.MP4@510.0_T3,,gfrestaurant2.MP4,510.0,3,V3 back-right window,0.25,4,0,available,available,available,51,False,2,3,True
+gfrestaurant2.MP4@510.0_T4,,gfrestaurant2.MP4,510.0,4,V4 middle-left,0.25,4,0,occupied,available,available,51,False,2,3,True
+gfrestaurant2.MP4@510.0_T5,,gfrestaurant2.MP4,510.0,5,V5 middle-right,0.25,4,0,available,available,available,51,False,2,3,True
+gfrestaurant2.MP4@510.0_T6,,gfrestaurant2.MP4,510.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,51,False,2,3,True
+gfrestaurant2.MP4@510.0_T7,,gfrestaurant2.MP4,510.0,7,V7 front-right wicker,0.25,4,0,available,available,available,51,False,2,3,True
+gfrestaurant2.MP4@520.0_T1,,gfrestaurant2.MP4,520.0,1,V1 back-left window,0.25,2,0,available,available,available,52,False,2,3,True
+gfrestaurant2.MP4@520.0_T2,,gfrestaurant2.MP4,520.0,2,V2 back-centre window,0.25,2,1,occupied,occupied,occupied,52,False,2,3,True
+gfrestaurant2.MP4@520.0_T3,,gfrestaurant2.MP4,520.0,3,V3 back-right window,0.25,2,0,available,available,available,52,False,2,3,True
+gfrestaurant2.MP4@520.0_T4,,gfrestaurant2.MP4,520.0,4,V4 middle-left,0.25,2,0,occupied,available,available,52,False,2,3,True
+gfrestaurant2.MP4@520.0_T5,,gfrestaurant2.MP4,520.0,5,V5 middle-right,0.25,2,0,available,available,available,52,False,2,3,True
+gfrestaurant2.MP4@520.0_T6,,gfrestaurant2.MP4,520.0,6,V6 front sofa set,0.25,2,1,occupied,occupied,occupied,52,False,2,3,True
+gfrestaurant2.MP4@520.0_T7,,gfrestaurant2.MP4,520.0,7,V7 front-right wicker,0.25,2,0,available,available,available,52,False,2,3,True
+gfrestaurant2.MP4@530.0_T1,,gfrestaurant2.MP4,530.0,1,V1 back-left window,0.25,4,0,available,available,available,53,False,2,3,True
+gfrestaurant2.MP4@530.0_T2,,gfrestaurant2.MP4,530.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,53,False,2,3,True
+gfrestaurant2.MP4@530.0_T3,,gfrestaurant2.MP4,530.0,3,V3 back-right window,0.25,4,0,available,available,available,53,False,2,3,True
+gfrestaurant2.MP4@530.0_T4,,gfrestaurant2.MP4,530.0,4,V4 middle-left,0.25,4,0,occupied,available,available,53,False,2,3,True
+gfrestaurant2.MP4@530.0_T5,,gfrestaurant2.MP4,530.0,5,V5 middle-right,0.25,4,0,available,available,available,53,False,2,3,True
+gfrestaurant2.MP4@530.0_T6,,gfrestaurant2.MP4,530.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,53,False,2,3,True
+gfrestaurant2.MP4@530.0_T7,,gfrestaurant2.MP4,530.0,7,V7 front-right wicker,0.25,4,0,available,available,available,53,False,2,3,True
+gfrestaurant2.MP4@540.0_T1,,gfrestaurant2.MP4,540.0,1,V1 back-left window,0.25,6,0,available,available,available,54,False,2,3,True
+gfrestaurant2.MP4@540.0_T2,,gfrestaurant2.MP4,540.0,2,V2 back-centre window,0.25,6,2,occupied,occupied,occupied,54,False,2,3,True
+gfrestaurant2.MP4@540.0_T3,,gfrestaurant2.MP4,540.0,3,V3 back-right window,0.25,6,0,available,available,available,54,False,2,3,True
+gfrestaurant2.MP4@540.0_T4,,gfrestaurant2.MP4,540.0,4,V4 middle-left,0.25,6,0,occupied,available,available,54,False,2,3,True
+gfrestaurant2.MP4@540.0_T5,,gfrestaurant2.MP4,540.0,5,V5 middle-right,0.25,6,0,occupied,available,available,54,False,2,3,True
+gfrestaurant2.MP4@540.0_T6,,gfrestaurant2.MP4,540.0,6,V6 front sofa set,0.25,6,2,occupied,occupied,occupied,54,False,2,3,True
+gfrestaurant2.MP4@540.0_T7,,gfrestaurant2.MP4,540.0,7,V7 front-right wicker,0.25,6,0,occupied,available,available,54,False,2,3,True
+gfrestaurant2.MP4@550.0_T1,,gfrestaurant2.MP4,550.0,1,V1 back-left window,0.25,5,0,available,available,available,55,False,2,3,True
+gfrestaurant2.MP4@550.0_T2,,gfrestaurant2.MP4,550.0,2,V2 back-centre window,0.25,5,2,occupied,occupied,occupied,55,False,2,3,True
+gfrestaurant2.MP4@550.0_T3,,gfrestaurant2.MP4,550.0,3,V3 back-right window,0.25,5,0,available,available,available,55,False,2,3,True
+gfrestaurant2.MP4@550.0_T4,,gfrestaurant2.MP4,550.0,4,V4 middle-left,0.25,5,0,occupied,available,available,55,False,2,3,True
+gfrestaurant2.MP4@550.0_T5,,gfrestaurant2.MP4,550.0,5,V5 middle-right,0.25,5,0,available,available,available,55,False,2,3,True
+gfrestaurant2.MP4@550.0_T6,,gfrestaurant2.MP4,550.0,6,V6 front sofa set,0.25,5,2,occupied,occupied,occupied,55,False,2,3,True
+gfrestaurant2.MP4@550.0_T7,,gfrestaurant2.MP4,550.0,7,V7 front-right wicker,0.25,5,0,available,available,available,55,False,2,3,True
+gfrestaurant2.MP4@560.0_T1,,gfrestaurant2.MP4,560.0,1,V1 back-left window,0.25,5,0,available,available,available,56,False,2,3,True
+gfrestaurant2.MP4@560.0_T2,,gfrestaurant2.MP4,560.0,2,V2 back-centre window,0.25,5,2,occupied,occupied,occupied,56,False,2,3,True
+gfrestaurant2.MP4@560.0_T3,,gfrestaurant2.MP4,560.0,3,V3 back-right window,0.25,5,0,available,available,available,56,False,2,3,True
+gfrestaurant2.MP4@560.0_T4,,gfrestaurant2.MP4,560.0,4,V4 middle-left,0.25,5,0,occupied,available,available,56,False,2,3,True
+gfrestaurant2.MP4@560.0_T5,,gfrestaurant2.MP4,560.0,5,V5 middle-right,0.25,5,0,available,available,available,56,False,2,3,True
+gfrestaurant2.MP4@560.0_T6,,gfrestaurant2.MP4,560.0,6,V6 front sofa set,0.25,5,2,occupied,occupied,occupied,56,False,2,3,True
+gfrestaurant2.MP4@560.0_T7,,gfrestaurant2.MP4,560.0,7,V7 front-right wicker,0.25,5,0,available,available,available,56,False,2,3,True
+gfrestaurant2.MP4@570.0_T1,,gfrestaurant2.MP4,570.0,1,V1 back-left window,0.25,4,0,available,available,available,57,False,2,3,True
+gfrestaurant2.MP4@570.0_T2,,gfrestaurant2.MP4,570.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,57,False,2,3,True
+gfrestaurant2.MP4@570.0_T3,,gfrestaurant2.MP4,570.0,3,V3 back-right window,0.25,4,0,available,available,available,57,False,2,3,True
+gfrestaurant2.MP4@570.0_T4,,gfrestaurant2.MP4,570.0,4,V4 middle-left,0.25,4,0,occupied,available,available,57,False,2,3,True
+gfrestaurant2.MP4@570.0_T5,,gfrestaurant2.MP4,570.0,5,V5 middle-right,0.25,4,0,available,available,available,57,False,2,3,True
+gfrestaurant2.MP4@570.0_T6,,gfrestaurant2.MP4,570.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,57,False,2,3,True
+gfrestaurant2.MP4@570.0_T7,,gfrestaurant2.MP4,570.0,7,V7 front-right wicker,0.25,4,0,available,available,available,57,False,2,3,True
+gfrestaurant2.MP4@580.0_T1,,gfrestaurant2.MP4,580.0,1,V1 back-left window,0.25,3,0,available,available,available,58,False,2,3,True
+gfrestaurant2.MP4@580.0_T2,,gfrestaurant2.MP4,580.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,58,False,2,3,True
+gfrestaurant2.MP4@580.0_T3,,gfrestaurant2.MP4,580.0,3,V3 back-right window,0.25,3,0,available,available,available,58,False,2,3,True
+gfrestaurant2.MP4@580.0_T4,,gfrestaurant2.MP4,580.0,4,V4 middle-left,0.25,3,0,occupied,available,available,58,False,2,3,True
+gfrestaurant2.MP4@580.0_T5,,gfrestaurant2.MP4,580.0,5,V5 middle-right,0.25,3,0,available,available,available,58,False,2,3,True
+gfrestaurant2.MP4@580.0_T6,,gfrestaurant2.MP4,580.0,6,V6 front sofa set,0.25,3,2,occupied,occupied,occupied,58,False,2,3,True
+gfrestaurant2.MP4@580.0_T7,,gfrestaurant2.MP4,580.0,7,V7 front-right wicker,0.25,3,0,available,available,available,58,False,2,3,True
+gfrestaurant2.MP4@590.0_T1,,gfrestaurant2.MP4,590.0,1,V1 back-left window,0.25,6,0,available,available,available,59,False,2,3,True
+gfrestaurant2.MP4@590.0_T2,,gfrestaurant2.MP4,590.0,2,V2 back-centre window,0.25,6,3,occupied,occupied,occupied,59,False,2,3,True
+gfrestaurant2.MP4@590.0_T3,,gfrestaurant2.MP4,590.0,3,V3 back-right window,0.25,6,0,available,available,available,59,False,2,3,True
+gfrestaurant2.MP4@590.0_T4,,gfrestaurant2.MP4,590.0,4,V4 middle-left,0.25,6,0,occupied,available,available,59,False,2,3,True
+gfrestaurant2.MP4@590.0_T5,,gfrestaurant2.MP4,590.0,5,V5 middle-right,0.25,6,0,available,available,available,59,False,2,3,True
+gfrestaurant2.MP4@590.0_T6,,gfrestaurant2.MP4,590.0,6,V6 front sofa set,0.25,6,3,occupied,occupied,occupied,59,False,2,3,True
+gfrestaurant2.MP4@590.0_T7,,gfrestaurant2.MP4,590.0,7,V7 front-right wicker,0.25,6,0,available,available,available,59,False,2,3,True
+gfrestaurant2.MP4@600.0_T1,,gfrestaurant2.MP4,600.0,1,V1 back-left window,0.25,4,0,available,available,available,60,False,2,3,True
+gfrestaurant2.MP4@600.0_T2,,gfrestaurant2.MP4,600.0,2,V2 back-centre window,0.25,4,1,occupied,occupied,occupied,60,False,2,3,True
+gfrestaurant2.MP4@600.0_T3,,gfrestaurant2.MP4,600.0,3,V3 back-right window,0.25,4,0,available,available,available,60,False,2,3,True
+gfrestaurant2.MP4@600.0_T4,,gfrestaurant2.MP4,600.0,4,V4 middle-left,0.25,4,0,occupied,available,available,60,False,2,3,True
+gfrestaurant2.MP4@600.0_T5,,gfrestaurant2.MP4,600.0,5,V5 middle-right,0.25,4,0,available,available,available,60,False,2,3,True
+gfrestaurant2.MP4@600.0_T6,,gfrestaurant2.MP4,600.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,60,False,2,3,True
+gfrestaurant2.MP4@600.0_T7,,gfrestaurant2.MP4,600.0,7,V7 front-right wicker,0.25,4,0,available,available,available,60,False,2,3,True
+gfrestaurant2.MP4@610.0_T1,,gfrestaurant2.MP4,610.0,1,V1 back-left window,0.25,4,0,available,available,available,61,False,2,3,True
+gfrestaurant2.MP4@610.0_T2,,gfrestaurant2.MP4,610.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,61,False,2,3,True
+gfrestaurant2.MP4@610.0_T3,,gfrestaurant2.MP4,610.0,3,V3 back-right window,0.25,4,0,available,available,available,61,False,2,3,True
+gfrestaurant2.MP4@610.0_T4,,gfrestaurant2.MP4,610.0,4,V4 middle-left,0.25,4,0,occupied,available,available,61,False,2,3,True
+gfrestaurant2.MP4@610.0_T5,,gfrestaurant2.MP4,610.0,5,V5 middle-right,0.25,4,0,available,available,available,61,False,2,3,True
+gfrestaurant2.MP4@610.0_T6,,gfrestaurant2.MP4,610.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,61,False,2,3,True
+gfrestaurant2.MP4@610.0_T7,,gfrestaurant2.MP4,610.0,7,V7 front-right wicker,0.25,4,0,available,available,available,61,False,2,3,True
+gfrestaurant2.MP4@620.0_T1,,gfrestaurant2.MP4,620.0,1,V1 back-left window,0.25,3,0,available,available,available,62,False,2,3,True
+gfrestaurant2.MP4@620.0_T2,,gfrestaurant2.MP4,620.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,62,False,2,3,True
+gfrestaurant2.MP4@620.0_T3,,gfrestaurant2.MP4,620.0,3,V3 back-right window,0.25,3,0,available,available,available,62,False,2,3,True
+gfrestaurant2.MP4@620.0_T4,,gfrestaurant2.MP4,620.0,4,V4 middle-left,0.25,3,0,available,available,available,62,False,2,3,True
+gfrestaurant2.MP4@620.0_T5,,gfrestaurant2.MP4,620.0,5,V5 middle-right,0.25,3,0,available,available,available,62,False,2,3,True
+gfrestaurant2.MP4@620.0_T6,,gfrestaurant2.MP4,620.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,occupied,62,False,2,3,True
+gfrestaurant2.MP4@620.0_T7,,gfrestaurant2.MP4,620.0,7,V7 front-right wicker,0.25,3,0,available,available,available,62,False,2,3,True
+gfrestaurant2.MP4@630.0_T1,,gfrestaurant2.MP4,630.0,1,V1 back-left window,0.25,4,0,available,available,available,63,False,2,3,True
+gfrestaurant2.MP4@630.0_T2,,gfrestaurant2.MP4,630.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,63,False,2,3,True
+gfrestaurant2.MP4@630.0_T3,,gfrestaurant2.MP4,630.0,3,V3 back-right window,0.25,4,0,available,available,available,63,False,2,3,True
+gfrestaurant2.MP4@630.0_T4,,gfrestaurant2.MP4,630.0,4,V4 middle-left,0.25,4,0,available,available,available,63,False,2,3,True
+gfrestaurant2.MP4@630.0_T5,,gfrestaurant2.MP4,630.0,5,V5 middle-right,0.25,4,0,available,available,available,63,False,2,3,True
+gfrestaurant2.MP4@630.0_T6,,gfrestaurant2.MP4,630.0,6,V6 front sofa set,0.25,4,1,occupied,occupied,occupied,63,False,2,3,True
+gfrestaurant2.MP4@630.0_T7,,gfrestaurant2.MP4,630.0,7,V7 front-right wicker,0.25,4,0,occupied,available,available,63,False,2,3,True
+gfrestaurant2.MP4@640.0_T1,,gfrestaurant2.MP4,640.0,1,V1 back-left window,0.25,5,0,available,available,available,64,False,2,3,True
+gfrestaurant2.MP4@640.0_T2,,gfrestaurant2.MP4,640.0,2,V2 back-centre window,0.25,5,2,occupied,occupied,occupied,64,False,2,3,True
+gfrestaurant2.MP4@640.0_T3,,gfrestaurant2.MP4,640.0,3,V3 back-right window,0.25,5,0,available,available,available,64,False,2,3,True
+gfrestaurant2.MP4@640.0_T4,,gfrestaurant2.MP4,640.0,4,V4 middle-left,0.25,5,0,occupied,available,available,64,False,2,3,True
+gfrestaurant2.MP4@640.0_T5,,gfrestaurant2.MP4,640.0,5,V5 middle-right,0.25,5,0,available,available,available,64,False,2,3,True
+gfrestaurant2.MP4@640.0_T6,,gfrestaurant2.MP4,640.0,6,V6 front sofa set,0.25,5,2,occupied,occupied,occupied,64,False,2,3,True
+gfrestaurant2.MP4@640.0_T7,,gfrestaurant2.MP4,640.0,7,V7 front-right wicker,0.25,5,0,available,available,available,64,False,2,3,True
+gfrestaurant2.MP4@650.0_T1,,gfrestaurant2.MP4,650.0,1,V1 back-left window,0.25,3,0,available,available,available,65,False,2,3,True
+gfrestaurant2.MP4@650.0_T2,,gfrestaurant2.MP4,650.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,65,False,2,3,True
+gfrestaurant2.MP4@650.0_T3,,gfrestaurant2.MP4,650.0,3,V3 back-right window,0.25,3,0,available,available,available,65,False,2,3,True
+gfrestaurant2.MP4@650.0_T4,,gfrestaurant2.MP4,650.0,4,V4 middle-left,0.25,3,0,available,available,available,65,False,2,3,True
+gfrestaurant2.MP4@650.0_T5,,gfrestaurant2.MP4,650.0,5,V5 middle-right,0.25,3,0,available,available,available,65,False,2,3,True
+gfrestaurant2.MP4@650.0_T6,,gfrestaurant2.MP4,650.0,6,V6 front sofa set,0.25,3,1,occupied,occupied,occupied,65,False,2,3,True
+gfrestaurant2.MP4@650.0_T7,,gfrestaurant2.MP4,650.0,7,V7 front-right wicker,0.25,3,0,available,available,available,65,False,2,3,True
+gfrestaurant2.MP4@660.0_T1,,gfrestaurant2.MP4,660.0,1,V1 back-left window,0.25,4,0,available,available,available,66,False,2,3,True
+gfrestaurant2.MP4@660.0_T2,,gfrestaurant2.MP4,660.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,66,False,2,3,True
+gfrestaurant2.MP4@660.0_T3,,gfrestaurant2.MP4,660.0,3,V3 back-right window,0.25,4,0,available,available,available,66,False,2,3,True
+gfrestaurant2.MP4@660.0_T4,,gfrestaurant2.MP4,660.0,4,V4 middle-left,0.25,4,0,available,available,available,66,False,2,3,True
+gfrestaurant2.MP4@660.0_T5,,gfrestaurant2.MP4,660.0,5,V5 middle-right,0.25,4,0,available,available,available,66,False,2,3,True
+gfrestaurant2.MP4@660.0_T6,,gfrestaurant2.MP4,660.0,6,V6 front sofa set,0.25,4,1,occupied,occupied,occupied,66,False,2,3,True
+gfrestaurant2.MP4@660.0_T7,,gfrestaurant2.MP4,660.0,7,V7 front-right wicker,0.25,4,0,available,available,available,66,False,2,3,True
+gfrestaurant2.MP4@670.0_T1,,gfrestaurant2.MP4,670.0,1,V1 back-left window,0.25,4,0,available,available,available,67,False,2,3,True
+gfrestaurant2.MP4@670.0_T2,,gfrestaurant2.MP4,670.0,2,V2 back-centre window,0.25,4,2,occupied,occupied,occupied,67,False,2,3,True
+gfrestaurant2.MP4@670.0_T3,,gfrestaurant2.MP4,670.0,3,V3 back-right window,0.25,4,0,available,available,available,67,False,2,3,True
+gfrestaurant2.MP4@670.0_T4,,gfrestaurant2.MP4,670.0,4,V4 middle-left,0.25,4,0,occupied,available,available,67,False,2,3,True
+gfrestaurant2.MP4@670.0_T5,,gfrestaurant2.MP4,670.0,5,V5 middle-right,0.25,4,0,available,available,available,67,False,2,3,True
+gfrestaurant2.MP4@670.0_T6,,gfrestaurant2.MP4,670.0,6,V6 front sofa set,0.25,4,2,occupied,occupied,occupied,67,False,2,3,True
+gfrestaurant2.MP4@670.0_T7,,gfrestaurant2.MP4,670.0,7,V7 front-right wicker,0.25,4,0,available,available,available,67,False,2,3,True
+gfrestaurant2.MP4@680.0_T1,,gfrestaurant2.MP4,680.0,1,V1 back-left window,0.25,1,0,available,available,available,68,False,2,3,True
+gfrestaurant2.MP4@680.0_T2,,gfrestaurant2.MP4,680.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,68,False,2,3,True
+gfrestaurant2.MP4@680.0_T3,,gfrestaurant2.MP4,680.0,3,V3 back-right window,0.25,1,0,available,available,available,68,False,2,3,True
+gfrestaurant2.MP4@680.0_T4,,gfrestaurant2.MP4,680.0,4,V4 middle-left,0.25,1,0,available,available,available,68,False,2,3,True
+gfrestaurant2.MP4@680.0_T5,,gfrestaurant2.MP4,680.0,5,V5 middle-right,0.25,1,0,available,available,available,68,False,2,3,True
+gfrestaurant2.MP4@680.0_T6,,gfrestaurant2.MP4,680.0,6,V6 front sofa set,0.25,1,0,available,available,occupied,68,False,2,3,True
+gfrestaurant2.MP4@680.0_T7,,gfrestaurant2.MP4,680.0,7,V7 front-right wicker,0.25,1,0,available,available,available,68,False,2,3,True
+gfrestaurant2.MP4@690.0_T1,,gfrestaurant2.MP4,690.0,1,V1 back-left window,0.25,3,0,available,available,available,69,False,2,3,True
+gfrestaurant2.MP4@690.0_T2,,gfrestaurant2.MP4,690.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,69,False,2,3,True
+gfrestaurant2.MP4@690.0_T3,,gfrestaurant2.MP4,690.0,3,V3 back-right window,0.25,3,0,available,available,available,69,False,2,3,True
+gfrestaurant2.MP4@690.0_T4,,gfrestaurant2.MP4,690.0,4,V4 middle-left,0.25,3,0,available,available,available,69,False,2,3,True
+gfrestaurant2.MP4@690.0_T5,,gfrestaurant2.MP4,690.0,5,V5 middle-right,0.25,3,0,available,available,available,69,False,2,3,True
+gfrestaurant2.MP4@690.0_T6,,gfrestaurant2.MP4,690.0,6,V6 front sofa set,0.25,3,0,occupied,available,occupied,69,False,2,3,True
+gfrestaurant2.MP4@690.0_T7,,gfrestaurant2.MP4,690.0,7,V7 front-right wicker,0.25,3,0,available,available,available,69,False,2,3,True
+gfrestaurant2.MP4@700.0_T1,,gfrestaurant2.MP4,700.0,1,V1 back-left window,0.25,1,0,available,available,available,70,False,2,3,True
+gfrestaurant2.MP4@700.0_T2,,gfrestaurant2.MP4,700.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,70,False,2,3,True
+gfrestaurant2.MP4@700.0_T3,,gfrestaurant2.MP4,700.0,3,V3 back-right window,0.25,1,0,available,available,available,70,False,2,3,True
+gfrestaurant2.MP4@700.0_T4,,gfrestaurant2.MP4,700.0,4,V4 middle-left,0.25,1,0,available,available,available,70,False,2,3,True
+gfrestaurant2.MP4@700.0_T5,,gfrestaurant2.MP4,700.0,5,V5 middle-right,0.25,1,0,available,available,available,70,False,2,3,True
+gfrestaurant2.MP4@700.0_T6,,gfrestaurant2.MP4,700.0,6,V6 front sofa set,0.25,1,0,available,available,available,70,False,2,3,True
+gfrestaurant2.MP4@700.0_T7,,gfrestaurant2.MP4,700.0,7,V7 front-right wicker,0.25,1,0,available,available,available,70,False,2,3,True
+gfrestaurant2.MP4@710.0_T1,,gfrestaurant2.MP4,710.0,1,V1 back-left window,0.25,1,0,available,available,available,71,False,2,3,True
+gfrestaurant2.MP4@710.0_T2,,gfrestaurant2.MP4,710.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,71,False,2,3,True
+gfrestaurant2.MP4@710.0_T3,,gfrestaurant2.MP4,710.0,3,V3 back-right window,0.25,1,0,available,available,available,71,False,2,3,True
+gfrestaurant2.MP4@710.0_T4,,gfrestaurant2.MP4,710.0,4,V4 middle-left,0.25,1,0,available,available,available,71,False,2,3,True
+gfrestaurant2.MP4@710.0_T5,,gfrestaurant2.MP4,710.0,5,V5 middle-right,0.25,1,0,available,available,available,71,False,2,3,True
+gfrestaurant2.MP4@710.0_T6,,gfrestaurant2.MP4,710.0,6,V6 front sofa set,0.25,1,0,available,available,available,71,False,2,3,True
+gfrestaurant2.MP4@710.0_T7,,gfrestaurant2.MP4,710.0,7,V7 front-right wicker,0.25,1,0,available,available,available,71,False,2,3,True
+gfrestaurant2.MP4@720.0_T1,,gfrestaurant2.MP4,720.0,1,V1 back-left window,0.25,1,0,available,available,available,72,False,2,3,True
+gfrestaurant2.MP4@720.0_T2,,gfrestaurant2.MP4,720.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,72,False,2,3,True
+gfrestaurant2.MP4@720.0_T3,,gfrestaurant2.MP4,720.0,3,V3 back-right window,0.25,1,0,available,available,available,72,False,2,3,True
+gfrestaurant2.MP4@720.0_T4,,gfrestaurant2.MP4,720.0,4,V4 middle-left,0.25,1,0,available,available,available,72,False,2,3,True
+gfrestaurant2.MP4@720.0_T5,,gfrestaurant2.MP4,720.0,5,V5 middle-right,0.25,1,0,available,available,available,72,False,2,3,True
+gfrestaurant2.MP4@720.0_T6,,gfrestaurant2.MP4,720.0,6,V6 front sofa set,0.25,1,0,available,available,available,72,False,2,3,True
+gfrestaurant2.MP4@720.0_T7,,gfrestaurant2.MP4,720.0,7,V7 front-right wicker,0.25,1,0,available,available,available,72,False,2,3,True
+gfrestaurant2.MP4@730.0_T1,,gfrestaurant2.MP4,730.0,1,V1 back-left window,0.25,1,0,available,available,available,73,False,2,3,True
+gfrestaurant2.MP4@730.0_T2,,gfrestaurant2.MP4,730.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,73,False,2,3,True
+gfrestaurant2.MP4@730.0_T3,,gfrestaurant2.MP4,730.0,3,V3 back-right window,0.25,1,0,available,available,available,73,False,2,3,True
+gfrestaurant2.MP4@730.0_T4,,gfrestaurant2.MP4,730.0,4,V4 middle-left,0.25,1,0,available,available,available,73,False,2,3,True
+gfrestaurant2.MP4@730.0_T5,,gfrestaurant2.MP4,730.0,5,V5 middle-right,0.25,1,0,available,available,available,73,False,2,3,True
+gfrestaurant2.MP4@730.0_T6,,gfrestaurant2.MP4,730.0,6,V6 front sofa set,0.25,1,0,available,available,available,73,False,2,3,True
+gfrestaurant2.MP4@730.0_T7,,gfrestaurant2.MP4,730.0,7,V7 front-right wicker,0.25,1,0,available,available,available,73,False,2,3,True
+gfrestaurant2.MP4@740.0_T1,,gfrestaurant2.MP4,740.0,1,V1 back-left window,0.25,1,0,available,available,available,74,False,2,3,True
+gfrestaurant2.MP4@740.0_T2,,gfrestaurant2.MP4,740.0,2,V2 back-centre window,0.25,1,0,occupied,available,occupied,74,False,2,3,True
+gfrestaurant2.MP4@740.0_T3,,gfrestaurant2.MP4,740.0,3,V3 back-right window,0.25,1,0,available,available,available,74,False,2,3,True
+gfrestaurant2.MP4@740.0_T4,,gfrestaurant2.MP4,740.0,4,V4 middle-left,0.25,1,0,available,available,available,74,False,2,3,True
+gfrestaurant2.MP4@740.0_T5,,gfrestaurant2.MP4,740.0,5,V5 middle-right,0.25,1,0,available,available,available,74,False,2,3,True
+gfrestaurant2.MP4@740.0_T6,,gfrestaurant2.MP4,740.0,6,V6 front sofa set,0.25,1,0,available,available,available,74,False,2,3,True
+gfrestaurant2.MP4@740.0_T7,,gfrestaurant2.MP4,740.0,7,V7 front-right wicker,0.25,1,0,available,available,available,74,False,2,3,True
+gfrestaurant2.MP4@750.0_T1,,gfrestaurant2.MP4,750.0,1,V1 back-left window,0.25,2,0,available,available,available,75,False,2,3,True
+gfrestaurant2.MP4@750.0_T2,,gfrestaurant2.MP4,750.0,2,V2 back-centre window,0.25,2,2,occupied,occupied,occupied,75,False,2,3,True
+gfrestaurant2.MP4@750.0_T3,,gfrestaurant2.MP4,750.0,3,V3 back-right window,0.25,2,0,available,available,available,75,False,2,3,True
+gfrestaurant2.MP4@750.0_T4,,gfrestaurant2.MP4,750.0,4,V4 middle-left,0.25,2,0,available,available,available,75,False,2,3,True
+gfrestaurant2.MP4@750.0_T5,,gfrestaurant2.MP4,750.0,5,V5 middle-right,0.25,2,0,available,available,available,75,False,2,3,True
+gfrestaurant2.MP4@750.0_T6,,gfrestaurant2.MP4,750.0,6,V6 front sofa set,0.25,2,0,available,available,available,75,False,2,3,True
+gfrestaurant2.MP4@750.0_T7,,gfrestaurant2.MP4,750.0,7,V7 front-right wicker,0.25,2,0,available,available,available,75,False,2,3,True
+gfrestaurant2.MP4@760.0_T1,,gfrestaurant2.MP4,760.0,1,V1 back-left window,0.25,2,0,available,available,available,76,False,2,3,True
+gfrestaurant2.MP4@760.0_T2,,gfrestaurant2.MP4,760.0,2,V2 back-centre window,0.25,2,2,occupied,occupied,occupied,76,False,2,3,True
+gfrestaurant2.MP4@760.0_T3,,gfrestaurant2.MP4,760.0,3,V3 back-right window,0.25,2,0,available,available,available,76,False,2,3,True
+gfrestaurant2.MP4@760.0_T4,,gfrestaurant2.MP4,760.0,4,V4 middle-left,0.25,2,0,available,available,available,76,False,2,3,True
+gfrestaurant2.MP4@760.0_T5,,gfrestaurant2.MP4,760.0,5,V5 middle-right,0.25,2,0,available,available,available,76,False,2,3,True
+gfrestaurant2.MP4@760.0_T6,,gfrestaurant2.MP4,760.0,6,V6 front sofa set,0.25,2,0,available,available,available,76,False,2,3,True
+gfrestaurant2.MP4@760.0_T7,,gfrestaurant2.MP4,760.0,7,V7 front-right wicker,0.25,2,0,available,available,available,76,False,2,3,True
+gfrestaurant2.MP4@770.0_T1,,gfrestaurant2.MP4,770.0,1,V1 back-left window,0.25,2,1,occupied,occupied,available,77,False,2,3,True
+gfrestaurant2.MP4@770.0_T2,,gfrestaurant2.MP4,770.0,2,V2 back-centre window,0.25,2,1,occupied,occupied,occupied,77,False,2,3,True
+gfrestaurant2.MP4@770.0_T3,,gfrestaurant2.MP4,770.0,3,V3 back-right window,0.25,2,0,available,available,available,77,False,2,3,True
+gfrestaurant2.MP4@770.0_T4,,gfrestaurant2.MP4,770.0,4,V4 middle-left,0.25,2,0,available,available,available,77,False,2,3,True
+gfrestaurant2.MP4@770.0_T5,,gfrestaurant2.MP4,770.0,5,V5 middle-right,0.25,2,0,available,available,available,77,False,2,3,True
+gfrestaurant2.MP4@770.0_T6,,gfrestaurant2.MP4,770.0,6,V6 front sofa set,0.25,2,0,available,available,available,77,False,2,3,True
+gfrestaurant2.MP4@770.0_T7,,gfrestaurant2.MP4,770.0,7,V7 front-right wicker,0.25,2,0,available,available,available,77,False,2,3,True
+gfrestaurant2.MP4@780.0_T1,,gfrestaurant2.MP4,780.0,1,V1 back-left window,0.25,3,0,occupied,available,available,78,False,2,3,True
+gfrestaurant2.MP4@780.0_T2,,gfrestaurant2.MP4,780.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,78,False,2,3,True
+gfrestaurant2.MP4@780.0_T3,,gfrestaurant2.MP4,780.0,3,V3 back-right window,0.25,3,0,available,available,available,78,False,2,3,True
+gfrestaurant2.MP4@780.0_T4,,gfrestaurant2.MP4,780.0,4,V4 middle-left,0.25,3,0,occupied,available,available,78,False,2,3,True
+gfrestaurant2.MP4@780.0_T5,,gfrestaurant2.MP4,780.0,5,V5 middle-right,0.25,3,0,available,available,available,78,False,2,3,True
+gfrestaurant2.MP4@780.0_T6,,gfrestaurant2.MP4,780.0,6,V6 front sofa set,0.25,3,0,available,available,available,78,False,2,3,True
+gfrestaurant2.MP4@780.0_T7,,gfrestaurant2.MP4,780.0,7,V7 front-right wicker,0.25,3,0,available,available,available,78,False,2,3,True
+gfrestaurant2.MP4@790.0_T1,,gfrestaurant2.MP4,790.0,1,V1 back-left window,0.25,3,0,available,available,available,79,False,2,3,True
+gfrestaurant2.MP4@790.0_T2,,gfrestaurant2.MP4,790.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,79,False,2,3,True
+gfrestaurant2.MP4@790.0_T3,,gfrestaurant2.MP4,790.0,3,V3 back-right window,0.25,3,0,available,available,available,79,False,2,3,True
+gfrestaurant2.MP4@790.0_T4,,gfrestaurant2.MP4,790.0,4,V4 middle-left,0.25,3,0,available,available,available,79,False,2,3,True
+gfrestaurant2.MP4@790.0_T5,,gfrestaurant2.MP4,790.0,5,V5 middle-right,0.25,3,0,available,available,available,79,False,2,3,True
+gfrestaurant2.MP4@790.0_T6,,gfrestaurant2.MP4,790.0,6,V6 front sofa set,0.25,3,0,available,available,available,79,False,2,3,True
+gfrestaurant2.MP4@790.0_T7,,gfrestaurant2.MP4,790.0,7,V7 front-right wicker,0.25,3,0,available,available,available,79,False,2,3,True
+gfrestaurant2.MP4@800.0_T1,,gfrestaurant2.MP4,800.0,1,V1 back-left window,0.25,3,0,available,available,available,80,False,2,3,True
+gfrestaurant2.MP4@800.0_T2,,gfrestaurant2.MP4,800.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,80,False,2,3,True
+gfrestaurant2.MP4@800.0_T3,,gfrestaurant2.MP4,800.0,3,V3 back-right window,0.25,3,0,occupied,available,available,80,False,2,3,True
+gfrestaurant2.MP4@800.0_T4,,gfrestaurant2.MP4,800.0,4,V4 middle-left,0.25,3,0,available,available,available,80,False,2,3,True
+gfrestaurant2.MP4@800.0_T5,,gfrestaurant2.MP4,800.0,5,V5 middle-right,0.25,3,0,available,available,available,80,False,2,3,True
+gfrestaurant2.MP4@800.0_T6,,gfrestaurant2.MP4,800.0,6,V6 front sofa set,0.25,3,0,available,available,available,80,False,2,3,True
+gfrestaurant2.MP4@800.0_T7,,gfrestaurant2.MP4,800.0,7,V7 front-right wicker,0.25,3,0,available,available,available,80,False,2,3,True
+gfrestaurant2.MP4@810.0_T1,,gfrestaurant2.MP4,810.0,1,V1 back-left window,0.25,3,0,available,available,available,81,False,2,3,True
+gfrestaurant2.MP4@810.0_T2,,gfrestaurant2.MP4,810.0,2,V2 back-centre window,0.25,3,3,occupied,occupied,occupied,81,False,2,3,True
+gfrestaurant2.MP4@810.0_T3,,gfrestaurant2.MP4,810.0,3,V3 back-right window,0.25,3,0,available,available,available,81,False,2,3,True
+gfrestaurant2.MP4@810.0_T4,,gfrestaurant2.MP4,810.0,4,V4 middle-left,0.25,3,0,available,available,available,81,False,2,3,True
+gfrestaurant2.MP4@810.0_T5,,gfrestaurant2.MP4,810.0,5,V5 middle-right,0.25,3,0,available,available,available,81,False,2,3,True
+gfrestaurant2.MP4@810.0_T6,,gfrestaurant2.MP4,810.0,6,V6 front sofa set,0.25,3,0,available,available,available,81,False,2,3,True
+gfrestaurant2.MP4@810.0_T7,,gfrestaurant2.MP4,810.0,7,V7 front-right wicker,0.25,3,0,available,available,available,81,False,2,3,True
+gfrestaurant2.MP4@820.0_T1,,gfrestaurant2.MP4,820.0,1,V1 back-left window,0.25,4,0,available,available,available,82,False,2,3,True
+gfrestaurant2.MP4@820.0_T2,,gfrestaurant2.MP4,820.0,2,V2 back-centre window,0.25,4,3,occupied,occupied,occupied,82,False,2,3,True
+gfrestaurant2.MP4@820.0_T3,,gfrestaurant2.MP4,820.0,3,V3 back-right window,0.25,4,0,available,available,available,82,False,2,3,True
+gfrestaurant2.MP4@820.0_T4,,gfrestaurant2.MP4,820.0,4,V4 middle-left,0.25,4,0,available,available,available,82,False,2,3,True
+gfrestaurant2.MP4@820.0_T5,,gfrestaurant2.MP4,820.0,5,V5 middle-right,0.25,4,0,available,available,available,82,False,2,3,True
+gfrestaurant2.MP4@820.0_T6,,gfrestaurant2.MP4,820.0,6,V6 front sofa set,0.25,4,0,available,available,available,82,False,2,3,True
+gfrestaurant2.MP4@820.0_T7,,gfrestaurant2.MP4,820.0,7,V7 front-right wicker,0.25,4,0,available,available,available,82,False,2,3,True
+gfrestaurant2.MP4@830.0_T1,,gfrestaurant2.MP4,830.0,1,V1 back-left window,0.25,2,0,available,available,available,83,False,2,3,True
+gfrestaurant2.MP4@830.0_T2,,gfrestaurant2.MP4,830.0,2,V2 back-centre window,0.25,2,1,occupied,occupied,occupied,83,False,2,3,True
+gfrestaurant2.MP4@830.0_T3,,gfrestaurant2.MP4,830.0,3,V3 back-right window,0.25,2,0,occupied,available,available,83,False,2,3,True
+gfrestaurant2.MP4@830.0_T4,,gfrestaurant2.MP4,830.0,4,V4 middle-left,0.25,2,0,available,available,available,83,False,2,3,True
+gfrestaurant2.MP4@830.0_T5,,gfrestaurant2.MP4,830.0,5,V5 middle-right,0.25,2,0,available,available,available,83,False,2,3,True
+gfrestaurant2.MP4@830.0_T6,,gfrestaurant2.MP4,830.0,6,V6 front sofa set,0.25,2,0,available,available,available,83,False,2,3,True
+gfrestaurant2.MP4@830.0_T7,,gfrestaurant2.MP4,830.0,7,V7 front-right wicker,0.25,2,0,available,available,available,83,False,2,3,True
+gfrestaurant2.MP4@840.0_T1,,gfrestaurant2.MP4,840.0,1,V1 back-left window,0.25,3,0,available,available,available,84,False,2,3,True
+gfrestaurant2.MP4@840.0_T2,,gfrestaurant2.MP4,840.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,84,False,2,3,True
+gfrestaurant2.MP4@840.0_T3,,gfrestaurant2.MP4,840.0,3,V3 back-right window,0.25,3,0,available,available,available,84,False,2,3,True
+gfrestaurant2.MP4@840.0_T4,,gfrestaurant2.MP4,840.0,4,V4 middle-left,0.25,3,0,available,available,available,84,False,2,3,True
+gfrestaurant2.MP4@840.0_T5,,gfrestaurant2.MP4,840.0,5,V5 middle-right,0.25,3,0,available,available,available,84,False,2,3,True
+gfrestaurant2.MP4@840.0_T6,,gfrestaurant2.MP4,840.0,6,V6 front sofa set,0.25,3,0,available,available,available,84,False,2,3,True
+gfrestaurant2.MP4@840.0_T7,,gfrestaurant2.MP4,840.0,7,V7 front-right wicker,0.25,3,0,available,available,available,84,False,2,3,True
+gfrestaurant2.MP4@850.0_T1,,gfrestaurant2.MP4,850.0,1,V1 back-left window,0.25,3,0,available,available,available,85,False,2,3,True
+gfrestaurant2.MP4@850.0_T2,,gfrestaurant2.MP4,850.0,2,V2 back-centre window,0.25,3,2,occupied,occupied,occupied,85,False,2,3,True
+gfrestaurant2.MP4@850.0_T3,,gfrestaurant2.MP4,850.0,3,V3 back-right window,0.25,3,0,available,available,available,85,False,2,3,True
+gfrestaurant2.MP4@850.0_T4,,gfrestaurant2.MP4,850.0,4,V4 middle-left,0.25,3,0,available,available,available,85,False,2,3,True
+gfrestaurant2.MP4@850.0_T5,,gfrestaurant2.MP4,850.0,5,V5 middle-right,0.25,3,0,available,available,available,85,False,2,3,True
+gfrestaurant2.MP4@850.0_T6,,gfrestaurant2.MP4,850.0,6,V6 front sofa set,0.25,3,0,available,available,available,85,False,2,3,True
+gfrestaurant2.MP4@850.0_T7,,gfrestaurant2.MP4,850.0,7,V7 front-right wicker,0.25,3,0,available,available,available,85,False,2,3,True
+gfrestaurant2.MP4@860.0_T1,,gfrestaurant2.MP4,860.0,1,V1 back-left window,0.25,2,0,available,available,available,86,False,2,3,True
+gfrestaurant2.MP4@860.0_T2,,gfrestaurant2.MP4,860.0,2,V2 back-centre window,0.25,2,2,occupied,occupied,occupied,86,False,2,3,True
+gfrestaurant2.MP4@860.0_T3,,gfrestaurant2.MP4,860.0,3,V3 back-right window,0.25,2,0,available,available,available,86,False,2,3,True
+gfrestaurant2.MP4@860.0_T4,,gfrestaurant2.MP4,860.0,4,V4 middle-left,0.25,2,0,available,available,available,86,False,2,3,True
+gfrestaurant2.MP4@860.0_T5,,gfrestaurant2.MP4,860.0,5,V5 middle-right,0.25,2,0,available,available,available,86,False,2,3,True
+gfrestaurant2.MP4@860.0_T6,,gfrestaurant2.MP4,860.0,6,V6 front sofa set,0.25,2,0,available,available,available,86,False,2,3,True
+gfrestaurant2.MP4@860.0_T7,,gfrestaurant2.MP4,860.0,7,V7 front-right wicker,0.25,2,0,available,available,available,86,False,2,3,True
+gfrestaurant2.MP4@870.0_T1,,gfrestaurant2.MP4,870.0,1,V1 back-left window,0.25,2,0,available,available,available,87,False,2,3,True
+gfrestaurant2.MP4@870.0_T2,,gfrestaurant2.MP4,870.0,2,V2 back-centre window,0.25,2,2,occupied,occupied,occupied,87,False,2,3,True
+gfrestaurant2.MP4@870.0_T3,,gfrestaurant2.MP4,870.0,3,V3 back-right window,0.25,2,0,available,available,available,87,False,2,3,True
+gfrestaurant2.MP4@870.0_T4,,gfrestaurant2.MP4,870.0,4,V4 middle-left,0.25,2,0,available,available,available,87,False,2,3,True
+gfrestaurant2.MP4@870.0_T5,,gfrestaurant2.MP4,870.0,5,V5 middle-right,0.25,2,0,available,available,available,87,False,2,3,True
+gfrestaurant2.MP4@870.0_T6,,gfrestaurant2.MP4,870.0,6,V6 front sofa set,0.25,2,0,available,available,available,87,False,2,3,True
+gfrestaurant2.MP4@870.0_T7,,gfrestaurant2.MP4,870.0,7,V7 front-right wicker,0.25,2,0,available,available,available,87,False,2,3,True
+gfrestaurant2.MP4@880.0_T1,,gfrestaurant2.MP4,880.0,1,V1 back-left window,0.25,1,0,available,available,available,88,False,2,3,True
+gfrestaurant2.MP4@880.0_T2,,gfrestaurant2.MP4,880.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,88,False,2,3,True
+gfrestaurant2.MP4@880.0_T3,,gfrestaurant2.MP4,880.0,3,V3 back-right window,0.25,1,0,available,available,available,88,False,2,3,True
+gfrestaurant2.MP4@880.0_T4,,gfrestaurant2.MP4,880.0,4,V4 middle-left,0.25,1,0,available,available,available,88,False,2,3,True
+gfrestaurant2.MP4@880.0_T5,,gfrestaurant2.MP4,880.0,5,V5 middle-right,0.25,1,0,available,available,available,88,False,2,3,True
+gfrestaurant2.MP4@880.0_T6,,gfrestaurant2.MP4,880.0,6,V6 front sofa set,0.25,1,0,available,available,available,88,False,2,3,True
+gfrestaurant2.MP4@880.0_T7,,gfrestaurant2.MP4,880.0,7,V7 front-right wicker,0.25,1,0,available,available,available,88,False,2,3,True
+gfrestaurant2.MP4@890.0_T1,,gfrestaurant2.MP4,890.0,1,V1 back-left window,0.25,2,0,available,available,available,89,False,2,3,True
+gfrestaurant2.MP4@890.0_T2,,gfrestaurant2.MP4,890.0,2,V2 back-centre window,0.25,2,2,occupied,occupied,occupied,89,False,2,3,True
+gfrestaurant2.MP4@890.0_T3,,gfrestaurant2.MP4,890.0,3,V3 back-right window,0.25,2,0,available,available,available,89,False,2,3,True
+gfrestaurant2.MP4@890.0_T4,,gfrestaurant2.MP4,890.0,4,V4 middle-left,0.25,2,0,available,available,available,89,False,2,3,True
+gfrestaurant2.MP4@890.0_T5,,gfrestaurant2.MP4,890.0,5,V5 middle-right,0.25,2,0,available,available,available,89,False,2,3,True
+gfrestaurant2.MP4@890.0_T6,,gfrestaurant2.MP4,890.0,6,V6 front sofa set,0.25,2,0,available,available,available,89,False,2,3,True
+gfrestaurant2.MP4@890.0_T7,,gfrestaurant2.MP4,890.0,7,V7 front-right wicker,0.25,2,0,available,available,available,89,False,2,3,True
+gfrestaurant2.MP4@900.0_T1,,gfrestaurant2.MP4,900.0,1,V1 back-left window,0.25,1,0,available,available,available,90,False,2,3,True
+gfrestaurant2.MP4@900.0_T2,,gfrestaurant2.MP4,900.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,90,False,2,3,True
+gfrestaurant2.MP4@900.0_T3,,gfrestaurant2.MP4,900.0,3,V3 back-right window,0.25,1,0,available,available,available,90,False,2,3,True
+gfrestaurant2.MP4@900.0_T4,,gfrestaurant2.MP4,900.0,4,V4 middle-left,0.25,1,0,available,available,available,90,False,2,3,True
+gfrestaurant2.MP4@900.0_T5,,gfrestaurant2.MP4,900.0,5,V5 middle-right,0.25,1,0,available,available,available,90,False,2,3,True
+gfrestaurant2.MP4@900.0_T6,,gfrestaurant2.MP4,900.0,6,V6 front sofa set,0.25,1,0,available,available,available,90,False,2,3,True
+gfrestaurant2.MP4@900.0_T7,,gfrestaurant2.MP4,900.0,7,V7 front-right wicker,0.25,1,0,available,available,available,90,False,2,3,True
+gfrestaurant2.MP4@910.0_T1,,gfrestaurant2.MP4,910.0,1,V1 back-left window,0.25,3,0,available,available,available,91,False,2,3,True
+gfrestaurant2.MP4@910.0_T2,,gfrestaurant2.MP4,910.0,2,V2 back-centre window,0.25,3,1,occupied,occupied,occupied,91,False,2,3,True
+gfrestaurant2.MP4@910.0_T3,,gfrestaurant2.MP4,910.0,3,V3 back-right window,0.25,3,0,available,available,available,91,False,2,3,True
+gfrestaurant2.MP4@910.0_T4,,gfrestaurant2.MP4,910.0,4,V4 middle-left,0.25,3,0,available,available,available,91,False,2,3,True
+gfrestaurant2.MP4@910.0_T5,,gfrestaurant2.MP4,910.0,5,V5 middle-right,0.25,3,0,available,available,available,91,False,2,3,True
+gfrestaurant2.MP4@910.0_T6,,gfrestaurant2.MP4,910.0,6,V6 front sofa set,0.25,3,0,available,available,available,91,False,2,3,True
+gfrestaurant2.MP4@910.0_T7,,gfrestaurant2.MP4,910.0,7,V7 front-right wicker,0.25,3,0,available,available,available,91,False,2,3,True
+gfrestaurant2.MP4@920.0_T1,,gfrestaurant2.MP4,920.0,1,V1 back-left window,0.25,1,0,available,available,available,92,False,2,3,True
+gfrestaurant2.MP4@920.0_T2,,gfrestaurant2.MP4,920.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,92,False,2,3,True
+gfrestaurant2.MP4@920.0_T3,,gfrestaurant2.MP4,920.0,3,V3 back-right window,0.25,1,0,available,available,available,92,False,2,3,True
+gfrestaurant2.MP4@920.0_T4,,gfrestaurant2.MP4,920.0,4,V4 middle-left,0.25,1,0,available,available,available,92,False,2,3,True
+gfrestaurant2.MP4@920.0_T5,,gfrestaurant2.MP4,920.0,5,V5 middle-right,0.25,1,0,available,available,available,92,False,2,3,True
+gfrestaurant2.MP4@920.0_T6,,gfrestaurant2.MP4,920.0,6,V6 front sofa set,0.25,1,0,available,available,available,92,False,2,3,True
+gfrestaurant2.MP4@920.0_T7,,gfrestaurant2.MP4,920.0,7,V7 front-right wicker,0.25,1,0,available,available,available,92,False,2,3,True
+gfrestaurant2.MP4@930.0_T1,,gfrestaurant2.MP4,930.0,1,V1 back-left window,0.25,0,0,available,available,available,93,False,2,3,True
+gfrestaurant2.MP4@930.0_T2,,gfrestaurant2.MP4,930.0,2,V2 back-centre window,0.25,0,0,available,available,occupied,93,False,2,3,True
+gfrestaurant2.MP4@930.0_T3,,gfrestaurant2.MP4,930.0,3,V3 back-right window,0.25,0,0,available,available,available,93,False,2,3,True
+gfrestaurant2.MP4@930.0_T4,,gfrestaurant2.MP4,930.0,4,V4 middle-left,0.25,0,0,available,available,available,93,False,2,3,True
+gfrestaurant2.MP4@930.0_T5,,gfrestaurant2.MP4,930.0,5,V5 middle-right,0.25,0,0,available,available,available,93,False,2,3,True
+gfrestaurant2.MP4@930.0_T6,,gfrestaurant2.MP4,930.0,6,V6 front sofa set,0.25,0,0,available,available,available,93,False,2,3,True
+gfrestaurant2.MP4@930.0_T7,,gfrestaurant2.MP4,930.0,7,V7 front-right wicker,0.25,0,0,available,available,available,93,False,2,3,True
+gfrestaurant2.MP4@940.0_T1,,gfrestaurant2.MP4,940.0,1,V1 back-left window,0.25,2,0,available,available,available,94,False,2,3,True
+gfrestaurant2.MP4@940.0_T2,,gfrestaurant2.MP4,940.0,2,V2 back-centre window,0.25,2,1,occupied,occupied,occupied,94,False,2,3,True
+gfrestaurant2.MP4@940.0_T3,,gfrestaurant2.MP4,940.0,3,V3 back-right window,0.25,2,0,available,available,available,94,False,2,3,True
+gfrestaurant2.MP4@940.0_T4,,gfrestaurant2.MP4,940.0,4,V4 middle-left,0.25,2,0,available,available,available,94,False,2,3,True
+gfrestaurant2.MP4@940.0_T5,,gfrestaurant2.MP4,940.0,5,V5 middle-right,0.25,2,0,available,available,available,94,False,2,3,True
+gfrestaurant2.MP4@940.0_T6,,gfrestaurant2.MP4,940.0,6,V6 front sofa set,0.25,2,0,occupied,available,available,94,False,2,3,True
+gfrestaurant2.MP4@940.0_T7,,gfrestaurant2.MP4,940.0,7,V7 front-right wicker,0.25,2,0,available,available,available,94,False,2,3,True
+gfrestaurant2.MP4@950.0_T1,,gfrestaurant2.MP4,950.0,1,V1 back-left window,0.25,2,0,available,available,available,95,False,2,3,True
+gfrestaurant2.MP4@950.0_T2,,gfrestaurant2.MP4,950.0,2,V2 back-centre window,0.25,2,2,occupied,occupied,occupied,95,False,2,3,True
+gfrestaurant2.MP4@950.0_T3,,gfrestaurant2.MP4,950.0,3,V3 back-right window,0.25,2,0,available,available,available,95,False,2,3,True
+gfrestaurant2.MP4@950.0_T4,,gfrestaurant2.MP4,950.0,4,V4 middle-left,0.25,2,0,available,available,available,95,False,2,3,True
+gfrestaurant2.MP4@950.0_T5,,gfrestaurant2.MP4,950.0,5,V5 middle-right,0.25,2,0,available,available,available,95,False,2,3,True
+gfrestaurant2.MP4@950.0_T6,,gfrestaurant2.MP4,950.0,6,V6 front sofa set,0.25,2,0,available,available,available,95,False,2,3,True
+gfrestaurant2.MP4@950.0_T7,,gfrestaurant2.MP4,950.0,7,V7 front-right wicker,0.25,2,0,available,available,available,95,False,2,3,True
+gfrestaurant2.MP4@960.0_T1,,gfrestaurant2.MP4,960.0,1,V1 back-left window,0.25,2,0,available,available,available,96,False,2,3,True
+gfrestaurant2.MP4@960.0_T2,,gfrestaurant2.MP4,960.0,2,V2 back-centre window,0.25,2,1,occupied,occupied,occupied,96,False,2,3,True
+gfrestaurant2.MP4@960.0_T3,,gfrestaurant2.MP4,960.0,3,V3 back-right window,0.25,2,0,available,available,available,96,False,2,3,True
+gfrestaurant2.MP4@960.0_T4,,gfrestaurant2.MP4,960.0,4,V4 middle-left,0.25,2,0,available,available,available,96,False,2,3,True
+gfrestaurant2.MP4@960.0_T5,,gfrestaurant2.MP4,960.0,5,V5 middle-right,0.25,2,0,available,available,available,96,False,2,3,True
+gfrestaurant2.MP4@960.0_T6,,gfrestaurant2.MP4,960.0,6,V6 front sofa set,0.25,2,0,available,available,available,96,False,2,3,True
+gfrestaurant2.MP4@960.0_T7,,gfrestaurant2.MP4,960.0,7,V7 front-right wicker,0.25,2,0,available,available,available,96,False,2,3,True
+gfrestaurant2.MP4@970.0_T1,,gfrestaurant2.MP4,970.0,1,V1 back-left window,0.25,1,0,available,available,available,97,False,2,3,True
+gfrestaurant2.MP4@970.0_T2,,gfrestaurant2.MP4,970.0,2,V2 back-centre window,0.25,1,0,occupied,available,occupied,97,False,2,3,True
+gfrestaurant2.MP4@970.0_T3,,gfrestaurant2.MP4,970.0,3,V3 back-right window,0.25,1,0,available,available,available,97,False,2,3,True
+gfrestaurant2.MP4@970.0_T4,,gfrestaurant2.MP4,970.0,4,V4 middle-left,0.25,1,0,available,available,available,97,False,2,3,True
+gfrestaurant2.MP4@970.0_T5,,gfrestaurant2.MP4,970.0,5,V5 middle-right,0.25,1,0,available,available,available,97,False,2,3,True
+gfrestaurant2.MP4@970.0_T6,,gfrestaurant2.MP4,970.0,6,V6 front sofa set,0.25,1,0,available,available,available,97,False,2,3,True
+gfrestaurant2.MP4@970.0_T7,,gfrestaurant2.MP4,970.0,7,V7 front-right wicker,0.25,1,0,available,available,available,97,False,2,3,True
+gfrestaurant2.MP4@980.0_T1,,gfrestaurant2.MP4,980.0,1,V1 back-left window,0.25,1,0,available,available,available,98,False,2,3,True
+gfrestaurant2.MP4@980.0_T2,,gfrestaurant2.MP4,980.0,2,V2 back-centre window,0.25,1,0,available,available,occupied,98,False,2,3,True
+gfrestaurant2.MP4@980.0_T3,,gfrestaurant2.MP4,980.0,3,V3 back-right window,0.25,1,0,available,available,available,98,False,2,3,True
+gfrestaurant2.MP4@980.0_T4,,gfrestaurant2.MP4,980.0,4,V4 middle-left,0.25,1,0,available,available,available,98,False,2,3,True
+gfrestaurant2.MP4@980.0_T5,,gfrestaurant2.MP4,980.0,5,V5 middle-right,0.25,1,0,available,available,available,98,False,2,3,True
+gfrestaurant2.MP4@980.0_T6,,gfrestaurant2.MP4,980.0,6,V6 front sofa set,0.25,1,0,available,available,available,98,False,2,3,True
+gfrestaurant2.MP4@980.0_T7,,gfrestaurant2.MP4,980.0,7,V7 front-right wicker,0.25,1,0,occupied,available,available,98,False,2,3,True
+gfrestaurant2.MP4@990.0_T1,,gfrestaurant2.MP4,990.0,1,V1 back-left window,0.25,1,0,available,available,available,99,False,2,3,True
+gfrestaurant2.MP4@990.0_T2,,gfrestaurant2.MP4,990.0,2,V2 back-centre window,0.25,1,0,available,available,available,99,False,2,3,True
+gfrestaurant2.MP4@990.0_T3,,gfrestaurant2.MP4,990.0,3,V3 back-right window,0.25,1,0,available,available,available,99,False,2,3,True
+gfrestaurant2.MP4@990.0_T4,,gfrestaurant2.MP4,990.0,4,V4 middle-left,0.25,1,0,available,available,available,99,False,2,3,True
+gfrestaurant2.MP4@990.0_T5,,gfrestaurant2.MP4,990.0,5,V5 middle-right,0.25,1,0,occupied,available,available,99,False,2,3,True
+gfrestaurant2.MP4@990.0_T6,,gfrestaurant2.MP4,990.0,6,V6 front sofa set,0.25,1,0,available,available,available,99,False,2,3,True
+gfrestaurant2.MP4@990.0_T7,,gfrestaurant2.MP4,990.0,7,V7 front-right wicker,0.25,1,0,available,available,available,99,False,2,3,True
+gfrestaurant2.MP4@1000.0_T1,,gfrestaurant2.MP4,1000.0,1,V1 back-left window,0.25,0,0,available,available,available,100,False,2,3,True
+gfrestaurant2.MP4@1000.0_T2,,gfrestaurant2.MP4,1000.0,2,V2 back-centre window,0.25,0,0,available,available,available,100,False,2,3,True
+gfrestaurant2.MP4@1000.0_T3,,gfrestaurant2.MP4,1000.0,3,V3 back-right window,0.25,0,0,available,available,available,100,False,2,3,True
+gfrestaurant2.MP4@1000.0_T4,,gfrestaurant2.MP4,1000.0,4,V4 middle-left,0.25,0,0,available,available,available,100,False,2,3,True
+gfrestaurant2.MP4@1000.0_T5,,gfrestaurant2.MP4,1000.0,5,V5 middle-right,0.25,0,0,available,available,available,100,False,2,3,True
+gfrestaurant2.MP4@1000.0_T6,,gfrestaurant2.MP4,1000.0,6,V6 front sofa set,0.25,0,0,available,available,available,100,False,2,3,True
+gfrestaurant2.MP4@1000.0_T7,,gfrestaurant2.MP4,1000.0,7,V7 front-right wicker,0.25,0,0,available,available,available,100,False,2,3,True
+gfrestaurant2.MP4@1010.0_T1,,gfrestaurant2.MP4,1010.0,1,V1 back-left window,0.25,0,0,available,available,available,101,False,2,3,True
+gfrestaurant2.MP4@1010.0_T2,,gfrestaurant2.MP4,1010.0,2,V2 back-centre window,0.25,0,0,available,available,available,101,False,2,3,True
+gfrestaurant2.MP4@1010.0_T3,,gfrestaurant2.MP4,1010.0,3,V3 back-right window,0.25,0,0,available,available,available,101,False,2,3,True
+gfrestaurant2.MP4@1010.0_T4,,gfrestaurant2.MP4,1010.0,4,V4 middle-left,0.25,0,0,available,available,available,101,False,2,3,True
+gfrestaurant2.MP4@1010.0_T5,,gfrestaurant2.MP4,1010.0,5,V5 middle-right,0.25,0,0,available,available,available,101,False,2,3,True
+gfrestaurant2.MP4@1010.0_T6,,gfrestaurant2.MP4,1010.0,6,V6 front sofa set,0.25,0,0,available,available,available,101,False,2,3,True
+gfrestaurant2.MP4@1010.0_T7,,gfrestaurant2.MP4,1010.0,7,V7 front-right wicker,0.25,0,0,available,available,available,101,False,2,3,True
+gfrestaurant2.MP4@1020.0_T1,,gfrestaurant2.MP4,1020.0,1,V1 back-left window,0.25,0,0,available,available,available,102,False,2,3,True
+gfrestaurant2.MP4@1020.0_T2,,gfrestaurant2.MP4,1020.0,2,V2 back-centre window,0.25,0,0,available,available,available,102,False,2,3,True
+gfrestaurant2.MP4@1020.0_T3,,gfrestaurant2.MP4,1020.0,3,V3 back-right window,0.25,0,0,available,available,available,102,False,2,3,True
+gfrestaurant2.MP4@1020.0_T4,,gfrestaurant2.MP4,1020.0,4,V4 middle-left,0.25,0,0,available,available,available,102,False,2,3,True
+gfrestaurant2.MP4@1020.0_T5,,gfrestaurant2.MP4,1020.0,5,V5 middle-right,0.25,0,0,available,available,available,102,False,2,3,True
+gfrestaurant2.MP4@1020.0_T6,,gfrestaurant2.MP4,1020.0,6,V6 front sofa set,0.25,0,0,available,available,available,102,False,2,3,True
+gfrestaurant2.MP4@1020.0_T7,,gfrestaurant2.MP4,1020.0,7,V7 front-right wicker,0.25,0,0,available,available,available,102,False,2,3,True
+gfrestaurant2.MP4@1030.0_T1,,gfrestaurant2.MP4,1030.0,1,V1 back-left window,0.25,0,0,available,available,available,103,False,2,3,True
+gfrestaurant2.MP4@1030.0_T2,,gfrestaurant2.MP4,1030.0,2,V2 back-centre window,0.25,0,0,available,available,available,103,False,2,3,True
+gfrestaurant2.MP4@1030.0_T3,,gfrestaurant2.MP4,1030.0,3,V3 back-right window,0.25,0,0,available,available,available,103,False,2,3,True
+gfrestaurant2.MP4@1030.0_T4,,gfrestaurant2.MP4,1030.0,4,V4 middle-left,0.25,0,0,available,available,available,103,False,2,3,True
+gfrestaurant2.MP4@1030.0_T5,,gfrestaurant2.MP4,1030.0,5,V5 middle-right,0.25,0,0,available,available,available,103,False,2,3,True
+gfrestaurant2.MP4@1030.0_T6,,gfrestaurant2.MP4,1030.0,6,V6 front sofa set,0.25,0,0,available,available,available,103,False,2,3,True
+gfrestaurant2.MP4@1030.0_T7,,gfrestaurant2.MP4,1030.0,7,V7 front-right wicker,0.25,0,0,available,available,available,103,False,2,3,True
+gfrestaurant2.MP4@1040.0_T1,,gfrestaurant2.MP4,1040.0,1,V1 back-left window,0.25,1,0,available,available,available,104,False,2,3,True
+gfrestaurant2.MP4@1040.0_T2,,gfrestaurant2.MP4,1040.0,2,V2 back-centre window,0.25,1,0,occupied,available,available,104,False,2,3,True
+gfrestaurant2.MP4@1040.0_T3,,gfrestaurant2.MP4,1040.0,3,V3 back-right window,0.25,1,0,available,available,available,104,False,2,3,True
+gfrestaurant2.MP4@1040.0_T4,,gfrestaurant2.MP4,1040.0,4,V4 middle-left,0.25,1,0,available,available,available,104,False,2,3,True
+gfrestaurant2.MP4@1040.0_T5,,gfrestaurant2.MP4,1040.0,5,V5 middle-right,0.25,1,0,available,available,available,104,False,2,3,True
+gfrestaurant2.MP4@1040.0_T6,,gfrestaurant2.MP4,1040.0,6,V6 front sofa set,0.25,1,0,available,available,available,104,False,2,3,True
+gfrestaurant2.MP4@1040.0_T7,,gfrestaurant2.MP4,1040.0,7,V7 front-right wicker,0.25,1,0,available,available,available,104,False,2,3,True
+gfrestaurant2.MP4@1050.0_T1,,gfrestaurant2.MP4,1050.0,1,V1 back-left window,0.25,1,0,available,available,available,105,False,2,3,True
+gfrestaurant2.MP4@1050.0_T2,,gfrestaurant2.MP4,1050.0,2,V2 back-centre window,0.25,1,0,available,available,available,105,False,2,3,True
+gfrestaurant2.MP4@1050.0_T3,,gfrestaurant2.MP4,1050.0,3,V3 back-right window,0.25,1,0,available,available,available,105,False,2,3,True
+gfrestaurant2.MP4@1050.0_T4,,gfrestaurant2.MP4,1050.0,4,V4 middle-left,0.25,1,0,available,available,available,105,False,2,3,True
+gfrestaurant2.MP4@1050.0_T5,,gfrestaurant2.MP4,1050.0,5,V5 middle-right,0.25,1,0,available,available,available,105,False,2,3,True
+gfrestaurant2.MP4@1050.0_T6,,gfrestaurant2.MP4,1050.0,6,V6 front sofa set,0.25,1,0,available,available,available,105,False,2,3,True
+gfrestaurant2.MP4@1050.0_T7,,gfrestaurant2.MP4,1050.0,7,V7 front-right wicker,0.25,1,1,occupied,occupied,available,105,False,2,3,True
+gfrestaurant2.MP4@1060.0_T1,,gfrestaurant2.MP4,1060.0,1,V1 back-left window,0.25,0,0,available,available,available,106,False,2,3,True
+gfrestaurant2.MP4@1060.0_T2,,gfrestaurant2.MP4,1060.0,2,V2 back-centre window,0.25,0,0,available,available,available,106,False,2,3,True
+gfrestaurant2.MP4@1060.0_T3,,gfrestaurant2.MP4,1060.0,3,V3 back-right window,0.25,0,0,available,available,available,106,False,2,3,True
+gfrestaurant2.MP4@1060.0_T4,,gfrestaurant2.MP4,1060.0,4,V4 middle-left,0.25,0,0,available,available,available,106,False,2,3,True
+gfrestaurant2.MP4@1060.0_T5,,gfrestaurant2.MP4,1060.0,5,V5 middle-right,0.25,0,0,available,available,available,106,False,2,3,True
+gfrestaurant2.MP4@1060.0_T6,,gfrestaurant2.MP4,1060.0,6,V6 front sofa set,0.25,0,0,available,available,available,106,False,2,3,True
+gfrestaurant2.MP4@1060.0_T7,,gfrestaurant2.MP4,1060.0,7,V7 front-right wicker,0.25,0,0,available,available,available,106,False,2,3,True
+gfrestaurant2.MP4@1070.0_T1,,gfrestaurant2.MP4,1070.0,1,V1 back-left window,0.25,1,0,available,available,available,107,False,2,3,True
+gfrestaurant2.MP4@1070.0_T2,,gfrestaurant2.MP4,1070.0,2,V2 back-centre window,0.25,1,0,available,available,available,107,False,2,3,True
+gfrestaurant2.MP4@1070.0_T3,,gfrestaurant2.MP4,1070.0,3,V3 back-right window,0.25,1,0,occupied,available,available,107,False,2,3,True
+gfrestaurant2.MP4@1070.0_T4,,gfrestaurant2.MP4,1070.0,4,V4 middle-left,0.25,1,0,available,available,available,107,False,2,3,True
+gfrestaurant2.MP4@1070.0_T5,,gfrestaurant2.MP4,1070.0,5,V5 middle-right,0.25,1,0,occupied,available,available,107,False,2,3,True
+gfrestaurant2.MP4@1070.0_T6,,gfrestaurant2.MP4,1070.0,6,V6 front sofa set,0.25,1,0,available,available,available,107,False,2,3,True
+gfrestaurant2.MP4@1070.0_T7,,gfrestaurant2.MP4,1070.0,7,V7 front-right wicker,0.25,1,0,available,available,available,107,False,2,3,True
+gfrestaurant2.MP4@1080.0_T1,,gfrestaurant2.MP4,1080.0,1,V1 back-left window,0.25,1,0,available,available,available,108,False,2,3,True
+gfrestaurant2.MP4@1080.0_T2,,gfrestaurant2.MP4,1080.0,2,V2 back-centre window,0.25,1,0,available,available,available,108,False,2,3,True
+gfrestaurant2.MP4@1080.0_T3,,gfrestaurant2.MP4,1080.0,3,V3 back-right window,0.25,1,0,available,available,available,108,False,2,3,True
+gfrestaurant2.MP4@1080.0_T4,,gfrestaurant2.MP4,1080.0,4,V4 middle-left,0.25,1,0,available,available,available,108,False,2,3,True
+gfrestaurant2.MP4@1080.0_T5,,gfrestaurant2.MP4,1080.0,5,V5 middle-right,0.25,1,0,available,available,available,108,False,2,3,True
+gfrestaurant2.MP4@1080.0_T6,,gfrestaurant2.MP4,1080.0,6,V6 front sofa set,0.25,1,0,occupied,available,available,108,False,2,3,True
+gfrestaurant2.MP4@1080.0_T7,,gfrestaurant2.MP4,1080.0,7,V7 front-right wicker,0.25,1,0,available,available,available,108,False,2,3,True
+gfrestaurant2.MP4@1090.0_T1,,gfrestaurant2.MP4,1090.0,1,V1 back-left window,0.25,2,0,available,available,available,109,False,2,3,True
+gfrestaurant2.MP4@1090.0_T2,,gfrestaurant2.MP4,1090.0,2,V2 back-centre window,0.25,2,0,occupied,available,available,109,False,2,3,True
+gfrestaurant2.MP4@1090.0_T3,,gfrestaurant2.MP4,1090.0,3,V3 back-right window,0.25,2,0,occupied,available,available,109,False,2,3,True
+gfrestaurant2.MP4@1090.0_T4,,gfrestaurant2.MP4,1090.0,4,V4 middle-left,0.25,2,0,available,available,available,109,False,2,3,True
+gfrestaurant2.MP4@1090.0_T5,,gfrestaurant2.MP4,1090.0,5,V5 middle-right,0.25,2,0,occupied,available,available,109,False,2,3,True
+gfrestaurant2.MP4@1090.0_T6,,gfrestaurant2.MP4,1090.0,6,V6 front sofa set,0.25,2,0,available,available,available,109,False,2,3,True
+gfrestaurant2.MP4@1090.0_T7,,gfrestaurant2.MP4,1090.0,7,V7 front-right wicker,0.25,2,0,available,available,available,109,False,2,3,True
+gfrestaurant2.MP4@1100.0_T1,,gfrestaurant2.MP4,1100.0,1,V1 back-left window,0.25,2,0,available,available,available,110,False,2,3,True
+gfrestaurant2.MP4@1100.0_T2,,gfrestaurant2.MP4,1100.0,2,V2 back-centre window,0.25,2,0,occupied,available,available,110,False,2,3,True
+gfrestaurant2.MP4@1100.0_T3,,gfrestaurant2.MP4,1100.0,3,V3 back-right window,0.25,2,0,available,available,available,110,False,2,3,True
+gfrestaurant2.MP4@1100.0_T4,,gfrestaurant2.MP4,1100.0,4,V4 middle-left,0.25,2,0,available,available,available,110,False,2,3,True
+gfrestaurant2.MP4@1100.0_T5,,gfrestaurant2.MP4,1100.0,5,V5 middle-right,0.25,2,0,available,available,available,110,False,2,3,True
+gfrestaurant2.MP4@1100.0_T6,,gfrestaurant2.MP4,1100.0,6,V6 front sofa set,0.25,2,0,available,available,available,110,False,2,3,True
+gfrestaurant2.MP4@1100.0_T7,,gfrestaurant2.MP4,1100.0,7,V7 front-right wicker,0.25,2,0,available,available,available,110,False,2,3,True
+gfrestaurant2.MP4@1110.0_T1,,gfrestaurant2.MP4,1110.0,1,V1 back-left window,0.25,1,0,available,available,available,111,False,2,3,True
+gfrestaurant2.MP4@1110.0_T2,,gfrestaurant2.MP4,1110.0,2,V2 back-centre window,0.25,1,0,occupied,available,available,111,False,2,3,True
+gfrestaurant2.MP4@1110.0_T3,,gfrestaurant2.MP4,1110.0,3,V3 back-right window,0.25,1,0,available,available,available,111,False,2,3,True
+gfrestaurant2.MP4@1110.0_T4,,gfrestaurant2.MP4,1110.0,4,V4 middle-left,0.25,1,0,available,available,available,111,False,2,3,True
+gfrestaurant2.MP4@1110.0_T5,,gfrestaurant2.MP4,1110.0,5,V5 middle-right,0.25,1,0,available,available,available,111,False,2,3,True
+gfrestaurant2.MP4@1110.0_T6,,gfrestaurant2.MP4,1110.0,6,V6 front sofa set,0.25,1,0,available,available,available,111,False,2,3,True
+gfrestaurant2.MP4@1110.0_T7,,gfrestaurant2.MP4,1110.0,7,V7 front-right wicker,0.25,1,0,available,available,available,111,False,2,3,True
+gfrestaurant2.MP4@1120.0_T1,,gfrestaurant2.MP4,1120.0,1,V1 back-left window,0.25,1,0,available,available,available,112,False,2,3,True
+gfrestaurant2.MP4@1120.0_T2,,gfrestaurant2.MP4,1120.0,2,V2 back-centre window,0.25,1,0,occupied,available,available,112,False,2,3,True
+gfrestaurant2.MP4@1120.0_T3,,gfrestaurant2.MP4,1120.0,3,V3 back-right window,0.25,1,0,available,available,available,112,False,2,3,True
+gfrestaurant2.MP4@1120.0_T4,,gfrestaurant2.MP4,1120.0,4,V4 middle-left,0.25,1,0,available,available,available,112,False,2,3,True
+gfrestaurant2.MP4@1120.0_T5,,gfrestaurant2.MP4,1120.0,5,V5 middle-right,0.25,1,0,available,available,available,112,False,2,3,True
+gfrestaurant2.MP4@1120.0_T6,,gfrestaurant2.MP4,1120.0,6,V6 front sofa set,0.25,1,0,occupied,available,available,112,False,2,3,True
+gfrestaurant2.MP4@1120.0_T7,,gfrestaurant2.MP4,1120.0,7,V7 front-right wicker,0.25,1,0,available,available,available,112,False,2,3,True
+gfrestaurant2.MP4@1130.0_T1,,gfrestaurant2.MP4,1130.0,1,V1 back-left window,0.25,0,0,available,available,available,113,False,2,3,True
+gfrestaurant2.MP4@1130.0_T2,,gfrestaurant2.MP4,1130.0,2,V2 back-centre window,0.25,0,0,available,available,available,113,False,2,3,True
+gfrestaurant2.MP4@1130.0_T3,,gfrestaurant2.MP4,1130.0,3,V3 back-right window,0.25,0,0,available,available,available,113,False,2,3,True
+gfrestaurant2.MP4@1130.0_T4,,gfrestaurant2.MP4,1130.0,4,V4 middle-left,0.25,0,0,available,available,available,113,False,2,3,True
+gfrestaurant2.MP4@1130.0_T5,,gfrestaurant2.MP4,1130.0,5,V5 middle-right,0.25,0,0,available,available,available,113,False,2,3,True
+gfrestaurant2.MP4@1130.0_T6,,gfrestaurant2.MP4,1130.0,6,V6 front sofa set,0.25,0,0,available,available,available,113,False,2,3,True
+gfrestaurant2.MP4@1130.0_T7,,gfrestaurant2.MP4,1130.0,7,V7 front-right wicker,0.25,0,0,available,available,available,113,False,2,3,True
+gfrestaurant2.MP4@1140.0_T1,,gfrestaurant2.MP4,1140.0,1,V1 back-left window,0.25,0,0,available,available,available,114,False,2,3,True
+gfrestaurant2.MP4@1140.0_T2,,gfrestaurant2.MP4,1140.0,2,V2 back-centre window,0.25,0,0,available,available,available,114,False,2,3,True
+gfrestaurant2.MP4@1140.0_T3,,gfrestaurant2.MP4,1140.0,3,V3 back-right window,0.25,0,0,available,available,available,114,False,2,3,True
+gfrestaurant2.MP4@1140.0_T4,,gfrestaurant2.MP4,1140.0,4,V4 middle-left,0.25,0,0,available,available,available,114,False,2,3,True
+gfrestaurant2.MP4@1140.0_T5,,gfrestaurant2.MP4,1140.0,5,V5 middle-right,0.25,0,0,available,available,available,114,False,2,3,True
+gfrestaurant2.MP4@1140.0_T6,,gfrestaurant2.MP4,1140.0,6,V6 front sofa set,0.25,0,0,available,available,available,114,False,2,3,True
+gfrestaurant2.MP4@1140.0_T7,,gfrestaurant2.MP4,1140.0,7,V7 front-right wicker,0.25,0,0,available,available,available,114,False,2,3,True
+gfrestaurant2.MP4@1150.0_T1,,gfrestaurant2.MP4,1150.0,1,V1 back-left window,0.25,0,0,available,available,available,115,False,2,3,True
+gfrestaurant2.MP4@1150.0_T2,,gfrestaurant2.MP4,1150.0,2,V2 back-centre window,0.25,0,0,available,available,available,115,False,2,3,True
+gfrestaurant2.MP4@1150.0_T3,,gfrestaurant2.MP4,1150.0,3,V3 back-right window,0.25,0,0,available,available,available,115,False,2,3,True
+gfrestaurant2.MP4@1150.0_T4,,gfrestaurant2.MP4,1150.0,4,V4 middle-left,0.25,0,0,available,available,available,115,False,2,3,True
+gfrestaurant2.MP4@1150.0_T5,,gfrestaurant2.MP4,1150.0,5,V5 middle-right,0.25,0,0,available,available,available,115,False,2,3,True
+gfrestaurant2.MP4@1150.0_T6,,gfrestaurant2.MP4,1150.0,6,V6 front sofa set,0.25,0,0,available,available,available,115,False,2,3,True
+gfrestaurant2.MP4@1150.0_T7,,gfrestaurant2.MP4,1150.0,7,V7 front-right wicker,0.25,0,0,available,available,available,115,False,2,3,True
+gfrestaurant2.MP4@1160.0_T1,,gfrestaurant2.MP4,1160.0,1,V1 back-left window,0.25,0,0,available,available,available,116,False,2,3,True
+gfrestaurant2.MP4@1160.0_T2,,gfrestaurant2.MP4,1160.0,2,V2 back-centre window,0.25,0,0,available,available,available,116,False,2,3,True
+gfrestaurant2.MP4@1160.0_T3,,gfrestaurant2.MP4,1160.0,3,V3 back-right window,0.25,0,0,available,available,available,116,False,2,3,True
+gfrestaurant2.MP4@1160.0_T4,,gfrestaurant2.MP4,1160.0,4,V4 middle-left,0.25,0,0,available,available,available,116,False,2,3,True
+gfrestaurant2.MP4@1160.0_T5,,gfrestaurant2.MP4,1160.0,5,V5 middle-right,0.25,0,0,available,available,available,116,False,2,3,True
+gfrestaurant2.MP4@1160.0_T6,,gfrestaurant2.MP4,1160.0,6,V6 front sofa set,0.25,0,0,available,available,available,116,False,2,3,True
+gfrestaurant2.MP4@1160.0_T7,,gfrestaurant2.MP4,1160.0,7,V7 front-right wicker,0.25,0,0,available,available,available,116,False,2,3,True
+gfrestaurant2.MP4@1170.0_T1,,gfrestaurant2.MP4,1170.0,1,V1 back-left window,0.25,2,0,available,available,available,117,False,2,3,True
+gfrestaurant2.MP4@1170.0_T2,,gfrestaurant2.MP4,1170.0,2,V2 back-centre window,0.25,2,0,available,available,available,117,False,2,3,True
+gfrestaurant2.MP4@1170.0_T3,,gfrestaurant2.MP4,1170.0,3,V3 back-right window,0.25,2,0,available,available,available,117,False,2,3,True
+gfrestaurant2.MP4@1170.0_T4,,gfrestaurant2.MP4,1170.0,4,V4 middle-left,0.25,2,0,available,available,available,117,False,2,3,True
+gfrestaurant2.MP4@1170.0_T5,,gfrestaurant2.MP4,1170.0,5,V5 middle-right,0.25,2,0,available,available,available,117,False,2,3,True
+gfrestaurant2.MP4@1170.0_T6,,gfrestaurant2.MP4,1170.0,6,V6 front sofa set,0.25,2,0,occupied,available,available,117,False,2,3,True
+gfrestaurant2.MP4@1170.0_T7,,gfrestaurant2.MP4,1170.0,7,V7 front-right wicker,0.25,2,0,available,available,available,117,False,2,3,True
+gfrestaurant2.MP4@1180.0_T1,,gfrestaurant2.MP4,1180.0,1,V1 back-left window,0.25,3,0,available,available,available,118,False,2,3,True
+gfrestaurant2.MP4@1180.0_T2,,gfrestaurant2.MP4,1180.0,2,V2 back-centre window,0.25,3,0,available,available,available,118,False,2,3,True
+gfrestaurant2.MP4@1180.0_T3,,gfrestaurant2.MP4,1180.0,3,V3 back-right window,0.25,3,0,available,available,available,118,False,2,3,True
+gfrestaurant2.MP4@1180.0_T4,,gfrestaurant2.MP4,1180.0,4,V4 middle-left,0.25,3,0,available,available,available,118,False,2,3,True
+gfrestaurant2.MP4@1180.0_T5,,gfrestaurant2.MP4,1180.0,5,V5 middle-right,0.25,3,0,occupied,available,available,118,False,2,3,True
+gfrestaurant2.MP4@1180.0_T6,,gfrestaurant2.MP4,1180.0,6,V6 front sofa set,0.25,3,0,occupied,available,available,118,False,2,3,True
+gfrestaurant2.MP4@1180.0_T7,,gfrestaurant2.MP4,1180.0,7,V7 front-right wicker,0.25,3,0,available,available,available,118,False,2,3,True
+gfrestaurant2.MP4@1190.0_T1,,gfrestaurant2.MP4,1190.0,1,V1 back-left window,0.25,2,0,available,available,available,119,False,2,3,True
+gfrestaurant2.MP4@1190.0_T2,,gfrestaurant2.MP4,1190.0,2,V2 back-centre window,0.25,2,0,occupied,available,available,119,False,2,3,True
+gfrestaurant2.MP4@1190.0_T3,,gfrestaurant2.MP4,1190.0,3,V3 back-right window,0.25,2,0,available,available,available,119,False,2,3,True
+gfrestaurant2.MP4@1190.0_T4,,gfrestaurant2.MP4,1190.0,4,V4 middle-left,0.25,2,0,available,available,available,119,False,2,3,True
+gfrestaurant2.MP4@1190.0_T5,,gfrestaurant2.MP4,1190.0,5,V5 middle-right,0.25,2,0,occupied,available,available,119,False,2,3,True
+gfrestaurant2.MP4@1190.0_T6,,gfrestaurant2.MP4,1190.0,6,V6 front sofa set,0.25,2,0,available,available,available,119,False,2,3,True
+gfrestaurant2.MP4@1190.0_T7,,gfrestaurant2.MP4,1190.0,7,V7 front-right wicker,0.25,2,0,available,available,available,119,False,2,3,True
+gfrestaurant2.MP4@1200.0_T1,,gfrestaurant2.MP4,1200.0,1,V1 back-left window,0.25,1,1,occupied,occupied,available,120,False,2,3,True
+gfrestaurant2.MP4@1200.0_T2,,gfrestaurant2.MP4,1200.0,2,V2 back-centre window,0.25,1,0,available,available,available,120,False,2,3,True
+gfrestaurant2.MP4@1200.0_T3,,gfrestaurant2.MP4,1200.0,3,V3 back-right window,0.25,1,0,available,available,available,120,False,2,3,True
+gfrestaurant2.MP4@1200.0_T4,,gfrestaurant2.MP4,1200.0,4,V4 middle-left,0.25,1,0,available,available,available,120,False,2,3,True
+gfrestaurant2.MP4@1200.0_T5,,gfrestaurant2.MP4,1200.0,5,V5 middle-right,0.25,1,0,available,available,available,120,False,2,3,True
+gfrestaurant2.MP4@1200.0_T6,,gfrestaurant2.MP4,1200.0,6,V6 front sofa set,0.25,1,0,available,available,available,120,False,2,3,True
+gfrestaurant2.MP4@1200.0_T7,,gfrestaurant2.MP4,1200.0,7,V7 front-right wicker,0.25,1,0,available,available,available,120,False,2,3,True
+gfrestaurant2.MP4@1210.0_T1,,gfrestaurant2.MP4,1210.0,1,V1 back-left window,0.25,1,1,occupied,occupied,occupied,121,False,2,3,True
+gfrestaurant2.MP4@1210.0_T2,,gfrestaurant2.MP4,1210.0,2,V2 back-centre window,0.25,1,0,available,available,available,121,False,2,3,True
+gfrestaurant2.MP4@1210.0_T3,,gfrestaurant2.MP4,1210.0,3,V3 back-right window,0.25,1,0,available,available,available,121,False,2,3,True
+gfrestaurant2.MP4@1210.0_T4,,gfrestaurant2.MP4,1210.0,4,V4 middle-left,0.25,1,0,available,available,available,121,False,2,3,True
+gfrestaurant2.MP4@1210.0_T5,,gfrestaurant2.MP4,1210.0,5,V5 middle-right,0.25,1,0,available,available,available,121,False,2,3,True
+gfrestaurant2.MP4@1210.0_T6,,gfrestaurant2.MP4,1210.0,6,V6 front sofa set,0.25,1,0,available,available,available,121,False,2,3,True
+gfrestaurant2.MP4@1210.0_T7,,gfrestaurant2.MP4,1210.0,7,V7 front-right wicker,0.25,1,0,available,available,available,121,False,2,3,True
+gfrestaurant2.MP4@1220.0_T1,,gfrestaurant2.MP4,1220.0,1,V1 back-left window,0.25,1,1,occupied,occupied,occupied,122,False,2,3,True
+gfrestaurant2.MP4@1220.0_T2,,gfrestaurant2.MP4,1220.0,2,V2 back-centre window,0.25,1,0,available,available,available,122,False,2,3,True
+gfrestaurant2.MP4@1220.0_T3,,gfrestaurant2.MP4,1220.0,3,V3 back-right window,0.25,1,0,available,available,available,122,False,2,3,True
+gfrestaurant2.MP4@1220.0_T4,,gfrestaurant2.MP4,1220.0,4,V4 middle-left,0.25,1,0,available,available,available,122,False,2,3,True
+gfrestaurant2.MP4@1220.0_T5,,gfrestaurant2.MP4,1220.0,5,V5 middle-right,0.25,1,0,available,available,available,122,False,2,3,True
+gfrestaurant2.MP4@1220.0_T6,,gfrestaurant2.MP4,1220.0,6,V6 front sofa set,0.25,1,0,available,available,available,122,False,2,3,True
+gfrestaurant2.MP4@1220.0_T7,,gfrestaurant2.MP4,1220.0,7,V7 front-right wicker,0.25,1,0,available,available,available,122,False,2,3,True
+gfrestaurant2.MP4@1230.0_T1,,gfrestaurant2.MP4,1230.0,1,V1 back-left window,0.25,1,1,occupied,occupied,occupied,123,False,2,3,True
+gfrestaurant2.MP4@1230.0_T2,,gfrestaurant2.MP4,1230.0,2,V2 back-centre window,0.25,1,0,available,available,available,123,False,2,3,True
+gfrestaurant2.MP4@1230.0_T3,,gfrestaurant2.MP4,1230.0,3,V3 back-right window,0.25,1,0,available,available,available,123,False,2,3,True
+gfrestaurant2.MP4@1230.0_T4,,gfrestaurant2.MP4,1230.0,4,V4 middle-left,0.25,1,0,available,available,available,123,False,2,3,True
+gfrestaurant2.MP4@1230.0_T5,,gfrestaurant2.MP4,1230.0,5,V5 middle-right,0.25,1,0,available,available,available,123,False,2,3,True
+gfrestaurant2.MP4@1230.0_T6,,gfrestaurant2.MP4,1230.0,6,V6 front sofa set,0.25,1,0,available,available,available,123,False,2,3,True
+gfrestaurant2.MP4@1230.0_T7,,gfrestaurant2.MP4,1230.0,7,V7 front-right wicker,0.25,1,0,available,available,available,123,False,2,3,True
+gfrestaurant2.MP4@1240.0_T1,,gfrestaurant2.MP4,1240.0,1,V1 back-left window,0.25,1,0,available,available,occupied,124,False,2,3,True
+gfrestaurant2.MP4@1240.0_T2,,gfrestaurant2.MP4,1240.0,2,V2 back-centre window,0.25,1,0,occupied,available,available,124,False,2,3,True
+gfrestaurant2.MP4@1240.0_T3,,gfrestaurant2.MP4,1240.0,3,V3 back-right window,0.25,1,0,available,available,available,124,False,2,3,True
+gfrestaurant2.MP4@1240.0_T4,,gfrestaurant2.MP4,1240.0,4,V4 middle-left,0.25,1,0,available,available,available,124,False,2,3,True
+gfrestaurant2.MP4@1240.0_T5,,gfrestaurant2.MP4,1240.0,5,V5 middle-right,0.25,1,0,available,available,available,124,False,2,3,True
+gfrestaurant2.MP4@1240.0_T6,,gfrestaurant2.MP4,1240.0,6,V6 front sofa set,0.25,1,0,available,available,available,124,False,2,3,True
+gfrestaurant2.MP4@1240.0_T7,,gfrestaurant2.MP4,1240.0,7,V7 front-right wicker,0.25,1,0,available,available,available,124,False,2,3,True
+gfrestaurant2.MP4@1250.0_T1,,gfrestaurant2.MP4,1250.0,1,V1 back-left window,0.25,1,0,available,available,occupied,125,False,2,3,True
+gfrestaurant2.MP4@1250.0_T2,,gfrestaurant2.MP4,1250.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,available,125,False,2,3,True
+gfrestaurant2.MP4@1250.0_T3,,gfrestaurant2.MP4,1250.0,3,V3 back-right window,0.25,1,0,available,available,available,125,False,2,3,True
+gfrestaurant2.MP4@1250.0_T4,,gfrestaurant2.MP4,1250.0,4,V4 middle-left,0.25,1,0,available,available,available,125,False,2,3,True
+gfrestaurant2.MP4@1250.0_T5,,gfrestaurant2.MP4,1250.0,5,V5 middle-right,0.25,1,0,available,available,available,125,False,2,3,True
+gfrestaurant2.MP4@1250.0_T6,,gfrestaurant2.MP4,1250.0,6,V6 front sofa set,0.25,1,0,available,available,available,125,False,2,3,True
+gfrestaurant2.MP4@1250.0_T7,,gfrestaurant2.MP4,1250.0,7,V7 front-right wicker,0.25,1,0,available,available,available,125,False,2,3,True
+gfrestaurant2.MP4@1260.0_T1,,gfrestaurant2.MP4,1260.0,1,V1 back-left window,0.25,1,0,available,available,available,126,False,2,3,True
+gfrestaurant2.MP4@1260.0_T2,,gfrestaurant2.MP4,1260.0,2,V2 back-centre window,0.25,1,1,occupied,occupied,occupied,126,False,2,3,True
+gfrestaurant2.MP4@1260.0_T3,,gfrestaurant2.MP4,1260.0,3,V3 back-right window,0.25,1,0,available,available,available,126,False,2,3,True
+gfrestaurant2.MP4@1260.0_T4,,gfrestaurant2.MP4,1260.0,4,V4 middle-left,0.25,1,0,available,available,available,126,False,2,3,True
+gfrestaurant2.MP4@1260.0_T5,,gfrestaurant2.MP4,1260.0,5,V5 middle-right,0.25,1,0,available,available,available,126,False,2,3,True
+gfrestaurant2.MP4@1260.0_T6,,gfrestaurant2.MP4,1260.0,6,V6 front sofa set,0.25,1,0,available,available,available,126,False,2,3,True
+gfrestaurant2.MP4@1260.0_T7,,gfrestaurant2.MP4,1260.0,7,V7 front-right wicker,0.25,1,0,available,available,available,126,False,2,3,True
+gfrestaurant2.MP4@1270.0_T1,,gfrestaurant2.MP4,1270.0,1,V1 back-left window,0.25,0,0,available,available,available,127,False,2,3,True
+gfrestaurant2.MP4@1270.0_T2,,gfrestaurant2.MP4,1270.0,2,V2 back-centre window,0.25,0,0,available,available,occupied,127,False,2,3,True
+gfrestaurant2.MP4@1270.0_T3,,gfrestaurant2.MP4,1270.0,3,V3 back-right window,0.25,0,0,available,available,available,127,False,2,3,True
+gfrestaurant2.MP4@1270.0_T4,,gfrestaurant2.MP4,1270.0,4,V4 middle-left,0.25,0,0,available,available,available,127,False,2,3,True
+gfrestaurant2.MP4@1270.0_T5,,gfrestaurant2.MP4,1270.0,5,V5 middle-right,0.25,0,0,available,available,available,127,False,2,3,True
+gfrestaurant2.MP4@1270.0_T6,,gfrestaurant2.MP4,1270.0,6,V6 front sofa set,0.25,0,0,available,available,available,127,False,2,3,True
+gfrestaurant2.MP4@1270.0_T7,,gfrestaurant2.MP4,1270.0,7,V7 front-right wicker,0.25,0,0,available,available,available,127,False,2,3,True
+gfrestaurant2.MP4@1280.0_T1,,gfrestaurant2.MP4,1280.0,1,V1 back-left window,0.25,0,0,available,available,available,128,False,2,3,True
+gfrestaurant2.MP4@1280.0_T2,,gfrestaurant2.MP4,1280.0,2,V2 back-centre window,0.25,0,0,available,available,occupied,128,False,2,3,True
+gfrestaurant2.MP4@1280.0_T3,,gfrestaurant2.MP4,1280.0,3,V3 back-right window,0.25,0,0,available,available,available,128,False,2,3,True
+gfrestaurant2.MP4@1280.0_T4,,gfrestaurant2.MP4,1280.0,4,V4 middle-left,0.25,0,0,available,available,available,128,False,2,3,True
+gfrestaurant2.MP4@1280.0_T5,,gfrestaurant2.MP4,1280.0,5,V5 middle-right,0.25,0,0,available,available,available,128,False,2,3,True
+gfrestaurant2.MP4@1280.0_T6,,gfrestaurant2.MP4,1280.0,6,V6 front sofa set,0.25,0,0,available,available,available,128,False,2,3,True
+gfrestaurant2.MP4@1280.0_T7,,gfrestaurant2.MP4,1280.0,7,V7 front-right wicker,0.25,0,0,available,available,available,128,False,2,3,True
+gfrestaurant2.MP4@1290.0_T1,,gfrestaurant2.MP4,1290.0,1,V1 back-left window,0.25,0,0,available,available,available,129,False,2,3,True
+gfrestaurant2.MP4@1290.0_T2,,gfrestaurant2.MP4,1290.0,2,V2 back-centre window,0.25,0,0,available,available,available,129,False,2,3,True
+gfrestaurant2.MP4@1290.0_T3,,gfrestaurant2.MP4,1290.0,3,V3 back-right window,0.25,0,0,available,available,available,129,False,2,3,True
+gfrestaurant2.MP4@1290.0_T4,,gfrestaurant2.MP4,1290.0,4,V4 middle-left,0.25,0,0,available,available,available,129,False,2,3,True
+gfrestaurant2.MP4@1290.0_T5,,gfrestaurant2.MP4,1290.0,5,V5 middle-right,0.25,0,0,available,available,available,129,False,2,3,True
+gfrestaurant2.MP4@1290.0_T6,,gfrestaurant2.MP4,1290.0,6,V6 front sofa set,0.25,0,0,available,available,available,129,False,2,3,True
+gfrestaurant2.MP4@1290.0_T7,,gfrestaurant2.MP4,1290.0,7,V7 front-right wicker,0.25,0,0,available,available,available,129,False,2,3,True
+gfrestaurant2.MP4@1300.0_T1,,gfrestaurant2.MP4,1300.0,1,V1 back-left window,0.25,0,0,available,available,available,130,False,2,3,True
+gfrestaurant2.MP4@1300.0_T2,,gfrestaurant2.MP4,1300.0,2,V2 back-centre window,0.25,0,0,available,available,available,130,False,2,3,True
+gfrestaurant2.MP4@1300.0_T3,,gfrestaurant2.MP4,1300.0,3,V3 back-right window,0.25,0,0,available,available,available,130,False,2,3,True
+gfrestaurant2.MP4@1300.0_T4,,gfrestaurant2.MP4,1300.0,4,V4 middle-left,0.25,0,0,available,available,available,130,False,2,3,True
+gfrestaurant2.MP4@1300.0_T5,,gfrestaurant2.MP4,1300.0,5,V5 middle-right,0.25,0,0,available,available,available,130,False,2,3,True
+gfrestaurant2.MP4@1300.0_T6,,gfrestaurant2.MP4,1300.0,6,V6 front sofa set,0.25,0,0,available,available,available,130,False,2,3,True
+gfrestaurant2.MP4@1300.0_T7,,gfrestaurant2.MP4,1300.0,7,V7 front-right wicker,0.25,0,0,available,available,available,130,False,2,3,True
+gfrestaurant2.MP4@1310.0_T1,,gfrestaurant2.MP4,1310.0,1,V1 back-left window,0.25,0,0,available,available,available,131,False,2,3,True
+gfrestaurant2.MP4@1310.0_T2,,gfrestaurant2.MP4,1310.0,2,V2 back-centre window,0.25,0,0,available,available,available,131,False,2,3,True
+gfrestaurant2.MP4@1310.0_T3,,gfrestaurant2.MP4,1310.0,3,V3 back-right window,0.25,0,0,available,available,available,131,False,2,3,True
+gfrestaurant2.MP4@1310.0_T4,,gfrestaurant2.MP4,1310.0,4,V4 middle-left,0.25,0,0,available,available,available,131,False,2,3,True
+gfrestaurant2.MP4@1310.0_T5,,gfrestaurant2.MP4,1310.0,5,V5 middle-right,0.25,0,0,available,available,available,131,False,2,3,True
+gfrestaurant2.MP4@1310.0_T6,,gfrestaurant2.MP4,1310.0,6,V6 front sofa set,0.25,0,0,available,available,available,131,False,2,3,True
+gfrestaurant2.MP4@1310.0_T7,,gfrestaurant2.MP4,1310.0,7,V7 front-right wicker,0.25,0,0,available,available,available,131,False,2,3,True
+gfrestaurant2.MP4@1320.0_T1,,gfrestaurant2.MP4,1320.0,1,V1 back-left window,0.25,0,0,available,available,available,132,False,2,3,True
+gfrestaurant2.MP4@1320.0_T2,,gfrestaurant2.MP4,1320.0,2,V2 back-centre window,0.25,0,0,available,available,available,132,False,2,3,True
+gfrestaurant2.MP4@1320.0_T3,,gfrestaurant2.MP4,1320.0,3,V3 back-right window,0.25,0,0,available,available,available,132,False,2,3,True
+gfrestaurant2.MP4@1320.0_T4,,gfrestaurant2.MP4,1320.0,4,V4 middle-left,0.25,0,0,available,available,available,132,False,2,3,True
+gfrestaurant2.MP4@1320.0_T5,,gfrestaurant2.MP4,1320.0,5,V5 middle-right,0.25,0,0,available,available,available,132,False,2,3,True
+gfrestaurant2.MP4@1320.0_T6,,gfrestaurant2.MP4,1320.0,6,V6 front sofa set,0.25,0,0,available,available,available,132,False,2,3,True
+gfrestaurant2.MP4@1320.0_T7,,gfrestaurant2.MP4,1320.0,7,V7 front-right wicker,0.25,0,0,available,available,available,132,False,2,3,True
+gfrestaurant2.MP4@1330.0_T1,,gfrestaurant2.MP4,1330.0,1,V1 back-left window,0.25,0,0,available,available,available,133,False,2,3,True
+gfrestaurant2.MP4@1330.0_T2,,gfrestaurant2.MP4,1330.0,2,V2 back-centre window,0.25,0,0,available,available,available,133,False,2,3,True
+gfrestaurant2.MP4@1330.0_T3,,gfrestaurant2.MP4,1330.0,3,V3 back-right window,0.25,0,0,available,available,available,133,False,2,3,True
+gfrestaurant2.MP4@1330.0_T4,,gfrestaurant2.MP4,1330.0,4,V4 middle-left,0.25,0,0,available,available,available,133,False,2,3,True
+gfrestaurant2.MP4@1330.0_T5,,gfrestaurant2.MP4,1330.0,5,V5 middle-right,0.25,0,0,available,available,available,133,False,2,3,True
+gfrestaurant2.MP4@1330.0_T6,,gfrestaurant2.MP4,1330.0,6,V6 front sofa set,0.25,0,0,available,available,available,133,False,2,3,True
+gfrestaurant2.MP4@1330.0_T7,,gfrestaurant2.MP4,1330.0,7,V7 front-right wicker,0.25,0,0,available,available,available,133,False,2,3,True
+gfrestaurant2.MP4@1340.0_T1,,gfrestaurant2.MP4,1340.0,1,V1 back-left window,0.25,0,0,available,available,available,134,False,2,3,True
+gfrestaurant2.MP4@1340.0_T2,,gfrestaurant2.MP4,1340.0,2,V2 back-centre window,0.25,0,0,available,available,available,134,False,2,3,True
+gfrestaurant2.MP4@1340.0_T3,,gfrestaurant2.MP4,1340.0,3,V3 back-right window,0.25,0,0,available,available,available,134,False,2,3,True
+gfrestaurant2.MP4@1340.0_T4,,gfrestaurant2.MP4,1340.0,4,V4 middle-left,0.25,0,0,available,available,available,134,False,2,3,True
+gfrestaurant2.MP4@1340.0_T5,,gfrestaurant2.MP4,1340.0,5,V5 middle-right,0.25,0,0,available,available,available,134,False,2,3,True
+gfrestaurant2.MP4@1340.0_T6,,gfrestaurant2.MP4,1340.0,6,V6 front sofa set,0.25,0,0,available,available,available,134,False,2,3,True
+gfrestaurant2.MP4@1340.0_T7,,gfrestaurant2.MP4,1340.0,7,V7 front-right wicker,0.25,0,0,available,available,available,134,False,2,3,True

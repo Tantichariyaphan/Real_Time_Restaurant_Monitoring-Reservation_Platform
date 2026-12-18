@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAFIE AI Progress</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2430; --muted:#5a6573; --line:#d9dee5; --bg:#ffffff; --panel:#f6f8fa;
+  --navy:#1f3a5f; --done:#2e7d4f; --done-bg:#eaf5ee; --todo:#9a6700; --todo-bg:#fdf6e3;
+  --obs:#3b5b8c; --obs-bg:#eef3fa; --warn:#b3412f; --warn-bg:#fbeeea;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Sarabun',sans-serif;font-size:21px;line-height:1.5}
+.page{width:1600px;padding:56px 64px 44px;margin:0 auto}
+header{border-bottom:3px solid var(--navy);padding-bottom:18px;margin-bottom:30px;display:flex;justify-content:space-between;align-items:flex-end}
+h1{font-size:46px;font-weight:700;color:var(--navy);line-height:1.2}
+.sub{font-size:23px;color:var(--muted);margin-top:4px}
+.date{font-size:19px;color:var(--muted);text-align:right}
+h2{font-size:28px;font-weight:700;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+h2 .n{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-size:21px;align-items:center;justify-content:center}
+section{margin-bottom:32px}
+/* pipeline */
+.pipe{display:flex;align-items:stretch;gap:0}
+.step{flex:1;background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center}
+.step b{display:block;font-size:24px;color:var(--navy)}
+.step span{font-size:17px;color:var(--muted)}
+.arrow{width:46px;display:flex;align-items:center;justify-content:center;color:var(--navy);font-size:30px;font-weight:700}
+.pipe-note{margin-top:10px;font-size:18px;color:var(--muted)}
+/* two columns */
+.cols{display:grid;grid-template-columns:1.15fr 0.85fr;gap:28px}
+.box{border-radius:14px;padding:22px 24px;border:2px solid}
+.done{background:var(--done-bg);border-color:var(--done)}
+.todo{background:var(--todo-bg);border-color:var(--todo)}
+.tag{display:inline-block;font-size:17px;font-weight:700;color:#fff;border-radius:6px;padding:2px 12px;margin-bottom:10px}
+.done .tag{background:var(--done)} .todo .tag{background:var(--todo)}
+.box h3{font-size:26px;margin-bottom:12px}
+.done h3{color:var(--done)} .todo h3{color:var(--todo)}
+ul.list{list-style:none}
+ul.list li{position:relative;padding-left:36px;margin-bottom:11px}
+ul.list li::before{position:absolute;left:0;top:1px;font-weight:700;font-size:22px}
+.done li::before{content:"✓";color:var(--done)}
+.todo li::before{content:"○";color:var(--todo)}
+.big{font-size:40px;font-weight:700;color:var(--done);line-height:1}
+.stat{display:flex;align-items:baseline;gap:12px;margin:2px 0 14px;padding-bottom:12px;border-bottom:1px dashed var(--done)}
+.small{font-size:17px;color:var(--muted)}
+/* observations */
+.obs{background:var(--obs-bg);border:2px solid var(--obs);border-radius:14px;padding:22px 24px}
+.obs .tag{background:var(--obs)}
+.obs-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.card b{color:var(--obs)}
+.card.weak{border:2px solid var(--warn);background:var(--warn-bg)}
+.card.weak b{color:var(--warn)}
+.disclaimer{margin-top:12px;font-size:18px;color:var(--obs);font-weight:600}
+/* evidence */
+.evidence img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.cap{font-size:18px;color:var(--muted);margin-top:8px}
+.cap b{color:var(--warn)}
+footer{border-top:1px solid var(--line);padding-top:14px;font-size:17px;color:var(--muted);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div>
+    <h1>SAFIE AI · ความคืบหน้า Mock Safie Camera และ Phase 1</h1>
+    <div class="sub">ระบบตรวจจับสถานะโต๊ะว่าง/มีคน จากกล้อง CCTV ด้วย YOLO</div>
+  </div>
+  <div class="date">อัปเดต 19 พ.ย. 2026</div>
+</header>
+
+<section>
+  <h2><span class="n">1</span>Pipeline ที่รันครบทั้งสาย</h2>
+  <div class="pipe">
+    <div class="step"><b>YOLO</b><span>ตรวจจับคนในเฟรม</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>Foot Point</b><span>หาจุดเท้าของแต่ละคน</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>Point-in-Zone</b><span>จุดเท้าอยู่ในโซนโต๊ะไหน</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>Smoothing</b><span>กรองการเปลี่ยนสถานะชั่วคราว</span></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>API</b><span>ส่งสถานะโต๊ะไป Django / Dashboard</span></div>
+  </div>
+  <div class="pipe-note">ป้อนภาพจาก <b>กล้อง Mock Safie</b> ที่เล่นวิดีโอจริงเหมือนกล้องสด · ใช้ Pipeline เดิม <b>ไม่ได้แก้อัลกอริทึม</b></div>
+</section>
+
+<section>
+  <h2><span class="n">2</span>สถานะงาน</h2>
+  <div class="cols">
+    <div class="box done">
+      <span class="tag">DONE · ตรวจสอบแล้ว</span>
+      <h3>ทำเสร็จและยืนยันผลแล้ว</h3>
+      <div class="stat"><span class="big">22 / 23</span><span>ข้อเช็กผ่านบนเครื่องจริง <span class="small">(ข้อที่ตก: restart — แก้แล้ว รอรันซ้ำ)</span></span></div>
+      <ul class="list">
+        <li>กล้อง Mock Safie เล่นวิดีโอจริงเหมือนกล้องสด ไม่ต้องรอบริษัท</li>
+        <li>Pipeline เดิมทั้งสายรันบนเครื่องจริงได้ โดยไม่แก้อัลกอริทึม</li>
+        <li>รับมือกล้องล้มเหลวได้ มีตารางผลเช็กประกอบ</li>
+        <li>พบ <b>5 จาก 6 Scenario</b> ในวิดีโอ พร้อมช่วงเวลา</li>
+        <li>บันทึกกรณีโต๊ะ V2 พร้อมรูปหลักฐาน</li>
+      </ul>
+    </div>
+    <div class="box todo">
+      <span class="tag">NOT YET MEASURED</span>
+      <h3>ยังไม่ได้วัด</h3>
+      <ul class="list">
+        <li>Accuracy, Precision, Recall, F1</li>
+        <li>เปรียบเทียบ confidence 0.25 / 0.30 / 0.35<br><span class="small">รอ Ground Truth ที่ติดป้ายด้วยมือ</span></li>
+        <li>ทดสอบกับ Dashboard จริง</li>
+        <li>ทดสอบกับกล้อง Safie จริง</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">3</span>ข้อสังเกตจากการรัน</h2>
+  <div class="obs">
+    <span class="tag">OBSERVATIONS · ไม่ใช่ค่า Accuracy</span>
+    <div class="obs-grid">
+      <div class="card"><b>ความเร็ว</b><br>YOLO ใช้เวลาประมาณ <b>0.12 วินาที</b> ต่อเฟรม 1080p ตลอด <b>127 รอบ</b></div>
+      <div class="card"><b>Smoothing</b><br>โต๊ะที่ถูกมองว่ามีคนเป็นช่วงยาวมีแค่ V2 และ V6 (มีลูกค้านั่งจริง) · คนเดินผ่านโต๊ะ V1, V7 ถูกกรองออกเกือบหมด</div>
+      <div class="card"><b>กล้องล้มเหลว</b><br>เมื่อกล้องหลุดหรือภาพขาด ระบบแสดง <b>offline / unknown</b> ไม่ได้ตีว่าโต๊ะว่าง</div>
+      <div class="card weak"><b>จุดอ่อน (เล่าใน Thesis)</b><br>ลูกค้าโต๊ะ V2 ออกไปชั่วคราว 3:50–5:45 ระบบปล่อยโต๊ะเป็น “ว่าง” ที่ประมาณ <b>4:32</b> ทั้งที่โทรศัพท์ยังวางอยู่บนโต๊ะ</div>
+    </div>
+    <div class="disclaimer">ตัวเลขในส่วนนี้มาจากการสังเกตการรัน ยังไม่ได้เทียบกับ Ground Truth</div>
+  </div>
+</section>
+
+<section class="evidence">
+  <h2><span class="n">4</span>หลักฐานกรณีโต๊ะ V2</h2>
+  <img src="C08_V2_absence_evidence.jpg" alt="ภาพโต๊ะ V2 ช่วง 3:35 ถึง 5:50 ของวิดีโอ">
+  <div class="cap">ภาพตัดจากวิดีโอช่วง 3:35–5:50 · ลูกค้าออกจากโต๊ะ ของยังวางอยู่ แล้วกลับมานั่ง · <b>ระบบปล่อยโต๊ะเป็นว่างที่ ~4:32</b></div>
+</section>
+
+<footer>
+  <span>ไฟล์อ้างอิง: evaluation\mock_safie\ (ตารางผลเช็ก, C08_V2_absence_evidence.jpg)</span>
+  <span>SAFIE AI · Final Year Project</span>
+</footer>
+
+</div>
+</body>
+</html>

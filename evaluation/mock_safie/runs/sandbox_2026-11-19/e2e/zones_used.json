@@ -1,0 +1,68 @@
+{
+  "source": "/tmp/claude-0/-home-user/64c9795b-854a-508e-8f0a-80e22ae8aae8/scratchpad/work/safie_ai/evaluation/mock_safie/DRAFT_zones_gfrestaurant2.json",
+  "zones": [
+    {
+      "table_id": 1,
+      "table_name": "V1 back-left window",
+      "x": 0.27,
+      "y": 0.25,
+      "width": 0.135,
+      "height": 0.17,
+      "db_table_id": 1
+    },
+    {
+      "table_id": 2,
+      "table_name": "V2 back-centre window",
+      "x": 0.415,
+      "y": 0.27,
+      "width": 0.17,
+      "height": 0.19,
+      "db_table_id": 2
+    },
+    {
+      "table_id": 3,
+      "table_name": "V3 back-right window",
+      "x": 0.615,
+      "y": 0.3,
+      "width": 0.155,
+      "height": 0.2,
+      "db_table_id": 3
+    },
+    {
+      "table_id": 4,
+      "table_name": "V4 middle-left",
+      "x": 0.29,
+      "y": 0.43,
+      "width": 0.115,
+      "height": 0.21,
+      "db_table_id": 4
+    },
+    {
+      "table_id": 5,
+      "table_name": "V5 middle-right",
+      "x": 0.6,
+      "y": 0.505,
+      "width": 0.17,
+      "height": 0.215,
+      "db_table_id": 5
+    },
+    {
+      "table_id": 6,
+      "table_name": "V6 front sofa set",
+      "x": 0.14,
+      "y": 0.65,
+      "width": 0.35,
+      "height": 0.32,
+      "db_table_id": 6
+    },
+    {
+      "table_id": 7,
+      "table_name": "V7 front-right wicker",
+      "x": 0.655,
+      "y": 0.73,
+      "width": 0.12,
+      "height": 0.27,
+      "db_table_id": 7
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "DRAFT evaluation-only zones drawn by Claude from frames of gfrestaurant2.MP4 (1920x1080) so the pipeline can run in a sandbox. NOT owner-configured. Replace with zones exported from Camera Setup (PHASE1_EXTRACT_PREDICTIONS.py --export-zones) before reporting results. Each zone covers a table plus the floor under its chairs, where a seated person's foot point lands.",
+  "zones": [
+    {"table_id": 1, "table_name": "V1 back-left window",   "x": 0.270, "y": 0.250, "width": 0.135, "height": 0.170},
+    {"table_id": 2, "table_name": "V2 back-centre window", "x": 0.415, "y": 0.270, "width": 0.170, "height": 0.190},
+    {"table_id": 3, "table_name": "V3 back-right window",  "x": 0.615, "y": 0.300, "width": 0.155, "height": 0.200},
+    {"table_id": 4, "table_name": "V4 middle-left",        "x": 0.290, "y": 0.430, "width": 0.115, "height": 0.210},
+    {"table_id": 5, "table_name": "V5 middle-right",       "x": 0.600, "y": 0.505, "width": 0.170, "height": 0.215},
+    {"table_id": 6, "table_name": "V6 front sofa set",     "x": 0.140, "y": 0.650, "width": 0.350, "height": 0.320},
+    {"table_id": 7, "table_name": "V7 front-right wicker", "x": 0.655, "y": 0.730, "width": 0.120, "height": 0.270}
+  ]
+}
